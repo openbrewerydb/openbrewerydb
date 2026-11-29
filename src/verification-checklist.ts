@@ -139,7 +139,7 @@ export function renderChecklist(items: ChecklistItem[], revision: string, author
   }
 
   lines.push(
-    `Hi **@${authorLogin}**!`,
+    `Hi **@${authorLogin}**! Thank you so much for your contribution to this dataset! 🍻`,
     "",
     "Open Brewery DB depends on **human** review, so please take the time to verify each change below against its source.",
     "",
