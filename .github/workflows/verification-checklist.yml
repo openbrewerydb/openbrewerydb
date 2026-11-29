@@ -6,6 +6,9 @@
 name: Human verification checklist
 
 on:
+  schedule:
+  - cron: '30 * * * *'
+
   # Maintainers can enroll or refresh an existing PR by number. This workflow must exist on
   # the default branch before GitHub offers the manual trigger.
   workflow_dispatch:
@@ -30,9 +33,9 @@ permissions:
   pull-requests: write
   statuses: write
 
-# One run at a time per PR, so manual and automatic runs can't overwrite each other.
 concurrency:
-  group: verification-${{ inputs.pr_number || github.event.pull_request.number }}
+  group: verification-checklist
+  cancel-in-progress: false
 
 jobs:
   checklist:
@@ -40,13 +43,11 @@ jobs:
     env:
       VERIFICATION_PR_NUMBER: ${{ inputs.pr_number || github.event.pull_request.number }}
     steps:
-    # With pull_request_target or workflow_dispatch, this checks out the base branch, not the PR.
+    # With pull_request_target, workflow_dispatch, or schedule, this checks out the base branch, not the PR.
     - uses: actions/checkout@v7
       with:
         fetch-depth: 0
         persist-credentials: false
-    # Makes the PR's commits available to `git show` without checking them out.
-    - run: git fetch --no-tags origin "refs/pull/${VERIFICATION_PR_NUMBER}/head"
     - uses: actions/setup-node@v7
       with:
         node-version-file: '.nvmrc'

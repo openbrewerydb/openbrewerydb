@@ -3,6 +3,7 @@ import assert from "node:assert/strict";
 import {
   authorVerification,
   diffRows,
+  listOpenPullRequestNumbers,
   MAX_ITEMS,
   renderChecklist,
   revisionKey,
@@ -91,5 +92,25 @@ const hugeCsv = header + Array.from({ length: MAX_ITEMS + 1 }, (_, n) => `,Brewe
 const hugeItems = diffRows("data/x.csv", header, hugeCsv);
 assert.equal(verificationStatus(hugeItems, "approved").state, "failure");
 assert.match(renderChecklist(hugeItems, revisionKey(hugeItems, "head"), "contributor"), /split it into smaller PRs/);
+
+process.env.GITHUB_REPOSITORY = "owner/repo";
+process.env.GITHUB_TOKEN = "token";
+const originalFetch = globalThis.fetch;
+const requestedUrls: string[] = [];
+globalThis.fetch = (async (input: unknown) => {
+  const url = new URL(String(input));
+  requestedUrls.push(url.pathname + url.search);
+  const page = Number(url.searchParams.get("page"));
+  const count = page === 1 ? 100 : 37;
+  const pullRequests = Array.from({ length: count }, (_, index) => ({ number: (page - 1) * 100 + index + 1 }));
+  return new Response(JSON.stringify(pullRequests), { status: 200 });
+}) as typeof fetch;
+const openPullRequestNumbers = await listOpenPullRequestNumbers();
+globalThis.fetch = originalFetch;
+assert.equal(openPullRequestNumbers.length, 137);
+assert.equal(openPullRequestNumbers.at(-1), 137);
+assert.equal(requestedUrls.length, 2);
+assert.match(requestedUrls[0], /\/pulls\?state=open&per_page=100&page=1/);
+assert.match(requestedUrls[1], /page=2/);
 
 console.log("verification-checklist: ok");

@@ -5,8 +5,8 @@
  *   1. Compares the PR's CSV files with the base branch, row by row.
  *   2. Posts one bot-owned discussion comment listing each added/updated/removed brewery.
  *      The comment is tied to the PR head commit and the exact rows being verified.
- *   3. Sets a `human-verification` commit status from the PR author's reaction once the
- *      workflow is rerun: thumbs-up passes, thumbs-down fails, and anything else is ignored.
+ *   3. Sets a `human-verification` commit status from the PR author's reaction:
+ *      thumbs-up passes, thumbs-down fails, and anything else is ignored.
  *
  * Dry run is the default. Nothing is written to GitHub unless VERIFICATION_APPLY=true.
  *
@@ -287,6 +287,15 @@ async function authorVerificationForComment(commentId: number, authorLogin: stri
   }
 }
 
+export async function listOpenPullRequestNumbers() {
+  const pullRequestNumbers: number[] = [];
+  for (let page = 1; ; page++) {
+    const pullRequests = await githubApi("GET", `/pulls?state=open&per_page=100&page=${page}`);
+    pullRequestNumbers.push(...pullRequests.map((pullRequest: any) => pullRequest.number));
+    if (pullRequests.length < 100) return pullRequestNumbers;
+  }
+}
+
 // --- Entry points ----------------------------------------------------------------------------
 
 function runLocally(baseRef: string, headRef: string) {
@@ -296,15 +305,11 @@ function runLocally(baseRef: string, headRef: string) {
   console.log(verificationStatus(items, "none"));
 }
 
-async function runInWorkflow(eventPath: string) {
-  const event = JSON.parse(readFileSync(eventPath, "utf8"));
-  const prNumber = Number(event.pull_request?.number ?? process.env.VERIFICATION_PR_NUMBER);
-  if (!Number.isInteger(prNumber) || prNumber <= 0) throw new Error("A positive pull request number is required.");
-  if (!applyChanges) console.log("Dry run: set repo variable VERIFICATION_APPLY=true to write to GitHub.");
-
+async function verifyPullRequest(prNumber: number) {
   const pr = await githubApi("GET", `/pulls/${prNumber}`);
   if (pr.state !== "open") throw new Error(`PR #${prNumber} is not open.`);
 
+  git("fetch", "--no-tags", "origin", `refs/pull/${prNumber}/head`);
   const items = collectChangesFromGit(pr.base.sha, pr.head.sha);
   const revision = revisionKey(items, pr.head.sha);
 
@@ -329,6 +334,39 @@ async function runInWorkflow(eventPath: string) {
     context: STATUS_CONTEXT,
     ...verificationStatus(items, verification),
   });
+}
+
+async function scanOpenPullRequests() {
+  const pullRequestNumbers = await listOpenPullRequestNumbers();
+  console.log(`Refreshing human verification for ${pullRequestNumbers.length} open pull requests.`);
+  const failures: number[] = [];
+
+  for (const prNumber of pullRequestNumbers) {
+    try {
+      await verifyPullRequest(prNumber);
+    } catch (error) {
+      failures.push(prNumber);
+      console.error(`PR #${prNumber}: ${error instanceof Error ? error.message : error}`);
+    }
+  }
+
+  if (failures.length > 0) {
+    throw new Error(`Verification failed for ${failures.length} open pull requests: ${failures.join(", ")}`);
+  }
+}
+
+async function runInWorkflow(eventPath: string) {
+  const event = JSON.parse(readFileSync(eventPath, "utf8"));
+  if (!applyChanges) console.log("Dry run: set repo variable VERIFICATION_APPLY=true to write to GitHub.");
+
+  if (process.env.GITHUB_EVENT_NAME === "schedule") {
+    await scanOpenPullRequests();
+    return;
+  }
+
+  const prNumber = Number(event.pull_request?.number ?? process.env.VERIFICATION_PR_NUMBER);
+  if (!Number.isInteger(prNumber) || prNumber <= 0) throw new Error("A positive pull request number is required.");
+  await verifyPullRequest(prNumber);
 }
 
 if (import.meta.main) {
