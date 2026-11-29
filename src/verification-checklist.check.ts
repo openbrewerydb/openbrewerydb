@@ -1,8 +1,8 @@
 // Self-check for verification-checklist.ts. Run with: npm run check:verification
 import assert from "node:assert/strict";
 import {
+  authorVerification,
   diffRows,
-  hasAuthorVerificationReaction,
   MAX_ITEMS,
   renderChecklist,
   revisionKey,
@@ -39,40 +39,54 @@ const itemsAfterPush = diffRows("data/nh.csv", baseCsv, headCsv.replace("999", "
 assert.notEqual(revisionKey(items, "new-head-sha"), revision);
 assert.notEqual(revisionKey(itemsAfterPush, "head-sha"), revision);
 
-// The bot comment is human-readable only: no fake checkboxes or hidden per-row tick keys.
-const comment = renderChecklist(items, revision, "contributor", "head-sha");
+// The bot comment is human-readable only: no fake checkboxes, hidden per-row tick keys, or visible commit details.
+const comment = renderChecklist(items, revision, "contributor");
 assert.match(comment, /obdb-verification-checklist:head-sha\./);
-assert.match(comment, /@contributor, please personally check every change/);
-assert.match(comment, /add a 👍 reaction/);
+assert.match(comment, /Hi @contributor! Please personally check each change/);
+assert.match(comment, /fine to use AI to gather information/);
+assert.match(comment, /add a 👎 and leave a note/);
 assert.match(comment, /- Update: Alpha \(Keene, New Hampshire\): brewery_type, phone/);
+assert.doesNotMatch(comment, /applies to commit/);
 assert.doesNotMatch(comment, /- \[[ xX]\]/);
 assert.doesNotMatch(comment, /<!-- k:/);
 
-// Status is pending until the author has reacted, and no-data PRs pass immediately.
-assert.equal(verificationStatus(items, false).state, "pending");
-assert.equal(verificationStatus(items, true).state, "success");
-assert.deepEqual(verificationStatus([], false), { state: "success", description: "No brewery data changes" });
-assert.match(renderChecklist([], revisionKey([], "head"), "contributor", "head"), /No brewery data changes\./);
+// Status is pending until the author has reacted, failure when they report a problem, and no-data PRs pass immediately.
+assert.equal(verificationStatus(items, "none").state, "pending");
+assert.equal(verificationStatus(items, "approved").state, "success");
+assert.equal(verificationStatus(items, "rejected").state, "failure");
+assert.deepEqual(verificationStatus([], "none"), { state: "success", description: "No brewery data changes" });
+assert.match(renderChecklist([], revisionKey([], "head"), "contributor"), /No brewery data changes\./);
 
-// Only a human thumbs-up from the PR author counts.
+// Only a human thumbs-up or thumbs-down from the PR author counts; thumbs-down wins if both are present.
 const reactions = [
   { content: "+1", user: { login: "maintainer", type: "User" } },
   { content: "+1", user: { login: "contributor", type: "Bot" } },
   { content: "heart", user: { login: "contributor", type: "User" } },
 ];
-assert.equal(hasAuthorVerificationReaction(reactions, "contributor"), false);
+assert.equal(authorVerification(reactions, "contributor"), "none");
 assert.equal(
-  hasAuthorVerificationReaction(
+  authorVerification(
     [...reactions, { content: "+1", user: { login: "contributor", type: "User" } }],
     "contributor",
   ),
-  true,
+  "approved",
+);
+assert.equal(
+  authorVerification(
+    [
+      ...reactions,
+      { content: "+1", user: { login: "contributor", type: "User" } },
+      { content: "-1", user: { login: "contributor", type: "User" } },
+    ],
+    "contributor",
+  ),
+  "rejected",
 );
 
 // PRs over the limit get no per-row verification path and a failing status.
 const hugeCsv = header + Array.from({ length: MAX_ITEMS + 1 }, (_, n) => `,Brewery ${n},micro,X,Y,\r\n`).join("");
 const hugeItems = diffRows("data/x.csv", header, hugeCsv);
-assert.equal(verificationStatus(hugeItems, true).state, "failure");
-assert.match(renderChecklist(hugeItems, revisionKey(hugeItems, "head"), "contributor", "head"), /split it into smaller PRs/);
+assert.equal(verificationStatus(hugeItems, "approved").state, "failure");
+assert.match(renderChecklist(hugeItems, revisionKey(hugeItems, "head"), "contributor"), /split it into smaller PRs/);
 
 console.log("verification-checklist: ok");

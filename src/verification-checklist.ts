@@ -5,8 +5,8 @@
  *   1. Compares the PR's CSV files with the base branch, row by row.
  *   2. Posts one bot-owned discussion comment listing each added/updated/removed brewery.
  *      The comment is tied to the PR head commit and the exact rows being verified.
- *   3. Sets a `human-verification` commit status that passes once the PR author reacts
- *      thumbs-up to that comment and the workflow is rerun.
+ *   3. Sets a `human-verification` commit status from the PR author's reaction once the
+ *      workflow is rerun: thumbs-up passes, thumbs-down fails, and anything else is ignored.
  *
  * Dry run is the default. Nothing is written to GitHub unless VERIFICATION_APPLY=true.
  *
@@ -28,6 +28,7 @@ const STATUS_CONTEXT = "human-verification";
 type CsvRow = Record<string, string>;
 type GitHubUser = { login?: string; type?: string };
 type Reaction = { content?: string; user?: GitHubUser };
+export type AuthorVerification = "approved" | "rejected" | "none";
 
 export type ChecklistItem = {
   file: string;
@@ -122,7 +123,7 @@ export function revisionKey(items: ChecklistItem[], headSha: string) {
 const commentMarker = (revision: string) => `${COMMENT_MARKER_PREFIX}${revision}${COMMENT_MARKER_SUFFIX}`;
 
 /** Renders the one bot-owned comment that the PR author reacts to after manual verification. */
-export function renderChecklist(items: ChecklistItem[], revision: string, authorLogin: string, headSha: string) {
+export function renderChecklist(items: ChecklistItem[], revision: string, authorLogin: string) {
   const lines = [commentMarker(revision), "## Human verification", ""];
 
   if (items.length > MAX_ITEMS) {
@@ -138,8 +139,8 @@ export function renderChecklist(items: ChecklistItem[], revision: string, author
   }
 
   lines.push(
-    `@${authorLogin}, please personally check every change below against its source (not automated).`,
-    `When every change has been checked, add a 👍 reaction to this comment. This comment applies to commit \`${headSha}\`; a new commit or changed rows require verification again.`,
+    `Hi @${authorLogin}! Please personally check each change below against its source, then add a 👍 to confirm the data is correct.`,
+    "It's fine to use AI to gather information, but this community dataset depends on human review—please make the final verification yourself. If something looks wrong, add a 👎 and leave a note.",
     "",
   );
 
@@ -157,27 +158,33 @@ export function renderChecklist(items: ChecklistItem[], revision: string, author
   return lines.join("\n");
 }
 
-export function verificationStatus(items: ChecklistItem[], authorVerified: boolean) {
+export function verificationStatus(items: ChecklistItem[], verification: AuthorVerification) {
   if (items.length > MAX_ITEMS) {
     return { state: "failure", description: `${items.length} changes; please split into PRs of at most ${MAX_ITEMS}` };
   }
   if (items.length === 0) return { state: "success", description: "No brewery data changes" };
+  if (verification === "rejected") {
+    return { state: "failure", description: `${items.length} changes need attention after PR author review` };
+  }
   return {
-    state: authorVerified ? "success" : "pending",
-    description: authorVerified
+    state: verification === "approved" ? "success" : "pending",
+    description: verification === "approved"
       ? `${items.length} changes verified by PR author`
       : `${items.length} changes awaiting PR author verification`,
   };
 }
 
-/** Only a human thumbs-up from the current PR author counts. */
-export function hasAuthorVerificationReaction(reactions: Reaction[], authorLogin: string) {
-  return reactions.some(
-    (reaction) =>
-      reaction.content === "+1" &&
-      reaction.user?.login === authorLogin &&
-      reaction.user?.type === "User",
+/**
+ * Only the current human PR author's reactions count. An explicit thumbs-down wins over
+ * thumbs-up because both reactions can be present at once, and a reported problem should block.
+ */
+export function authorVerification(reactions: Reaction[], authorLogin: string): AuthorVerification {
+  const authorReactions = reactions.filter(
+    (reaction) => reaction.user?.login === authorLogin && reaction.user?.type === "User",
   );
+  if (authorReactions.some((reaction) => reaction.content === "-1")) return "rejected";
+  if (authorReactions.some((reaction) => reaction.content === "+1")) return "approved";
+  return "none";
 }
 
 // --- Reading the PR's changes from git -------------------------------------------------------
@@ -261,11 +268,12 @@ async function ensureChecklistComment(prNumber: number, revision: string, body: 
   return existing;
 }
 
-async function authorThumbsUpExists(commentId: number, authorLogin: string) {
+async function authorVerificationForComment(commentId: number, authorLogin: string) {
+  const reactions: Reaction[] = [];
   for (let page = 1; ; page++) {
-    const reactions = await githubApi("GET", `/issues/comments/${commentId}/reactions?per_page=100&page=${page}`);
-    if (hasAuthorVerificationReaction(reactions, authorLogin)) return true;
-    if (reactions.length < 100) return false;
+    const pageReactions = await githubApi("GET", `/issues/comments/${commentId}/reactions?per_page=100&page=${page}`);
+    reactions.push(...pageReactions);
+    if (pageReactions.length < 100) return authorVerification(reactions, authorLogin);
   }
 }
 
@@ -274,8 +282,8 @@ async function authorThumbsUpExists(commentId: number, authorLogin: string) {
 function runLocally(baseRef: string, headRef: string) {
   const items = collectChangesFromGit(baseRef, headRef);
   const revision = revisionKey(items, headRef);
-  console.log(renderChecklist(items, revision, "pr-author", headRef));
-  console.log(verificationStatus(items, false));
+  console.log(renderChecklist(items, revision, "pr-author"));
+  console.log(verificationStatus(items, "none"));
 }
 
 async function runInWorkflow(eventPath: string) {
@@ -298,18 +306,18 @@ async function runInWorkflow(eventPath: string) {
     description: "Refreshing human verification",
   });
 
-  let authorVerified = false;
+  let verification: AuthorVerification = "none";
   if (items.length > 0) {
-    const body = renderChecklist(items, revision, pr.user.login, pr.head.sha);
+    const body = renderChecklist(items, revision, pr.user.login);
     const comment = await ensureChecklistComment(prNumber, revision, body);
     if (items.length <= MAX_ITEMS && typeof comment.id === "number") {
-      authorVerified = await authorThumbsUpExists(comment.id, pr.user.login);
+      verification = await authorVerificationForComment(comment.id, pr.user.login);
     }
   }
 
   await writeToGitHub("POST", `/statuses/${pr.head.sha}`, {
     context: STATUS_CONTEXT,
-    ...verificationStatus(items, authorVerified),
+    ...verificationStatus(items, verification),
   });
 }
 

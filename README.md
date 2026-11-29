@@ -142,7 +142,7 @@ For information on contributing to this project, please see the [contributing gu
 1. Fork the repository
 2. Add or update breweries in the CSV (Excel, Google Sheets)
 3. Submit a Pull Request
-4. For brewery changes, personally check each change in the bot's **Human verification** comment and react 👍 after checking them all; see the [contributing guide](CONTRIBUTING.md#human-verification-checklist) for details
+4. For brewery changes, personally check each change in the bot's **Human verification** comment and react 👍 after checking them all, or 👎 if something looks wrong; see the [contributing guide](CONTRIBUTING.md#human-verification-checklist) for details
 
 ### Tips
 
