@@ -1,13 +1,12 @@
 /**
  * Human verification checklist for brewery data pull requests.
  *
- * For every PR that changes `data/**\/*.csv`, this script:
+ * For every PR, this script:
  *   1. Compares the PR's CSV files with the base branch, row by row.
- *   2. Writes a checklist (one item per added/updated/removed brewery) into the PR description.
- *      The contributor ticks each item after checking that change by hand.
- *   3. Sets a `human-verification` commit status that passes once every item is ticked.
- *   4. When the description is edited, records who ticked what (and when) in a log comment
- *      that only maintainers can edit, so they can spot ticking done in bulk or by a bot.
+ *   2. Posts one bot-owned discussion comment listing each added/updated/removed brewery.
+ *      The comment is tied to the PR head commit and the exact rows being verified.
+ *   3. Sets a `human-verification` commit status that passes once the PR author reacts
+ *      thumbs-up to that comment and the workflow is rerun.
  *
  * Dry run is the default. Nothing is written to GitHub unless VERIFICATION_APPLY=true.
  *
@@ -19,17 +18,16 @@ import { createHash } from "node:crypto";
 import { readFileSync } from "node:fs";
 import Papa from "papaparse";
 
-// The checklist lives between these markers so it can be found and replaced on each run
-// without touching the rest of the PR description.
-export const CHECKLIST_START = "<!-- obdb-verification:start -->";
-export const CHECKLIST_END = "<!-- obdb-verification:end -->";
-const TICK_LOG_MARKER = "<!-- obdb-verification-log -->";
+const COMMENT_MARKER_PREFIX = "<!-- obdb-verification-checklist:";
+const COMMENT_MARKER_SUFFIX = " -->";
+const ACTIONS_BOT_LOGIN = "github-actions[bot]";
 
 export const MAX_ITEMS = 200;
 const STATUS_CONTEXT = "human-verification";
-const BULK_TICK_THRESHOLD = 10;
 
 type CsvRow = Record<string, string>;
+type GitHubUser = { login?: string; type?: string };
+type Reaction = { content?: string; user?: GitHubUser };
 
 export type ChecklistItem = {
   file: string;
@@ -38,19 +36,17 @@ export type ChecklistItem = {
   location: string;
   changedFields: string[];
   /**
-   * Identifies the checkbox, written as a hidden `<!-- k:... -->` comment after the item.
-   * Format: `<brewery identity hash>.<row content hash>`.
-   * The content hash is part of the key so that, when a contributor pushes a new edit to a row,
-   * the key changes and the old tick no longer matches. That row has to be checked again.
+   * Stable identity plus row-content hash. The content hash makes a changed row part of
+   * a new verification revision, so an old author reaction cannot approve the new row.
    */
-  tickKey: string;
+  rowKey: string;
 };
 
 const sha1 = (text: string) => createHash("sha1").update(text).digest("hex");
 
 /**
  * CSV values come from untrusted contributors and end up in Markdown. Removing these characters
- * keeps a brewery name from breaking the layout, or from faking a `<!-- k:... -->` tick key.
+ * keeps a brewery name from breaking the layout or falsifying checklist structure.
  */
 export const sanitize = (text = "") => text.replace(/[<>`[\]|\r\n]/g, "").trim();
 
@@ -92,7 +88,7 @@ export function diffRows(file: string, baseCsv: string, headCsv: string): Checkl
     breweryName: sanitize(row.name),
     location: [row.city, row.state_province].map(sanitize).filter(Boolean).join(", "),
     changedFields: changedFields.map(sanitize),
-    tickKey: `${sha1(`${file}|${identity}`).slice(0, 12)}.${sha1(JSON.stringify(row)).slice(0, 8)}`,
+    rowKey: `${sha1(`${file}|${identity}`).slice(0, 12)}.${sha1(JSON.stringify(row)).slice(0, 8)}`,
   });
 
   const items: ChecklistItem[] = [];
@@ -115,43 +111,36 @@ export function diffRows(file: string, baseCsv: string, headCsv: string): Checkl
 }
 
 /**
- * The key for the "I personally checked..." attestation is built from every item key, so it
- * resets whenever any item is added, removed, or changed.
+ * Identifies the exact verification contract: this head commit plus these rows.
+ * The base branch can move while the head SHA stays fixed, so the row keys are part of it.
  */
-export function attestationKey(items: ChecklistItem[]) {
-  const allItemKeys = items.map((item) => item.tickKey).join();
-  return `attest.${sha1(allItemKeys).slice(0, 8)}`;
+export function revisionKey(items: ChecklistItem[], headSha: string) {
+  const rowKeys = items.map((item) => item.rowKey).join();
+  return `${headSha}.${sha1(rowKeys).slice(0, 8)}`;
 }
 
-/** All keys that must be ticked for the PR to pass: the attestation plus one per item. */
-export function requiredTickKeys(items: ChecklistItem[]) {
-  return new Set([attestationKey(items), ...items.map((item) => item.tickKey)]);
-}
+const commentMarker = (revision: string) => `${COMMENT_MARKER_PREFIX}${revision}${COMMENT_MARKER_SUFFIX}`;
 
-/** Finds every ticked checkbox in a PR description and returns its hidden key. */
-export function findTickedKeys(body = "") {
-  const tickedLine = /^\s*[-*] \[[xX]\] .*<!-- k:([\w.]+) -->\s*$/gm;
-  return new Set([...body.matchAll(tickedLine)].map((match) => match[1]));
-}
-
-export function renderChecklist(items: ChecklistItem[], tickedKeys: Set<string>) {
-  const checkbox = (key: string) => (tickedKeys.has(key) ? "- [x]" : "- [ ]");
-  const lines = [CHECKLIST_START, "## Human verification", ""];
+/** Renders the one bot-owned comment that the PR author reacts to after manual verification. */
+export function renderChecklist(items: ChecklistItem[], revision: string, authorLogin: string, headSha: string) {
+  const lines = [commentMarker(revision), "## Human verification", ""];
 
   if (items.length > MAX_ITEMS) {
     lines.push(
       `This PR changes ${items.length} breweries (limit ${MAX_ITEMS}). ` +
         "Please split it into smaller PRs so each change can be verified.",
-      CHECKLIST_END,
     );
     return lines.join("\n");
   }
+  if (items.length === 0) {
+    lines.push("No brewery data changes.");
+    return lines.join("\n");
+  }
 
-  const attestation = attestationKey(items);
   lines.push(
-    "Tick each item only after you have personally checked it against its source. Ticks reset when a row changes.",
+    `@${authorLogin}, please personally check every change below against its source (not automated).`,
+    `When every change has been checked, add a 👍 reaction to this comment. This comment applies to commit \`${headSha}\`; a new commit or changed rows require verification again.`,
     "",
-    `${checkbox(attestation)} **I personally checked each change below against its source (not automated).** <!-- k:${attestation} -->`,
   );
 
   let currentFile = "";
@@ -162,31 +151,33 @@ export function renderChecklist(items: ChecklistItem[], tickedKeys: Set<string>)
     }
     const location = item.location ? ` (${item.location})` : "";
     const fields = item.changedFields.length > 0 ? `: ${item.changedFields.join(", ")}` : "";
-    lines.push(`${checkbox(item.tickKey)} ${item.action}: ${item.breweryName}${location}${fields} <!-- k:${item.tickKey} -->`);
+    lines.push(`- ${item.action}: ${item.breweryName}${location}${fields}`);
   }
 
-  lines.push(CHECKLIST_END);
   return lines.join("\n");
 }
 
-/** Replaces the checklist section in the PR description, or appends it if it isn't there yet. */
-export function replaceChecklistInBody(body: string, checklist: string) {
-  const start = body.indexOf(CHECKLIST_START);
-  const end = body.indexOf(CHECKLIST_END, start);
-  if (start === -1 || end === -1) return `${body.trimEnd()}\n\n${checklist}\n`;
-  return body.slice(0, start) + checklist + body.slice(end + CHECKLIST_END.length);
-}
-
-export function verificationStatus(items: ChecklistItem[], tickedKeys: Set<string>) {
+export function verificationStatus(items: ChecklistItem[], authorVerified: boolean) {
   if (items.length > MAX_ITEMS) {
     return { state: "failure", description: `${items.length} changes; please split into PRs of at most ${MAX_ITEMS}` };
   }
-  const required = requiredTickKeys(items);
-  const tickedCount = [...required].filter((key) => tickedKeys.has(key)).length;
+  if (items.length === 0) return { state: "success", description: "No brewery data changes" };
   return {
-    state: tickedCount === required.size ? "success" : "pending",
-    description: `${tickedCount}/${required.size} verified`,
+    state: authorVerified ? "success" : "pending",
+    description: authorVerified
+      ? `${items.length} changes verified by PR author`
+      : `${items.length} changes awaiting PR author verification`,
   };
+}
+
+/** Only a human thumbs-up from the current PR author counts. */
+export function hasAuthorVerificationReaction(reactions: Reaction[], authorLogin: string) {
+  return reactions.some(
+    (reaction) =>
+      reaction.content === "+1" &&
+      reaction.user?.login === authorLogin &&
+      reaction.user?.type === "User",
+  );
 }
 
 // --- Reading the PR's changes from git -------------------------------------------------------
@@ -220,7 +211,7 @@ export function collectChangesFromGit(baseRef: string, headRef: string) {
 
 // --- GitHub API ------------------------------------------------------------------------------
 
-async function githubApi(method: string, path: string, body?: unknown) {
+async function githubApi(method: string, path: string, body?: unknown): Promise<any> {
   const response = await fetch(`https://api.github.com/repos/${process.env.GITHUB_REPOSITORY}${path}`, {
     method,
     headers: {
@@ -242,24 +233,39 @@ async function writeToGitHub(method: string, path: string, body: unknown) {
   console.log(`[dry-run] ${method} ${path}\n${JSON.stringify(body, null, 2)}`);
 }
 
-async function appendToTickLog(prNumber: number, row: string) {
-  const header = [
-    TICK_LOG_MARKER,
-    "## Human verification log",
-    "",
-    "| Time (UTC) | Who | Account type | Ticked | Unticked | Since PR opened | Flag |",
-    "|---|---|---|---|---|---|---|",
-  ].join("\n");
+const isActionsBotComment = (comment: any) =>
+  comment.user?.login === ACTIONS_BOT_LOGIN && comment.user?.type === "Bot";
 
+async function findChecklistComment(prNumber: number, revision: string) {
+  const marker = commentMarker(revision);
   for (let page = 1; ; page++) {
     const comments = await githubApi("GET", `/issues/${prNumber}/comments?per_page=100&page=${page}`);
-    // Only trust a log comment posted by the bot, since anyone could post a comment containing the marker.
-    const logComment = comments.find((c: any) => c.user.type === "Bot" && c.body.startsWith(TICK_LOG_MARKER));
-    if (logComment) {
-      return writeToGitHub("PATCH", `/issues/comments/${logComment.id}`, { body: `${logComment.body}\n${row}` });
-    }
-    const isLastPage = comments.length < 100;
-    if (isLastPage) return writeToGitHub("POST", `/issues/${prNumber}/comments`, { body: `${header}\n${row}` });
+    // Only trust the expected Actions bot. Anyone can copy the hidden marker into a comment.
+    const checklistComment = comments.find(
+      (comment: any) => isActionsBotComment(comment) && comment.body.startsWith(marker),
+    );
+    if (checklistComment) return checklistComment;
+    if (comments.length < 100) return undefined;
+  }
+}
+
+async function ensureChecklistComment(prNumber: number, revision: string, body: string) {
+  const existing = await findChecklistComment(prNumber, revision);
+  if (!existing) {
+    return (await writeToGitHub("POST", `/issues/${prNumber}/comments`, { body })) ?? { id: undefined, body };
+  }
+  if (existing.body !== body) {
+    await writeToGitHub("PATCH", `/issues/comments/${existing.id}`, { body });
+    return { ...existing, body };
+  }
+  return existing;
+}
+
+async function authorThumbsUpExists(commentId: number, authorLogin: string) {
+  for (let page = 1; ; page++) {
+    const reactions = await githubApi("GET", `/issues/comments/${commentId}/reactions?per_page=100&page=${page}`);
+    if (hasAuthorVerificationReaction(reactions, authorLogin)) return true;
+    if (reactions.length < 100) return false;
   }
 }
 
@@ -267,54 +273,44 @@ async function appendToTickLog(prNumber: number, row: string) {
 
 function runLocally(baseRef: string, headRef: string) {
   const items = collectChangesFromGit(baseRef, headRef);
-  console.log(renderChecklist(items, new Set()));
-  console.log(verificationStatus(items, new Set()));
+  const revision = revisionKey(items, headRef);
+  console.log(renderChecklist(items, revision, "pr-author", headRef));
+  console.log(verificationStatus(items, false));
 }
 
 async function runInWorkflow(eventPath: string) {
   const event = JSON.parse(readFileSync(eventPath, "utf8"));
-  const prNumber = event.pull_request.number;
+  const prNumber = Number(event.pull_request?.number ?? process.env.VERIFICATION_PR_NUMBER);
+  if (!Number.isInteger(prNumber) || prNumber <= 0) throw new Error("A positive pull request number is required.");
   if (!applyChanges) console.log("Dry run: set repo variable VERIFICATION_APPLY=true to write to GitHub.");
 
-  // Fetch the PR fresh instead of using the event payload: runs are queued per PR, so by the time
-  // this one starts the description may have changed again.
   const pr = await githubApi("GET", `/pulls/${prNumber}`);
-  const currentBody: string = pr.body ?? "";
+  if (pr.state !== "open") throw new Error(`PR #${prNumber} is not open.`);
 
   const items = collectChangesFromGit(pr.base.sha, pr.head.sha);
-  const required = requiredTickKeys(items);
-  // Only count ticks whose key matches a current change. Ticks on rows changed since, or on
-  // lines typed in by hand, are dropped.
-  const tickedKeys = new Set([...findTickedKeys(currentBody)].filter((key) => required.has(key)));
+  const revision = revisionKey(items, pr.head.sha);
 
-  // Edits made with the workflow's GITHUB_TOKEN don't trigger new workflow runs, so this can't loop.
-  const updatedBody = replaceChecklistInBody(currentBody, renderChecklist(items, tickedKeys));
-  if (updatedBody !== currentBody) await writeToGitHub("PATCH", `/pulls/${prNumber}`, { body: updatedBody });
+  // Clear any older success on this SHA before doing work that can fail. The final status below
+  // is the only place success is written for this revision.
+  await writeToGitHub("POST", `/statuses/${pr.head.sha}`, {
+    context: STATUS_CONTEXT,
+    state: "pending",
+    description: "Refreshing human verification",
+  });
+
+  let authorVerified = false;
+  if (items.length > 0) {
+    const body = renderChecklist(items, revision, pr.user.login, pr.head.sha);
+    const comment = await ensureChecklistComment(prNumber, revision, body);
+    if (items.length <= MAX_ITEMS && typeof comment.id === "number") {
+      authorVerified = await authorThumbsUpExists(comment.id, pr.user.login);
+    }
+  }
 
   await writeToGitHub("POST", `/statuses/${pr.head.sha}`, {
     context: STATUS_CONTEXT,
-    ...verificationStatus(items, tickedKeys),
+    ...verificationStatus(items, authorVerified),
   });
-
-  // GitHub includes the previous description only when the description itself was edited
-  // (not the title), which lets us work out what this edit ticked.
-  const previousBody = event.changes?.body?.from;
-  if (event.action !== "edited" || previousBody === undefined) return;
-
-  const tickedBefore = findTickedKeys(previousBody);
-  const newlyTicked = [...tickedKeys].filter((key) => !tickedBefore.has(key)).length;
-  const newlyUnticked = [...tickedBefore].filter((key) => required.has(key) && !tickedKeys.has(key)).length;
-  if (newlyTicked === 0 && newlyUnticked === 0) return;
-
-  const tickedEverythingAtOnce = newlyTicked > 1 && newlyTicked === required.size;
-  const flag = newlyTicked >= BULK_TICK_THRESHOLD || tickedEverythingAtOnce ? "**BULK**" : "";
-  const minutesSinceOpened = Math.round((Date.now() - Date.parse(pr.created_at)) / 60_000);
-  const timestamp = new Date().toISOString().slice(0, 19).replace("T", " ");
-
-  await appendToTickLog(
-    prNumber,
-    `| ${timestamp} | @${event.sender.login} | ${event.sender.type} | ${newlyTicked} | ${newlyUnticked} | ${minutesSinceOpened} min | ${flag} |`,
-  );
 }
 
 if (import.meta.main) {

@@ -2,11 +2,10 @@
 import assert from "node:assert/strict";
 import {
   diffRows,
-  findTickedKeys,
+  hasAuthorVerificationReaction,
   MAX_ITEMS,
   renderChecklist,
-  replaceChecklistInBody,
-  requiredTickKeys,
+  revisionKey,
   verificationStatus,
 } from "./verification-checklist.ts";
 
@@ -20,7 +19,7 @@ const headCsv =
   header +
   "a1,Alpha,closed,Keene,New Hampshire,999\r\n" + // updated
   "b2,Beta,micro,Dover,New Hampshire,222\r\n" + //   unchanged
-  ",New <!-- k:x --> Brew,micro,Lee,New Hampshire,\r\n"; // added, with no id, and a name trying to inject a fake key
+  ",New <!-- k:x --> Brew,micro,Lee,New Hampshire,\r\n"; // added, with a name trying to inject structure
 //                                                          Gamma is removed
 
 // Detects adds, updates and removes, and sanitizes untrusted names.
@@ -34,28 +33,46 @@ assert.deepEqual(
   ],
 );
 
-// Status is pending until every box, including the attestation, is ticked.
-const allKeys = requiredTickKeys(items);
-assert.equal(allKeys.size, 4);
-assert.equal(verificationStatus(items, new Set()).state, "pending");
-const fullyTicked = renderChecklist(items, allKeys);
-assert.deepEqual(findTickedKeys(fullyTicked), allKeys);
-assert.equal(verificationStatus(items, findTickedKeys(fullyTicked)).state, "success");
-
-// The checklist is appended once, then replaced in place without touching the rest of the description.
-const body = replaceChecklistInBody("Contributor's description", fullyTicked);
-assert.equal(replaceChecklistInBody(body, fullyTicked), body);
-assert.ok(replaceChecklistInBody(body, renderChecklist(items, new Set())).startsWith("Contributor's description"));
-
-// Re-pushing a change to Alpha clears Alpha's tick and the attestation; Add and Remove keep theirs.
+// The contract is tied both to the head commit and the exact rows. A push or row edit is a new revision.
+const revision = revisionKey(items, "head-sha");
 const itemsAfterPush = diffRows("data/nh.csv", baseCsv, headCsv.replace("999", "998"));
-const ticksStillValid = new Set([...allKeys].filter((key) => requiredTickKeys(itemsAfterPush).has(key)));
-assert.equal(verificationStatus(itemsAfterPush, ticksStillValid).description, "2/4 verified");
+assert.notEqual(revisionKey(items, "new-head-sha"), revision);
+assert.notEqual(revisionKey(itemsAfterPush, "head-sha"), revision);
 
-// PRs over the limit get no checkboxes and a failing status.
+// The bot comment is human-readable only: no fake checkboxes or hidden per-row tick keys.
+const comment = renderChecklist(items, revision, "contributor", "head-sha");
+assert.match(comment, /obdb-verification-checklist:head-sha\./);
+assert.match(comment, /@contributor, please personally check every change/);
+assert.match(comment, /add a 👍 reaction/);
+assert.match(comment, /- Update: Alpha \(Keene, New Hampshire\): brewery_type, phone/);
+assert.doesNotMatch(comment, /- \[[ xX]\]/);
+assert.doesNotMatch(comment, /<!-- k:/);
+
+// Status is pending until the author has reacted, and no-data PRs pass immediately.
+assert.equal(verificationStatus(items, false).state, "pending");
+assert.equal(verificationStatus(items, true).state, "success");
+assert.deepEqual(verificationStatus([], false), { state: "success", description: "No brewery data changes" });
+assert.match(renderChecklist([], revisionKey([], "head"), "contributor", "head"), /No brewery data changes\./);
+
+// Only a human thumbs-up from the PR author counts.
+const reactions = [
+  { content: "+1", user: { login: "maintainer", type: "User" } },
+  { content: "+1", user: { login: "contributor", type: "Bot" } },
+  { content: "heart", user: { login: "contributor", type: "User" } },
+];
+assert.equal(hasAuthorVerificationReaction(reactions, "contributor"), false);
+assert.equal(
+  hasAuthorVerificationReaction(
+    [...reactions, { content: "+1", user: { login: "contributor", type: "User" } }],
+    "contributor",
+  ),
+  true,
+);
+
+// PRs over the limit get no per-row verification path and a failing status.
 const hugeCsv = header + Array.from({ length: MAX_ITEMS + 1 }, (_, n) => `,Brewery ${n},micro,X,Y,\r\n`).join("");
 const hugeItems = diffRows("data/x.csv", header, hugeCsv);
-assert.equal(verificationStatus(hugeItems, new Set()).state, "failure");
-assert.equal(findTickedKeys(renderChecklist(hugeItems, requiredTickKeys(hugeItems))).size, 0);
+assert.equal(verificationStatus(hugeItems, true).state, "failure");
+assert.match(renderChecklist(hugeItems, revisionKey(hugeItems, "head"), "contributor", "head"), /split it into smaller PRs/);
 
 console.log("verification-checklist: ok");

@@ -51,13 +51,30 @@ During the discussion, you may be asked to make some changes to your pull reques
 
 If so, add more commits to your branch and push them – they will automatically go into the existing pull request!
 
-Opening a pull request will trigger a Github Action build to check the validity of all links in the project. After the build completes, **please ensure that the build has passed**. If the build did not pass, please view the Github Action log and correct any errors that were found in your contribution.
+Opening a pull request will trigger a Github Action build to validate the CSV data. After the build completes, **please ensure that the build has passed**. If the build did not pass, please view the Github Action log and correct any errors that were found in your contribution.
 
 ### Human verification checklist
 
-Pull requests that change files in `data/` get a **Human verification** checklist added to their description, with one item per brewery added, updated, or removed. Tick each item only after you have personally checked that change against its source, then tick the attestation at the top. The `human-verification` check passes once every box is ticked. If you push a change to a row, its tick is cleared so that it can be checked again.
+Pull requests that change brewery data get a **Human verification** comment from the workflow bot. The comment lists each brewery added, updated, or removed. As the pull request author:
 
-Every tick is logged in a comment with who made it and when. Pull requests that change more than 200 breweries won't get a checklist; please split them into smaller pull requests.
+1. Personally check every listed change against its source. Do not use automation as a substitute for checking the source.
+2. Add a 👍 reaction to the bot's current **Human verification** comment only after every listed change has been checked.
+
+A maintainer then reruns the verification workflow to refresh the `human-verification` status. Reactions do not start Github Actions by themselves, so the status does not update until that rerun. The maintainer's approving pull request review is a separate requirement.
+
+The verification comment applies to the current pull request commit and exact rows. If you push another commit or change the rows, the bot posts a new comment and you must check and react again. Reactions to older comments do not count. Pull requests that change more than 200 breweries fail verification; please split them into smaller pull requests. Pull requests that do not change brewery data pass `human-verification` automatically and do not need the reaction.
+
+### Maintainer verification operations
+
+To enroll or refresh an existing pull request, run the **Human verification checklist** workflow manually with its pull request number, for example:
+
+```sh
+gh workflow run verification-checklist.yml -f pr_number=123
+```
+
+The manual trigger is available after the workflow exists on the default branch. Workflow writes remain dry-run-only until the repository variable `VERIFICATION_APPLY` is set to `true`. After rollout, `human-verification` should be required by branch protection or the repository ruleset in addition to the existing approving-review requirement.
+
+Because reactions do not trigger Github Actions, removing a reaction does not automatically revoke an already-successful status. Maintainers should rerun the workflow before merging if the verification state may have changed.
 
 Thanks for being a part of this project, and we look forward to hearing from you soon! 🍻
 

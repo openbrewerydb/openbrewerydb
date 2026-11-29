@@ -142,6 +142,7 @@ For information on contributing to this project, please see the [contributing gu
 1. Fork the repository
 2. Add or update breweries in the CSV (Excel, Google Sheets)
 3. Submit a Pull Request
+4. For brewery changes, personally check each change in the bot's **Human verification** comment and react 👍 after checking them all; see the [contributing guide](CONTRIBUTING.md#human-verification-checklist) for details
 
 ### Tips
 
@@ -237,7 +238,7 @@ ORDER BY state_province, city;
 The dataset is updated regularly through community contributions. Each update goes through the following process:
 
 1. Community members submit new breweries or updates via pull requests
-2. Changes are reviewed and validated
+2. Changes are validated, personally verified by the pull request author through the human-verification contract, and reviewed by a maintainer
 3. Upon approval, changes are merged and new dataset files are generated
 4. The API is updated (currently manual for reasons) with the new data
 
