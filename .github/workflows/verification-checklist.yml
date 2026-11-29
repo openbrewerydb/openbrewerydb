@@ -14,8 +14,8 @@ on:
   workflow_dispatch:
     inputs:
       pr_number:
-        description: Open pull request number to verify
-        required: true
+        description: Open pull request number to verify (blank refreshes every open pull request)
+        required: false
         type: number
 
   # Most data PRs come from forks, and a plain `pull_request` run on a fork only gets a

@@ -359,13 +359,13 @@ async function runInWorkflow(eventPath: string) {
   const event = JSON.parse(readFileSync(eventPath, "utf8"));
   if (!applyChanges) console.log("Dry run: set repo variable VERIFICATION_APPLY=true to write to GitHub.");
 
-  if (process.env.GITHUB_EVENT_NAME === "schedule") {
+  const prNumber = Number(event.pull_request?.number ?? process.env.VERIFICATION_PR_NUMBER);
+  // Scheduled ticks and a blank workflow_dispatch both refresh every open pull request.
+  if (process.env.GITHUB_EVENT_NAME === "schedule" || !Number.isInteger(prNumber) || prNumber <= 0) {
     await scanOpenPullRequests();
     return;
   }
 
-  const prNumber = Number(event.pull_request?.number ?? process.env.VERIFICATION_PR_NUMBER);
-  if (!Number.isInteger(prNumber) || prNumber <= 0) throw new Error("A positive pull request number is required.");
   await verifyPullRequest(prNumber);
 }
 
