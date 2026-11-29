@@ -164,13 +164,6 @@ Any feedback, please [email me](mailto:chris@openbrewerydb.org).
 
 Cheers! 🍻
 
-## 📊 Project Status
-
-- **Status**: Active
-- **Last Dataset Update**: 2024
-- **Maintenance**: Actively maintained through community contributions
-- **Dataset Size**: 8,000+ breweries
-- **Coverage**: United States, with growing international data
 
 ## 🔧 Requirements
 
@@ -371,10 +364,10 @@ This project follows the [all-contributors](https://github.com/all-contributors/
 
 ## 📊 Statistics
 
-> Last updated: 2026-10-28
+> Last updated: 2026-11-29
 
 ### Overview
-- Total Breweries: 12,727
+- Total Breweries: 12,726
 - Data Completeness: 79.0%
 
 ### 🏛 Top 10 States by Brewery Count
@@ -394,11 +387,11 @@ This project follows the [all-contributors](https://github.com/all-contributors/
 ### 🍺 Brewery Types Distribution
 | Type | Count | Percentage |
 |------|--------|------------|
-| micro | 6,273 | 49.3% |
-| brewpub | 3,949 | 31.0% |
+| micro | 6,276 | 49.3% |
+| brewpub | 3,950 | 31.0% |
 | closed | 650 | 5.1% |
-| planning | 634 | 5.0% |
-| contract | 628 | 4.9% |
+| planning | 631 | 5.0% |
+| contract | 626 | 4.9% |
 | regional | 233 | 1.8% |
 | large | 141 | 1.1% |
 | proprietor | 67 | 0.5% |
@@ -425,7 +418,7 @@ This project follows the [all-contributors](https://github.com/all-contributors/
 ### 🌍 By Country
 | Country | Count | Percentage |
 |---------|------------|------------|
-| United States | 8,337 | 65.5% |
+| United States | 8,336 | 65.5% |
 | Germany | 1,445 | 11.4% |
 | Netherlands | 841 | 6.6% |
 | Australia | 514 | 4.0% |
@@ -461,7 +454,7 @@ This project follows the [all-contributors](https://github.com/all-contributors/
 | address_1 | 94.0% |
 | website_url | 89.0% |
 | phone | 87.0% |
-| longitude | 75.0% |
-| latitude | 75.0% |
+| longitude | 76.0% |
+| latitude | 76.0% |
 | address_2 | 3.0% |
 | address_3 | 0.0% |
