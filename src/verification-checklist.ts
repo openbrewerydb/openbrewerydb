@@ -141,9 +141,9 @@ export function renderChecklist(items: ChecklistItem[], revision: string, author
   lines.push(
     `Hi **@${authorLogin}**!`,
     "",
-    "While it's fine to use AI to gather information, please make the final verification yourself.",
-    "",
     "Open Brewery DB depends on **human** review, so please take the time to verify each change below against its source.",
+    "",
+    "While it's fine to use AI to gather information, please make the final verification yourself.",
     "",
     "When you're done:",
     "",
