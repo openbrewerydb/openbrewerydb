@@ -42,9 +42,12 @@ assert.notEqual(revisionKey(itemsAfterPush, "head-sha"), revision);
 // The bot comment is human-readable only: no fake checkboxes, hidden per-row tick keys, or visible commit details.
 const comment = renderChecklist(items, revision, "contributor");
 assert.match(comment, /obdb-verification-checklist:head-sha\./);
-assert.match(comment, /Hi @contributor! Please personally check each change/);
-assert.match(comment, /fine to use AI to gather information/);
-assert.match(comment, /add a 👎 and leave a note/);
+assert.match(comment, /@contributor/);
+assert.match(comment, /human/i);
+assert.match(comment, /AI/);
+assert.match(comment, /^- .*👍/m);
+assert.match(comment, /^- .*👎/m);
+assert.match(comment, /### Changes to verify/);
 assert.match(comment, /- Update: Alpha \(Keene, New Hampshire\): brewery_type, phone/);
 assert.doesNotMatch(comment, /applies to commit/);
 assert.doesNotMatch(comment, /- \[[ xX]\]/);

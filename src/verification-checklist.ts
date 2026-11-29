@@ -139,9 +139,19 @@ export function renderChecklist(items: ChecklistItem[], revision: string, author
   }
 
   lines.push(
-    `Hi @${authorLogin}! Please personally check each change below against its source, then add a 👍 to confirm the data is correct.`,
-    "It's fine to use AI to gather information, but this community dataset depends on human review—please make the final verification yourself. If something looks wrong, add a 👎 and leave a note.",
+    `Hi **@${authorLogin}**!`,
     "",
+    "While it's fine to use AI to gather information, please make the final verification yourself.",
+    "",
+    "Open Brewery DB depends on **human** review, so please take the time to verify each change below against its source.",
+    "",
+    "When you're done:",
+    "",
+    "- Add a 👍 to this comment if everything looks correct.",
+    "- Add a 👎 and leave a note if something looks wrong.",
+    "",
+    "",
+    "### Changes to verify",
   );
 
   let currentFile = "";
