@@ -38,6 +38,9 @@ export const BREWERY_TYPES = [
 export const papaParseOptions = {
   header: true,
   skipEmptyLines: true,
+  // Papa guesses one newline style per file, so LF rows in a CRLF file merge
+  // into one record and are silently dropped. Normalize before parsing.
+  beforeFirstChunk: (chunk: string) => chunk.replace(/\r\n/g, "\n"),
   dynamicTyping: {
     postal_code: false,
     longitude: true,
