@@ -142,6 +142,7 @@ For information on contributing to this project, please see the [contributing gu
 1. Fork the repository
 2. Add or update breweries in the CSV (Excel, Google Sheets)
 3. Submit a Pull Request
+4. For brewery changes, personally check each change in the bot's **Human verification** comment and react 👍 after checking them all, or 👎 if something looks wrong; see the [contributing guide](CONTRIBUTING.md#human-verification-checklist) for details
 
 ### Tips
 
@@ -163,13 +164,6 @@ Any feedback, please [email me](mailto:chris@openbrewerydb.org).
 
 Cheers! 🍻
 
-## 📊 Project Status
-
-- **Status**: Active
-- **Last Dataset Update**: 2024
-- **Maintenance**: Actively maintained through community contributions
-- **Dataset Size**: 8,000+ breweries
-- **Coverage**: United States, with growing international data
 
 ## 🔧 Requirements
 
@@ -237,7 +231,7 @@ ORDER BY state_province, city;
 The dataset is updated regularly through community contributions. Each update goes through the following process:
 
 1. Community members submit new breweries or updates via pull requests
-2. Changes are reviewed and validated
+2. Changes are validated, personally verified by the pull request author through the human-verification contract, and reviewed by a maintainer
 3. Upon approval, changes are merged and new dataset files are generated
 4. The API is updated (currently manual for reasons) with the new data
 
@@ -370,10 +364,10 @@ This project follows the [all-contributors](https://github.com/all-contributors/
 
 ## 📊 Statistics
 
-> Last updated: 2026-10-28
+> Last updated: 2026-11-30
 
 ### Overview
-- Total Breweries: 12,727
+- Total Breweries: 12,735
 - Data Completeness: 79.0%
 
 ### 🏛 Top 10 States by Brewery Count
@@ -393,17 +387,17 @@ This project follows the [all-contributors](https://github.com/all-contributors/
 ### 🍺 Brewery Types Distribution
 | Type | Count | Percentage |
 |------|--------|------------|
-| micro | 6,273 | 49.3% |
-| brewpub | 3,949 | 31.0% |
-| closed | 650 | 5.1% |
-| planning | 634 | 5.0% |
-| contract | 628 | 4.9% |
-| regional | 233 | 1.8% |
+| micro | 6,274 | 49.3% |
+| brewpub | 3,946 | 31.0% |
+| closed | 659 | 5.2% |
+| planning | 628 | 4.9% |
+| contract | 626 | 4.9% |
+| regional | 232 | 1.8% |
 | large | 141 | 1.1% |
+| taproom | 75 | 0.6% |
 | proprietor | 67 | 0.5% |
-| taproom | 66 | 0.5% |
 | bar | 45 | 0.4% |
-| nano | 28 | 0.2% |
+| nano | 29 | 0.2% |
 | cidery | 7 | 0.1% |
 | beergarden | 6 | 0.0% |
 
@@ -424,8 +418,8 @@ This project follows the [all-contributors](https://github.com/all-contributors/
 ### 🌍 By Country
 | Country | Count | Percentage |
 |---------|------------|------------|
-| United States | 8,337 | 65.5% |
-| Germany | 1,445 | 11.4% |
+| United States | 8,345 | 65.5% |
+| Germany | 1,445 | 11.3% |
 | Netherlands | 841 | 6.6% |
 | Australia | 514 | 4.0% |
 | Belgium | 478 | 3.8% |
@@ -433,7 +427,7 @@ This project follows the [all-contributors](https://github.com/all-contributors/
 | New Zealand | 243 | 1.9% |
 | South Africa | 104 | 0.8% |
 | Portugal | 72 | 0.6% |
-| Ireland | 70 | 0.6% |
+| Ireland | 70 | 0.5% |
 | Finland | 68 | 0.5% |
 | England | 62 | 0.5% |
 | South Korea | 62 | 0.5% |
@@ -460,7 +454,7 @@ This project follows the [all-contributors](https://github.com/all-contributors/
 | address_1 | 94.0% |
 | website_url | 89.0% |
 | phone | 87.0% |
-| longitude | 75.0% |
-| latitude | 75.0% |
+| longitude | 76.0% |
+| latitude | 76.0% |
 | address_2 | 3.0% |
 | address_3 | 0.0% |

@@ -4,6 +4,12 @@ import Papa from "papaparse";
 import { Brewery } from "./types.ts";
 import { papaParseOptions } from "./config.ts";
 
+export function countLineEndings(csv: string) {
+  const crlf = (csv.match(/\r\n/g) || []).length;
+  const lf = (csv.match(/\n/g) || []).length - crlf;
+  return { crlf, lf };
+}
+
 function validateFiles(files: string[]) {
   let valid = true;
   let totalErrors = 0;
@@ -11,9 +17,28 @@ function validateFiles(files: string[]) {
   for (let file of files) {
     console.log(`📋 Validating ${file}...`);
     const csv = readFileSync(file, { encoding: "utf-8" });
+
+    const { crlf, lf } = countLineEndings(csv);
+    if (crlf > 0 && lf > 0) {
+      valid = false;
+      const message = `${file}: mixed line endings (${crlf} CRLF, ${lf} LF). Normalize, e.g.: sed -i 's/\\r*$/\\r/' ${file}`;
+      console.log(`🛑 ${message}`);
+      totalErrors += 1;
+      continue;
+    }
+
     const breweries = Papa.parse<Brewery>(csv, papaParseOptions);
 
     let errors = [];
+    for (let error of breweries.errors) {
+      valid = false;
+      errors.push({
+        brewery: `row ${error.row ?? "?"}`,
+        error: error,
+      });
+      console.log(`${file}: ${error.message} (row ${error.row ?? "?"})`);
+    }
+
     for (let data of breweries.data) {
       const result = Brewery.safeParse(data);
       if (!result.success) {
@@ -70,7 +95,9 @@ const main = async () => {
   }
 };
 
-main().catch((error) => {
-  console.error(error);
-  process.exit(1);
-});
+if (import.meta.main) {
+  main().catch((error) => {
+    console.error(error);
+    process.exit(1);
+  });
+}
