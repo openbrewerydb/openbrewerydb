@@ -364,10 +364,10 @@ This project follows the [all-contributors](https://github.com/all-contributors/
 
 ## 📊 Statistics
 
-> Last updated: 2026-11-30
+> Last updated: 2026-12-03
 
 ### Overview
-- Total Breweries: 12,735
+- Total Breweries: 12,750
 - Data Completeness: 79.0%
 
 ### 🏛 Top 10 States by Brewery Count
@@ -387,8 +387,8 @@ This project follows the [all-contributors](https://github.com/all-contributors/
 ### 🍺 Brewery Types Distribution
 | Type | Count | Percentage |
 |------|--------|------------|
-| micro | 6,274 | 49.3% |
-| brewpub | 3,946 | 31.0% |
+| micro | 6,283 | 49.3% |
+| brewpub | 3,951 | 31.0% |
 | closed | 659 | 5.2% |
 | planning | 628 | 4.9% |
 | contract | 626 | 4.9% |
@@ -397,7 +397,7 @@ This project follows the [all-contributors](https://github.com/all-contributors/
 | taproom | 75 | 0.6% |
 | proprietor | 67 | 0.5% |
 | bar | 45 | 0.4% |
-| nano | 29 | 0.2% |
+| nano | 30 | 0.2% |
 | cidery | 7 | 0.1% |
 | beergarden | 6 | 0.0% |
 
@@ -418,11 +418,11 @@ This project follows the [all-contributors](https://github.com/all-contributors/
 ### 🌍 By Country
 | Country | Count | Percentage |
 |---------|------------|------------|
-| United States | 8,345 | 65.5% |
+| United States | 8,360 | 65.6% |
 | Germany | 1,445 | 11.3% |
 | Netherlands | 841 | 6.6% |
 | Australia | 514 | 4.0% |
-| Belgium | 478 | 3.8% |
+| Belgium | 478 | 3.7% |
 | Canada | 283 | 2.2% |
 | New Zealand | 243 | 1.9% |
 | South Africa | 104 | 0.8% |
