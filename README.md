@@ -1,7 +1,7 @@
 # 🍻 Open Brewery DB Dataset
 
 <!-- ALL-CONTRIBUTORS-BADGE:START - Do not remove or modify this section -->
-[![All Contributors](https://img.shields.io/badge/all_contributors-84-orange.svg?style=flat-square)](#contributors-)
+[![All Contributors](https://img.shields.io/badge/all_contributors-85-orange.svg?style=flat-square)](#contributors-)
 <!-- ALL-CONTRIBUTORS-BADGE:END -->
 
 ![Open Brewery DB Logo](obdb-logo-md.jpg)
@@ -351,6 +351,9 @@ Thanks goes to these wonderful people ([emoji key](https://allcontributors.org/d
       <td align="center" valign="top" width="14.28%"><a href="https://github.com/cmedfisch"><img src="https://avatars.githubusercontent.com/u/143546975?v=4?s=100" width="100px;" alt="Colin Medfisch"/><br /><sub><b>Colin Medfisch</b></sub></a><br /><a href="#data-cmedfisch" title="Data">🔣</a></td>
       <td align="center" valign="top" width="14.28%"><a href="https://github.com/hendrik-ro"><img src="https://avatars.githubusercontent.com/u/258934795?v=4?s=100" width="100px;" alt="Hendrik Röttgers"/><br /><sub><b>Hendrik Röttgers</b></sub></a><br /><a href="#data-hendrik-ro" title="Data">🔣</a></td>
       <td align="center" valign="top" width="14.28%"><a href="https://github.com/UPB-FLL"><img src="https://avatars.githubusercontent.com/u/271365895?v=4?s=100" width="100px;" alt="JBDoesStuff"/><br /><sub><b>JBDoesStuff</b></sub></a><br /><a href="#data-UPB-FLL" title="Data">🔣</a></td>
+    </tr>
+    <tr>
+      <td align="center" valign="top" width="14.28%"><a href="https://github.com/k-kreitzer"><img src="https://avatars.githubusercontent.com/u/57009336?v=4?s=100" width="100px;" alt="k-kreitzer"/><br /><sub><b>k-kreitzer</b></sub></a><br /><a href="#data-k-kreitzer" title="Data">🔣</a></td>
     </tr>
   </tbody>
 </table>
