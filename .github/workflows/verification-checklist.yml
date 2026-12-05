@@ -39,6 +39,8 @@ concurrency:
 
 jobs:
   checklist:
+    # Run only in the upstream repository, including for PRs submitted from forks.
+    if: github.repository == 'openbrewerydb/openbrewerydb'
     runs-on: ubuntu-latest
     env:
       VERIFICATION_PR_NUMBER: ${{ inputs.pr_number || github.event.pull_request.number }}
