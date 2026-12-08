@@ -56,7 +56,7 @@ cfac009a-caae-4462-beb3-1f603674e2a6,Brewery 26,micro,5829 SE Powell Blvd,,,Port
 e635be49-6e8e-4697-a457-f8febe304d66,BridgePort Brewing Co,regional,1318 NW Northrup St,,,Portland,Oregon,97209-2808,United States,5032417179,http://www.bridgeportbrew.com,-122.6848601,45.53133335
 62f7ea31-bf8b-4056-a968-7faedc62e40e,Brujos Brewing,micro,2377 NW Wilson St,,,Portland,Oregon,97217,United States,,https://www.brujosbrewing.com,-122.7001981,45.5377961
 3cb1a817-c050-4afc-af5e-40d83e9e2e84,Bunsenbrewer,brewpub,16506 362nd Dr,,,Sandy,Oregon,97055-9279,United States,5033083150,http://www.bunsenbrewer.com,-122.2904067,45.4042245
-43cc17d8-347f-4d72-9a2c-fdc75e562b77,Buoy Beer Company,micro,1 8th St,,,Astoria,Oregon,97103-4506,United States,5033254540,http://www.buoybeer.com,-123.835151,46.1913235
+43cc17d8-347f-4d72-9a2c-fdc75e562b77,Buoy Beer Company,closed,1 8th St,,,Astoria,Oregon,97103-4506,United States,5033254540,http://www.buoybeer.com,-123.835151,46.1913235
 94570768-e3ca-4d69-a292-35dea27a24c9,Burnside Brewing Co,micro,701 E Burnside St,,,Portland,Oregon,97214-1218,United States,5032083476,http://www.burnsidebrewco.com,-122.6584695,45.5233261
 756d4443-74b5-423d-b0a7-a7731e7f7883,Calapooia Brewing Co / Siletz Ales,micro,140 NE Hill St,,,Albany,Oregon,97321-3002,United States,5419281931,http://www.calapooiabrewing.com,-123.0937773,44.6394668
 914b9f4c-d6eb-45cc-aa64-f93a41958c35,Caldera Brewing Co,micro,590 Clover Ln,,,Ashland,Oregon,97520-3709,United States,5414824677,http://www.calderabrewing.com,-122.6633744,42.18373846
@@ -110,7 +110,7 @@ f80dcefb-bbb4-4a31-ac13-be85108c31f3,FlyBoy Brewing,closed,15630 Boones Ferry Rd
 f71ae900-2020-454b-a23e-925d7e5dbb4f,Fort George Brewery,regional,1483 Duane St,,,Astoria,Oregon,97103-3819,United States,5033257468,http://www.fortgeorgebrewery.com,-123.8274681,46.1883837
 01ea88c3-9507-4959-9087-cc70e2d6fc19,Freebridge Brewing,brewpub,710 E 2nd St Ste 1,,,The Dalles,Oregon,97058-2400,United States,5417691234,http://www.freebridgebrewing.com,-121.1766104,45.59871449
 ab9173c6-33cc-4f60-a467-81d9e7a6eb2d,Full Sail Brewery - Riverplace,micro,0307 SW Montgomery St,,,Portland,Oregon,97201-5125,United States,5032225343,http://www.fullsailbrewing.com,-122.6735214,45.50957205
-681f435e-7b73-4e4e-8621-bc1016fde942,Full Sail Brewing Co,regional,506 Columbia St,,,Hood River,Oregon,97031-2000,United States,5413862281,http://www.fullsailbrewing.com,-121.5165301,45.71036091
+681f435e-7b73-4e4e-8621-bc1016fde942,Full Sail Brewing Co,closed,506 Columbia St,,,Hood River,Oregon,97031-2000,United States,5413862281,http://www.fullsailbrewing.com,-121.5165301,45.71036091
 f6234e79-191b-489f-88e0-73c71e6517a5,Funhouse Brews,micro,7717 N Emerald Ave Unit A,,,Portland,Oregon,97217-6111,United States,3147532669,http://www.funhousebrews.com,-122.70021,45.57944
 72cc9e4f-9347-4375-9e4c-68a014676e7a,G Man Brewery / G-Man Sports Bar,micro,18791 SW Martinazzi Ave,,,Tualatin,Oregon,97062-6808,United States,5033105159,http://www.hotseatsportsbar.com,-122.7598045,45.3841006
 55e3d17f-fc93-467c-9eea-1e4f4204edf3,"Gateway Brewing, Inc",micro,114 NE 133rd Ave,,,Portland,Oregon,97230-2528,United States,5039759103,http://gatewaybrewingpdx.com,-122.5257352,45.5239106
@@ -270,7 +270,7 @@ bea9a114-7951-4ba3-b8bd-a60103b322f9,Three Mugs Brewing Company,micro,2020 NE Al
 cd16ecb3-09ce-40d8-8b63-47e36680559e,Thunder Island Brewing,micro,515 NW Portage Rd,,,Cascade Locks,Oregon,97014-6699,United States,9712314599,http://www.thunderislandbrewing.com,-121.8962585,45.66499993
 f5723c43-2256-4abb-9d9e-66d388050870,Two Kilts Brewing,micro,14841 SW Tualatin Sherwood Rd Ste 501,,,Sherwood,Oregon,97140-7127,United States,5036251700,http://www.twokiltsbrewing.com,-122.8308802,45.36773305
 64d344a6-fdd2-4e92-9838-2c360f783fd5,Two-Shy Brewing,micro,1308 NW Park St Ste 100,,,Roseburg,Oregon,97470-2058,United States,5412362055,http://www.twoshybrewing.com,-123.3553263,43.22538387
-3c6dd3b5-0f9e-44f0-b21c-e664a66538e3,Upright Brewing Co,micro,240 N Broadway Ste 2,,,Portland,Oregon,97227-1880,United States,,http://www.uprightbrewing.com,-122.6703323,45.5346842
+3c6dd3b5-0f9e-44f0-b21c-e664a66538e3,Upright Brewing Co,closed,240 N Broadway Ste 2,,,Portland,Oregon,97227-1880,United States,,http://www.uprightbrewing.com,-122.6703323,45.5346842
 b754ef5f-2b82-4523-b2e8-42df9d6a9b63,Uptown Market Brewing,micro,6620 SW Scholls Ferry Rd,,,Portland,Oregon,97223-7166,United States,5033364783,http://www.uptownmarketpdx.com,-122.7423002,45.4958797
 f460d4f3-c666-425d-83b6-36692195ea49,Vagabond Brewing,brewpub,2195 Hyacinth St NE Ste 172,,,Salem,Oregon,97301-3118,United States,5035129007,http://www.vagabondbrewing.com,-123.0010873,44.9820399
 8b6d0375-b572-4b21-9a81-504aa91d39c5,Vanguard Brewing Company,micro,27501 SW 95th Ave Ste 945,,,Wilsonville,Oregon,97070-5705,United States,5039293774,http://www.vanguardbrewing.com,-122.7733742,45.3211582
