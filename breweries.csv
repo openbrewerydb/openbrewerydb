@@ -1,5 +1,5 @@
 id,name,brewery_type,address_1,address_2,address_3,city,state_province,postal_code,country,phone,website_url,longitude,latitude
-ae7b3174-8be8-4d53-a3a5-9b8240970eea,'s,brewpub,Friesener Straße 1,,,Kronach,Bayern,96317,Germany,+49 9261 628000,http://www.antla.de,11.327765,50.241246
+ae7b3174-8be8-4d53-a3a5-9b8240970eea,'s Antla Brauwirtshaus,brewpub,Friesener Straße 1,,,Kronach,Bayern,96317,Germany,+49 9261 628000,http://www.antla.de,11.327765,50.241246
 aa7cbe9b-3a0f-4888-9884-6186b0042b55,’t Drankorgel,micro,31a Geelsebaan,,,Mol,Vlaanderen,2400,Belgium,+32 496 76 40 63,http://tdrankorgel.be/,5.0569549,51.17625779999999
 1034754f-abf9-4b42-bd6d-37e110ba4b1a,'T Kroontje,micro,62 Hogebrug,,,Lebbeke,Vlaanderen,9280,Belgium,+32 495 43 33 25,http://www.tkroontje.be/,4.091392799999999,51.0078878
 907826b3-6902-4d28-a5e2-f73084bebeed,'t Veense Brouwhuys,micro,Langeweg 16,,,Roelofarendsveen,Zuid-Holland,2371 EG,Netherlands,071-3314585,https://www.t-veen.nl/t-veense-brouwhuys/,,
@@ -484,7 +484,7 @@ e7344bbe-edbd-45ed-9938-5dde5a6a55f7,Anders,micro,1400 Stadsbeemd,,,Halen,Vlaand
 55bbdf14-e891-4572-9ed2-9c6bf25edda9,Anderson Valley Brewing Co,regional,17700 CA-253,,,Boonville,California,95415,United States,7078952337,http://www.avbc.com,-123.3560542,39.00141731
 6fad664c-ba6d-4ac1-be03-408cc65ab70a,Andina Brewing Company,closed,1507 Powell Street,,,Vancouver,British Columbia,V5L 1S3,Canada,,,-123.0737942,49.2833907
 bdf3e527-3362-46ec-829a-0804de5150a3,Andorfer,brewpub,Rennweg 2,,,Passau,Bayern,94034,Germany,+49 851 754444,http://www.andorfer-weissbraeu.de,13.453345,48.586244
-51bc8efd-7da5-437c-b95d-af24c8120ff9,Andreasbr,brewpub,Donauring 71A,,,Eggenstein-Leopoldshafen,Baden-Württemberg,76344,Germany,+49 7247 963200,http://www.andreasbraeu.de,8.398706899999999,49.0903862
+51bc8efd-7da5-437c-b95d-af24c8120ff9,Andreasbräu,brewpub,Donauring 71A,,,Eggenstein-Leopoldshafen,Baden-Württemberg,76344,Germany,+49 7247 963200,http://www.andreasbraeu.de,8.398706899999999,49.0903862
 adb4eef2-cd2f-4664-9912-c58890711b30,Andrews Brewing Co,micro,353 High St,,,Lincolnville,Maine,04849-5846,United States,2077633305,,,
 bd12815b-aceb-485f-9070-e37b03bbcbb4,Andrews Brewing Co At Calaboose Cellars,micro,575 Aquone Rd,,,Andrews,North Carolina,28901-7004,United States,8283212006,http://www.calaboosecellars.com,-83.81487799,35.19958164
 be95afe2-de19-4b3b-8c83-a24ac9cd4aa7,Angel City Brewery,micro,216 S Alameda St,,,Los Angeles,California,90012-4201,United States,2136221261,http://www.angelcitybrewery.com,-118.237715,34.04627065
@@ -5031,7 +5031,7 @@ c025c15a-c757-402d-adf2-331a35f3721a,Gnarly Cedar Brewing,nano,6381 Hwy 57,,,Gre
 4334a92c-8d08-42b0-86b0-b5e73b282253,Gneiss Brewing,micro,94 Patterson Rd,,,Limerick,Maine,04048-4242,United States,2077930046,http://www.gneissbeer.com,-70.81799747,43.64831306
 d0b10e4c-895c-4af9-9d07-b3de6d4d882a,GnomeTown Brewing Co,brewpub,203 E Berry St Ste 104,,,Fort Wayne,Indiana,46802,United States,2604220070,http://www.gnometownbrewing.com,,
 553e835b-4c41-4d59-954d-25f773afcf80,Goat Creek Brewing,planning,,,,Northampton,Massachusetts,01062-1326,United States,,,,
-7ab0e9c9-ffb3-44e1-91fb-99dc7fd4959d,Goat Island Brewing,micro,1646 A John H Cooper Drive,,,Cullman,Alabama,35055-5491,United States,2567475556,http://www.goatislandbrewing.com,34.140935577297924,-86.82090087116428
+7ab0e9c9-ffb3-44e1-91fb-99dc7fd4959d,Goat Island Brewing,micro,1646 A John H Cooper Drive,,,Cullman,Alabama,35055-5491,United States,2567475556,http://www.goatislandbrewing.com,-86.82090087116428,34.140935577297924
 4a3268b5-c896-462f-9567-57a490d77f22,Goat Lips Chew and Brewhouse / Redneck Riviera Brewing,brewpub,2811 Copter Rd,,,Pensacola,Florida,32514-7606,United States,8504741919,http://www.goatlips.com,,
 277c5afe-ab6b-41d9-9200-fafcbf1729e0,Goat Patch Brewing Co.,micro,2727 N Cascade Ave Ste 123,,,Colorado Springs,Colorado,80907-6288,United States,7194714628,http://www.goatpatchbrewing.com,,
 4626a269-2893-4805-9b88-27152e8a6fab,Goat Ridge Brewing,micro,17 Central Ave W,,,New London,Minnesota,56273-,United States,3203542383,http://www.goatridgebrewing.com,-94.94412651,45.30119537
@@ -6098,7 +6098,7 @@ a3609def-f0f6-477f-8294-5e64be4a7fd0,Huyghe Brewery,micro,14b Geraardsbergse ste
 8dd50f12-b4db-4fc1-865a-345be886c67f,HWY 50 Brewery,planning,,,,Camino,California,95709,United States,,http://www.hwy50brewery.com,-120.6749302,38.7382366
 7b6d1417-b858-4ec3-9b7a-c54b738e8750,Hyde Brewing,brewpub,2911 Griffith St,,,Charlotte,North Carolina,28203-5429,United States,7046095363,http://hydebrewing.com/,-80.86910602,35.20083417
 d7f413d6-f2ac-46d2-a2da-6ec77476459b,Hyde Park Brewing Co,micro,4076 Albany Post Rd,,,Hyde Park,New York,12538-1934,United States,8452298277,http://www.hydeparkbrewing.com,-73.93007747,41.76674824
-6e978e0d-a64e-42de-9c9d-d04b5da5b021,Hyperion Brewing,micro,1740 N Main St,,,Jacksonville,Florida,32206-4404,United States,9045185131,http://www.hyperionbrewing.com,,
+6e978e0d-a64e-42de-9c9d-d04b5da5b021,Hyperion Brewing,closed,1740 N Main St,,,Jacksonville,Florida,32206-4404,United States,9045185131,http://www.hyperionbrewing.com,,
 21b41496-91a2-4372-8fd5-4be78e5152ab,HyperNix Brewing,micro,64-86 Beresford Road,Unit 17,,Lilydale,VIC,3140,Australia,+61 3 9739 7980,http://www.hophenbrewing.com.au/,145.3451329,-37.7511644
 973edf5b-0239-43fa-9c3d-640bb92a5225,Hysteria Brewing Company,closed,9570 Berger Rd Ste J,,,Columbia,Maryland,21046-1559,United States,4103608319,http://www.hysteriabrewing.com,-76.8443763,39.1730012
 a1c9761d-6656-4e21-919e-8da7c2767842,I & I Brewing,micro,5135 Edison Ave Ste 1,,,Chino,California,91710-5773,United States,9095913915,http://www.iandibrewing.com,-117.6926224,33.99719342
@@ -9453,7 +9453,7 @@ b360441e-a145-4059-a49c-92b6c47e95ff,Rhinelander Brewing Co,contract,59 S Brown 
 5723b764-d8ff-4eda-a31d-19c70c8c4445,Richmond Hill Brewing Company,brewpub,2 Alabaster Street,Baakens Valley,,Gqeberha,Eastern Cape,6001,South Africa,+27 63 353 3523,https://www.rhbc.co.za/,25.6171,-33.9678
 536187da-6f21-4ccd-89f1-33a0c47516cb,Richter Aleworks,micro,8279 W Lake Pleasant Pkwy Ste 110,,,Peoria,Arizona,85382-7434,United States,6029086553,http://www.richteraleworks.com,-112.2380541,33.6687745
 f473913e-7ac7-4da3-8257-896ededee890,Rick Tanner's Grille & Bar/Cherry Street Brewing Cooperative,brewpub,5810 Bond St # E-2,,,Cumming,Georgia,30040-0301,United States,7702055512,http://www.rtanners.com,,
-4dc524ab-af98-4f2d-828e-e6df7078ad9f,Rickety Cricket Brewing,brewpub,312 E Beale St,,,Kingman,Arizona,86401-5832,United States,9287532337,http://www.ricketycricketbrewing.com,-114.0614981,35.19028906
+4dc524ab-af98-4f2d-828e-e6df7078ad9f,Rickety Cricket Brewing & Pizzeria,brewpub,532 E Beale St,,,Kingman,Arizona,86401,United States,9287532337,https://ricketycricketbrewing.com,-114.0500165,35.1889997
 a65a6d72-0a80-4904-8a03-7e481f1d9f81,Ricklinger Landbrauerei,brewpub,Grüner Weg 1,,,Rickling,Schleswig-Holstein,24635,Germany,+49 4328 1314,http://www.ricklinger-landbrauerei.de,10.1672125,54.0130345
 5b3461ed-cde9-4272-a36a-07991838363d,Ridder Bliek,contract,Kloppersingel 67,,,Haarlem,Noord-Holland,2021 CS,Netherlands,06-46136223,http://www.ridderbliek.nl,,
 46a30b10-a4bb-43f1-9219-d0e6ffbde56f,Ridge Runner Brewing LLC,planning,,,,Wauseon,Ohio,43567-9294,United States,,,,
@@ -11280,6 +11280,7 @@ ddf0bca8-b865-460a-a287-19c2fd69d061,The Peak Brewing Company,brewpub,78491 US-4
 b351f9ac-ec78-4778-8dbf-a5359bdf5bd0,The Phoenix Brewing Company,micro,131 N Diamond St,,,Mansfield,Ohio,44902-1331,United States,4195222552,http://www.phoenixbrewing.com,-82.51395188,40.76201837
 3e98180b-d811-49d8-8085-f6a9f67af1ca,The Phoenix On Westheimer,brewpub,1915 Westheimer Rd,,,Houston,Texas,77098-1521,United States,7135263100,http://www.phoenixow.com,-95.4966157,29.7377481
 cdc5bcd0-ffab-47b9-a21b-bbd5f02c171b,The Plains Brewing Company,micro,515 N FM 179,,,Lubbock,Texas,79416-9512,United States,8067868583,,,
+91bff87f-b093-4f09-bb12-1f9c52f5a595,The Plourd Brewery,micro,1277 Main St,,,East Hartford,Connecticut,06108,United States,,https://www.theplourdbrewery.com/,-72.640338,41.774732
 0c76b63a-b885-4f71-9c03-1274cc347cb9,The Porterhouse Brewing Company,micro,3-4 Stag Industrial Estate,Ballyboggan Road,Dublin 11,Dublin,Dublin,D11 AY91,Ireland,35318227415,http://www.porterhousebrewco.ie/,-6.2998473,53.3735147
 7f7e73b4-7a05-4f3b-937a-b1dc33e43795,The Portsmouth Brewery,closed,56 Market St,,,Portsmouth,New Hampshire,03801-3750,United States,6034311115,http://www.portsmouthbrewery.com,-70.7576875,43.0780072
 8d658be9-25c4-4c6c-8067-f2f48ca84796,The Post Brewing Co,brewpub,2027 13th St,,,Boulder,Colorado,80302-5201,United States,7203723341,http://www.postbrewing.com,-105.2788942,40.01847649
@@ -11918,7 +11919,7 @@ c9130fd3-a4f7-42f1-bc3f-fcfb74a945d1,V Twin Brewing Company,micro,2302 N Argonne
 4a20bd57-f979-4ad8-82a4-4da5b02f8147,V's Restaurant and Brewpub,brewpub,3461 Main St,,,Keokuk,Iowa,52632-2227,United States,3193138384,,-91.40894211,40.42055614
 67691462-dbbe-4744-858c-1766b907f8d3,Vaanbrouwers,micro,Essendijk 24,,,Rhoon,Zuid-Holland,3161 EE,Netherlands,06-13002686,http://www.vaanbrouwers.nl,4.4379067,51.8503442
 ee327467-c3ea-499f-8fbb-a158e9cd0f6c,Vacay,micro,1471 Wakley Road,,,Yenda,NSW,2681,Australia,,https://www.australianbeerco.com.au/,146.2187469,-34.2467608
-bcc9f869-4952-4137-a502-5ac716b0a360,Vadia,brewpub,Rua Comendador Artur J. G. Barbosa nº576,,,Oliveira de Azemeis,Aveiro,3720-005,Portugal,+351 256 482 151,https://www.cervejavadia.pt,40.84133461624508,-8.434270976824363
+bcc9f869-4952-4137-a502-5ac716b0a360,Vadia,brewpub,Rua Comendador Artur J. G. Barbosa nº576,,,Oliveira de Azemeis,Aveiro,3720-005,Portugal,+351 256 482 151,https://www.cervejavadia.pt,-8.434270976824363,40.84133461624508
 f460d4f3-c666-425d-83b6-36692195ea49,Vagabond Brewing,brewpub,2195 Hyacinth St NE Ste 172,,,Salem,Oregon,97301-3118,United States,5035129007,http://www.vagabondbrewing.com,-123.0010873,44.9820399
 b9ea7611-806b-46ee-a5f1-279f86bf025e,Vagabund,brewpub,Oudenarder Straße 16-20,,,Berlin,Berlin,13347,Germany,+49 30 45977635,http://www.vagabundbrauerei.de,13.359492,52.5530096
 093d96cf-2aa2-41f1-a941-39f7f16b37fa,Vail Brewing Company,micro,41290 US Hwy 6,,,Vail,Colorado,81657,United States,9704704351,http://www.vailbrewingco.com,,
@@ -12347,7 +12348,7 @@ bf687e4e-81f9-45ff-bb1f-34aff10e95e9,Wichita Brewing Co & Pizzeria,brewpub,535 N
 b6eb55a9-aea4-433e-bcf7-c5a99cf248af,"Wichita Brewing Co Production, LLC",micro,727 E Osie St,,,Wichita,Kansas,67211-4327,United States,,,-97.32983941,37.66244565
 529115d6-8c65-4eca-832a-72a3029ca483,Wichita Falls Brewing Co.,micro,701 Indiana Ave,,,Wichita Falls,Texas,76301,United States,9402644677,http://www.wichitafallsbrewing.com,-98.491525,33.913486
 b821ba0e-329d-4ad0-b4fc-652e27f72d53,Wichtel,brewpub,Graf-Zeppelin-Platz,,,Böblingen,Baden-Württemberg,71034,Germany,+49 7031 3069899,http://www.wichtel.de,9.003333099999999,48.6900583
-69aacfb0-223a-452c-a71a-db3487dd4186,Wicked Barley Brewing Co.,brewpub,4100 Baymeadows Rd,,,Jacksonville,Florida,32217-4602,United States,9043797077,http://www.wickedbarley.com,-81.5779846,30.2208765
+69aacfb0-223a-452c-a71a-db3487dd4186,Wicked Barley Brewing Co.,closed,4100 Baymeadows Rd,,,Jacksonville,Florida,32217-4602,United States,9043797077,http://www.wickedbarley.com,-81.5779846,30.2208765
 47595081-be0f-41ac-a459-888cef7be9d2,Wicked Boxer Brewing,brewpub,16326 Mueschke Rd # E10,,,Cypress,Texas,77433-4953,United States,2819781866,http://www.wickedboxer.com,-95.7172092,29.9809872
 65f17ca9-2dfc-41ec-bf7b-14c9c70d86c2,Wicked Brewery,micro,Nieuwendijk 31 b,,,Vlissingen,Zeeland,4381 BW,Netherlands,0118-430409,,,
 86217917-be17-4445-8056-4f8b734200af,Wicked Monkey Brewing Co,planning,,,,Marana,Arizona,85653-8154,United States,,,-111.2157091,32.4446988
