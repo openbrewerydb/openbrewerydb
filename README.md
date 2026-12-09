@@ -1,7 +1,7 @@
 # 🍻 Open Brewery DB Dataset
 
 <!-- ALL-CONTRIBUTORS-BADGE:START - Do not remove or modify this section -->
-[![All Contributors](https://img.shields.io/badge/all_contributors-88-orange.svg?style=flat-square)](#contributors-)
+[![All Contributors](https://img.shields.io/badge/all_contributors-89-orange.svg?style=flat-square)](#contributors-)
 <!-- ALL-CONTRIBUTORS-BADGE:END -->
 
 ![Open Brewery DB Logo](obdb-logo-md.jpg)
@@ -357,6 +357,7 @@ Thanks goes to these wonderful people ([emoji key](https://allcontributors.org/d
       <td align="center" valign="top" width="14.28%"><a href="https://github.com/nlbrouwerij"><img src="https://avatars.githubusercontent.com/u/342081418?v=4?s=100" width="100px;" alt="nlbrouwerij"/><br /><sub><b>nlbrouwerij</b></sub></a><br /><a href="#data-nlbrouwerij" title="Data">🔣</a></td>
       <td align="center" valign="top" width="14.28%"><a href="https://github.com/vlookup"><img src="https://avatars.githubusercontent.com/u/7464196?v=4?s=100" width="100px;" alt="Patrick Wheeler"/><br /><sub><b>Patrick Wheeler</b></sub></a><br /><a href="#data-vlookup" title="Data">🔣</a></td>
       <td align="center" valign="top" width="14.28%"><a href="http://www.hoerold.de/"><img src="https://avatars.githubusercontent.com/u/196336?v=4?s=100" width="100px;" alt="Oliver Hörold"/><br /><sub><b>Oliver Hörold</b></sub></a><br /><a href="#data-omphteliba" title="Data">🔣</a></td>
+      <td align="center" valign="top" width="14.28%"><a href="https://andrbzz.substack.com/"><img src="https://avatars.githubusercontent.com/u/11338226?v=4?s=100" width="100px;" alt="Andrea Bozzo"/><br /><sub><b>Andrea Bozzo</b></sub></a><br /><a href="#data-AndreaBozzo" title="Data">🔣</a></td>
     </tr>
   </tbody>
 </table>
