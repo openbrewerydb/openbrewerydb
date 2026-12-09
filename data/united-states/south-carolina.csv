@@ -1,6 +1,6 @@
 id,name,brewery_type,address_1,address_2,address_3,city,state_province,postal_code,country,phone,website_url,longitude,latitude
 45119c56-345b-4adc-b481-c5cf7bfe98c4,13 Stripes Brewery,brewpub,"250 Mill St, Suite PW3101",,,Taylors,South Carolina,29687,United States,8643491430,http://www.13StripesBrewery.com,,
-dfec4bba-cfbc-4562-b6be-f0563f51821a,Aiken Brewing Co,brewpub,140 Laurens St SW,,,Aiken,South Carolina,29801-3848,United States,8035020707,http://www.aikenbrewingcompany.com,-81.7228141,33.5603084
+dfec4bba-cfbc-4562-b6be-f0563f51821a,Aiken Brewing Co,closed,140 Laurens St SW,,,Aiken,South Carolina,29801-3848,United States,8035020707,http://www.aikenbrewingcompany.com,-81.7228141,33.5603084
 8dc5e687-be97-44c3-ae27-9b0818d48471,Angry Fish Brewing Company,micro,106 Fabrister Ln Ste C,,,Lexington,South Carolina,29072,United States,8035707470,http://angryfishbewingco.com,,
 2740427b-cb76-4b45-bb8d-364e82541041,Benford Brewing Co.,micro,2271 Boxcar Rd,,,Lancaster,South Carolina,29720-9443,United States,,,,
 b47dbcd6-1beb-434c-a9fb-3f8d88772800,Birds Fly South Ale Project,micro,1320 Hampton Avenue Ext,,,Greenville,South Carolina,29601-1012,United States,8644128825,,,
