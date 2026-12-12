@@ -33,14 +33,15 @@ permissions:
   pull-requests: write
   statuses: write
 
+# One group per pull request, plus one for full scans (schedule or blank workflow_dispatch).
+# GitHub keeps only one pending run per concurrency group and cancels the rest, so a single
+# shared group could silently drop events for other PRs while a scan was running.
 concurrency:
-  group: verification-checklist
+  group: verification-checklist-${{ inputs.pr_number || github.event.pull_request.number || 'scan' }}
   cancel-in-progress: false
 
 jobs:
   checklist:
-    # Run only in the upstream repository, including for PRs submitted from forks.
-    if: github.repository == 'openbrewerydb/openbrewerydb'
     runs-on: ubuntu-latest
     env:
       VERIFICATION_PR_NUMBER: ${{ inputs.pr_number || github.event.pull_request.number }}
