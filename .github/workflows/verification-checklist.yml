@@ -42,6 +42,9 @@ concurrency:
 
 jobs:
   checklist:
+    # Skip forks (e.g. contributors' copies running the hourly schedule). For pull_request_target the
+    # event repository is the base repo, so PRs submitted from forks still run here.
+    if: ${{ !github.event.repository.fork }}
     runs-on: ubuntu-latest
     env:
       VERIFICATION_PR_NUMBER: ${{ inputs.pr_number || github.event.pull_request.number }}
