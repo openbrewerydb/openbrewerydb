@@ -1,5 +1,7 @@
 name: CSV Validation workflow
 
+# Pushes cover branches before a PR exists. Pull requests also cover contributions
+# from forks, whose pushes happen elsewhere. Same-repo PRs can trigger both runs.
 on: [push, pull_request]
 
 jobs:
@@ -7,11 +9,15 @@ jobs:
     runs-on: ubuntu-latest
     name: CSV Validation
     steps:
+    # Validation runs the contributor's code. Keep it separate from the checklist
+    # workflow, which can write PR comments and commit statuses.
     - uses: actions/checkout@v7
     - uses: actions/setup-node@v7
       with:
         node-version-file: '.nvmrc'
-    - run: npm install
+    # Install locked versions and fail if package.json and the lockfile disagree.
+    - run: npm ci
+    # Test the brewery schema itself before applying it to the CSV dataset.
     - run: npm run check:types
     - run: npm run check:geocode
     - run: npm run validate
