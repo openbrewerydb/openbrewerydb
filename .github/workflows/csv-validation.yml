@@ -1,6 +1,11 @@
 name: CSV Validation workflow
 
-on: [push, pull_request]
+# Run on pushes to master and on pull requests. Running on every push as well would validate
+# same-repo PR branches twice.
+on:
+  push:
+    branches: [master]
+  pull_request:
 
 jobs:
   test:
@@ -11,5 +16,5 @@ jobs:
     - uses: actions/setup-node@v7
       with:
         node-version-file: '.nvmrc'
-    - run: npm install
+    - run: npm ci
     - run: npm run validate
