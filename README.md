@@ -183,7 +183,7 @@ Each brewery entry contains the following fields:
 | street         | String | Street address                                   | No       |
 | city           | String | City                                             | Yes      |
 | state_province | String | State/Province                                   | Yes      |
-| postal_code    | String | Postal code                                      | Yes      |
+| postal_code    | String | Postal code                                      | No       |
 | country        | String | Country                                          | Yes      |
 | longitude      | String | Decimal longitude coordinate                     | No       |
 | latitude       | String | Decimal latitude coordinate                      | No       |

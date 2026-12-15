@@ -8,7 +8,7 @@ CREATE TABLE IF NOT EXISTS breweries.breweries_{{date}} (
     address_3 character varying,
     city character varying NOT NULL,
     state_province character varying NOT NULL,
-    postal_code character varying NOT NULL,
+    postal_code character varying,
     country character varying NOT NULL,
     website_url character varying,
     phone character varying,

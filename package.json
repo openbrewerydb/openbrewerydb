@@ -14,6 +14,7 @@
     "url": "git+https://github.com/openbrewerydb/openbrewerydb.git"
   },
   "scripts": {
+    "check:types": "node --experimental-strip-types ./src/types.check.ts",
     "check:verification": "node --experimental-strip-types ./src/verification-checklist.check.ts",
     "contributors:add": "npx -y all-contributors-cli@6.26.1 add",
     "contributors:check": "npx -y all-contributors-cli@6.26.1 check",
