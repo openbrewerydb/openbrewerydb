@@ -1,19 +1,19 @@
 id,name,brewery_type,address_1,address_2,address_3,city,state_province,postal_code,country,phone,website_url,longitude,latitude
-,Boxlab Brewing Co.,nano,Carr. 110 Km 31.6,Bo. Aguacate,,Aguadilla,Puerto Rico,00603,United States,7878913963,https://boxlabpr.com/,-67.1101831,18.5060045
-,Brew!!! Taller Experimental,micro,Carr. 3 Km 26.2,"Bo. Jiménez, Local 2",,Río Grande,Puerto Rico,00745,United States,7879425819,https://www.instagram.com/brewtaller/,-65.817367,18.37407
-,Cacique Brewing Company,nano,8829 State Rte 155 Km 28.3,Ramos Antonini,,Orocovis,Puerto Rico,00720,United States,7876152471,https://www.facebook.com/CaciqueBrewing/,-66.3913724,18.2296482
-,Cervecera de Puerto Rico,large,100 Boulevard Alfonso Valdés,,,Mayagüez,Puerto Rico,00680,United States,7878341000,https://cerveceradepr.com/,-67.1414806,18.2067333
-,Cervecería del Callejón,brewpub,312 Calle San Francisco,Local B,,San Juan,Puerto Rico,00901,United States,3038820341,https://www.cervezascolorican.com/,-66.1134097,18.4660246
-,Cervecería Montuna,micro,22 Calle Dr. Barbosa,,,Adjuntas,Puerto Rico,00601,United States,,https://www.instagram.com/cerveceriamontuna/,-66.7224,18.1627
-,Cervezas Camacho - La Grifería,taproom,Paseo Real Marina,Kioscos 9 y 10,,Aguadilla,Puerto Rico,00603,United States,7872140373,https://lagriferiapr.com/,-67.1551856,18.4243469
-,Cold Blood Brewery,micro,113 Calle M Lamela,,,Quebradillas,Puerto Rico,00678,United States,7874589498,https://www.facebook.com/coldbloodbrewery/,-66.9376335,18.4739775
-,FOK Brewing Co.,micro,Carr. 189 Km 2.8,,,Caguas,Puerto Rico,00725,United States,9394370365,https://fokbrewing.com/,-66.010235,18.240496
-,Lúpulos Hermanos,nano,"Calle A, Lote 9",Carolina Industrial Park,,Carolina,Puerto Rico,00987,United States,,https://lupuloshermanos.com/,,
-,Ocean Lab Brewing Co.,micro,7000 Carr. 187 RR2,VIVO Beach Club,,Carolina,Puerto Rico,00979,United States,7876485655,https://oceanlabbrewery.com/,-65.999947,18.447074
-,Old Harbor Brewery,brewpub,Carr. 887 Km 9.6,"Parque Industrial Julio N. Matos, Lote 2",,Carolina,Puerto Rico,00985,United States,7879363140,https://oldharborbeer.com/,-65.9718151,18.3808756
-,Papa Rupe Brewing Co.,nano,33 Calle Mayor,,,Ponce,Puerto Rico,00730,United States,7872129271,https://www.paparupebrewingco.com/,-66.6119866,18.0129151
-,Pura Vida Brewery,micro,Carr. 100 Km 4.6,,,Cabo Rojo,Puerto Rico,00623,United States,,https://www.instagram.com/puravidabrew/,-67.1623036,18.1119774
-,Reina Mora Brewing Co.,micro,49 Calle Betances,"Plaza de Mercado, Suite 19",,Sabana Grande,Puerto Rico,00637,United States,7876796900,https://www.instagram.com/reinamorabrewing/,-66.9605,18.078
-,Rincón Beer Company,brewpub,15 Calle Muñoz Rivera,,,Rincón,Puerto Rico,00677,United States,9399049115,https://rinconbeerco.com/,-67.249642,18.340176
-,Señorial Brewing Co. - Birriola,taproom,"Carr. 2, Ave. By Pass",Entrada al Parque Julio Enrique Monagas,,Ponce,Puerto Rico,00717,United States,7872020070,https://www.instagram.com/birriolapr/,-66.5986296,17.9989323
-,The Aviator's Brewery,micro,56 Calle Federico Sellés,,,San Lorenzo,Puerto Rico,00754,United States,7874606820,https://m.facebook.com/pages/The-Aviators-Brewery/168591597223526,-65.9625364,18.1897601
+10809ca9-bcda-49a5-baf8-5328c13031b6,Boxlab Brewing Co.,nano,Carr. 110 Km 31.6,Bo. Aguacate,,Aguadilla,Puerto Rico,00603,United States,7878913963,https://boxlabpr.com/,-67.1101831,18.5060045
+a856f3aa-b640-4968-8c32-11fe8a413cff,Brew!!! Taller Experimental,micro,Carr. 3 Km 26.2,"Bo. Jiménez, Local 2",,Río Grande,Puerto Rico,00745,United States,7879425819,https://www.instagram.com/brewtaller/,-65.817367,18.37407
+1366e523-62f2-4a09-b344-ae80f7663d52,Cacique Brewing Company,nano,8829 State Rte 155 Km 28.3,Ramos Antonini,,Orocovis,Puerto Rico,00720,United States,7876152471,https://www.facebook.com/CaciqueBrewing/,-66.3913724,18.2296482
+5fade23d-e35b-49f7-8526-580170625c22,Cervecera de Puerto Rico,large,100 Boulevard Alfonso Valdés,,,Mayagüez,Puerto Rico,00680,United States,7878341000,https://cerveceradepr.com/,-67.1414806,18.2067333
+c99268eb-072e-471b-b916-c109366d8d67,Cervecería del Callejón,brewpub,312 Calle San Francisco,Local B,,San Juan,Puerto Rico,00901,United States,3038820341,https://www.cervezascolorican.com/,-66.1134097,18.4660246
+c1048e9d-a25a-4bbc-99ee-36b90198dd70,Cervecería Montuna,micro,22 Calle Dr. Barbosa,,,Adjuntas,Puerto Rico,00601,United States,,https://www.instagram.com/cerveceriamontuna/,-66.7224,18.1627
+2df9fa03-1d24-45dc-8933-b0e768d78f1f,Cervezas Camacho - La Grifería,taproom,Paseo Real Marina,Kioscos 9 y 10,,Aguadilla,Puerto Rico,00603,United States,7872140373,https://lagriferiapr.com/,-67.1551856,18.4243469
+86f9659c-aa7b-4595-b71a-d5aa5c5e5dd0,Cold Blood Brewery,micro,113 Calle M Lamela,,,Quebradillas,Puerto Rico,00678,United States,7874589498,https://www.facebook.com/coldbloodbrewery/,-66.9376335,18.4739775
+276090b1-d3ce-4472-a6f5-687ef53d7035,FOK Brewing Co.,micro,Carr. 189 Km 2.8,,,Caguas,Puerto Rico,00725,United States,9394370365,https://fokbrewing.com/,-66.010235,18.240496
+dd880ad2-276b-4d60-bbfe-e71c3e6581a3,Lúpulos Hermanos,nano,"Calle A, Lote 9",Carolina Industrial Park,,Carolina,Puerto Rico,00987,United States,,https://lupuloshermanos.com/,,
+87193b21-0589-443f-85db-28d75f710682,Ocean Lab Brewing Co.,micro,7000 Carr. 187 RR2,VIVO Beach Club,,Carolina,Puerto Rico,00979,United States,7876485655,https://oceanlabbrewery.com/,-65.999947,18.447074
+f2350903-3323-496e-bf63-b9db138aad70,Old Harbor Brewery,brewpub,Carr. 887 Km 9.6,"Parque Industrial Julio N. Matos, Lote 2",,Carolina,Puerto Rico,00985,United States,7879363140,https://oldharborbeer.com/,-65.9718151,18.3808756
+cab61c91-0d30-4cf3-aa16-167fbc4fb9e1,Papa Rupe Brewing Co.,nano,33 Calle Mayor,,,Ponce,Puerto Rico,00730,United States,7872129271,https://www.paparupebrewingco.com/,-66.6119866,18.0129151
+17bddf7f-9663-4f81-af4d-f42e49352d94,Pura Vida Brewery,micro,Carr. 100 Km 4.6,,,Cabo Rojo,Puerto Rico,00623,United States,,https://www.instagram.com/puravidabrew/,-67.1623036,18.1119774
+e8583b77-8ba8-4ac8-984a-5b5b2c376761,Reina Mora Brewing Co.,micro,49 Calle Betances,"Plaza de Mercado, Suite 19",,Sabana Grande,Puerto Rico,00637,United States,7876796900,https://www.instagram.com/reinamorabrewing/,-66.9605,18.078
+6f6d7eb2-2b34-4bb6-b1c6-a96bc770c4cb,Rincón Beer Company,brewpub,15 Calle Muñoz Rivera,,,Rincón,Puerto Rico,00677,United States,9399049115,https://rinconbeerco.com/,-67.249642,18.340176
+f5f55def-d75d-4bce-a872-6aee468754b0,Señorial Brewing Co. - Birriola,taproom,"Carr. 2, Ave. By Pass",Entrada al Parque Julio Enrique Monagas,,Ponce,Puerto Rico,00717,United States,7872020070,https://www.instagram.com/birriolapr/,-66.5986296,17.9989323
+742323d7-93e0-4a85-9bb9-734dc14f4fce,The Aviator's Brewery,micro,56 Calle Federico Sellés,,,San Lorenzo,Puerto Rico,00754,United States,7874606820,https://m.facebook.com/pages/The-Aviators-Brewery/168591597223526,-65.9625364,18.1897601
