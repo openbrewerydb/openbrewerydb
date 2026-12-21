@@ -6,7 +6,7 @@ id,name,brewery_type,address_1,address_2,address_3,city,state_province,postal_co
 e7e2de01-189d-4844-8416-da3fd8282352,American Flatbread Burlington Hearth,brewpub,115 St Paul St,,,Burlington,Vermont,05401,United States,8028612999,https://burlington.americanflatbread.com,-73.21428,44.476596
 3c2c022b-b5c3-438e-b7fc-67b76b715f86,Beer Naked Brewery,brewpub,7678 VT-RTE 9,,,Marlboro,Vermont,05344,United States,8024647702,https://www.beernakedvt.com,,
 f4431225-2c10-4479-9ece-0090a958c1c1,Bent Hill Brewery,micro,1972 Bent Hill Rd,,,Braintree,Vermont,05060-8833,United States,8022491125,https://www.benthillbrewery.com,-72.720143,43.981453
-,Big Tree Brewing at The Reservoir,brewpub,1 S Main St,,,Waterbury,Vermont,05676,United States,8022447827,https://www.waterburyreservoir.com/,-72.756537,44.337704
+9df75680-2dbb-4d7f-917c-cfdf61f934b2,Big Tree Brewing at The Reservoir,brewpub,1 S Main St,,,Waterbury,Vermont,05676,United States,8022447827,https://www.waterburyreservoir.com/,-72.756537,44.337704
 b3147f9c-20d8-418f-9b9e-cddc3c115242,Black Flannel Brewing Co.,brewpub,21 Essex Way # 201,,,Essex Junction,Vermont,05452,United States,8028575629,https://www.blackflannel.com/,,
 add8f33d-d999-4acd-a8cc-11cac7434700,Bobcat Brewery & Cafe,closed,5 Main St,,,Bristol,Vermont,05443-1317,United States,8024533311,http://www.bobcatcafe.com,-73.07811204,44.13284975
 b14a1304-1e82-4f22-977e-618499c78e40,Brocklebank Craft Brewing,micro,357 Dickerman Hill Rd,,,Tunbridge,Vermont,05038-9098,United States,8026854838,http://www.brocklebankvt.com,-72.51008,43.965325
@@ -42,30 +42,30 @@ a04edd75-2b83-4aa5-9dc1-d89bf61f2e38,Mill River Brewing BBQ & Smokehouse,brewpub
 1cbec9c9-522a-4d61-9848-34f8d9230a99,Otter Creek Brewing Co,closed,793 Exchange St,,,Middlebury,Vermont,05753-1193,United States,8023880727,http://www.ottercreekbrewing.com,-73.17075772,44.03315644
 de23fb6c-55b7-4e7d-a27f-dca9ce7816f0,"Outer Limits Brewing, LLC",micro,60 Village Green,,,Proctorsville,Vermont,05153-9518,United States,2072057076,,,
 0753cb2a-dcab-4b00-a941-b2a1af31cb42,Prohibition Pig,brewpub,23 S Main St Ste 1,,,Waterbury,Vermont,05676-1863,United States,8022444120,http://www.prohibitionpig.com,,
-,Prohibition Pig Brewery,brewpub,2 Elm St,,,Waterbury,Vermont,05676,United States,8025607186,https://www.prohibitionpig.com/brewery,-72.756188,44.337022
+4432ff80-9a2d-42b6-a0b2-b719787f0ff0,Prohibition Pig Brewery,brewpub,2 Elm St,,,Waterbury,Vermont,05676,United States,8025607186,https://www.prohibitionpig.com/brewery,-72.756188,44.337022
 fbba8bc4-e368-44a0-8526-3c792d164ab1,"Queen City Brewery, LLC",micro,703 Pine St,,,Burlington,Vermont,05401-4921,United States,8025400280,https://queencitybrewery.net,-73.21483275,44.4594977
 ce8288fb-5db6-443d-a55c-4a22d5c9cb2d,Red Barn Brewing,micro,2211 US Route 2 E,,,Danville,Vermont,05828,United States,8022273031,http://www.redbarnbrewingvt.com,-72.10257,44.43084
 d854b989-cc3b-4ca0-9e9d-bda46160da67,Red Clover Ale Co,micro,2 West Seminary St,,,Brandon,Vermont,05733,United States,,https://redcloverale.com,-73.088825,43.800081
 3bcfdd00-3126-4d97-8a75-7236d477b6cf,River Roost Brewery,micro,230 S Main St,,,White River Junction,Vermont,05001-7204,United States,,http://www.riverroostbrewery.com,-72.31821547,43.64560685
 e754c609-31df-4357-9d69-2751c57e4737,Rock Art Brewery,micro,632 Laporte Rd,,,Morrisville,Vermont,05661-8322,United States,8028889400,http://www.rockartbrewery.com,,
 52e16962-6e70-4302-a607-70765e3270fb,Rutland Beer Works,micro,136 Granger St,,,Rutland,Vermont,05701,United States,,https://www.rutlandbeerworks.com,-72.979457,43.600159
-,Scotch Hill Brewing Co.,brewpub,71 Main St,,,Fair Haven,Vermont,05743,United States,,https://www.scotchhillbrewing.com/,-73.265751,43.59369
-,Snow Republic Brat,taproom,100 Main St,,,Brattleboro,Vermont,05301,United States,8022220932,https://snowrepublicbrat.toast.site/,-72.55829,42.852217
-,Snow Republic Brewery,brewpub,33 VT Route 100,,,West Dover,Vermont,05356,United States,,https://snowrepublicbrewery.com/,-72.848482,42.929167
+884d4809-6cff-4e38-80e4-b40008366375,Scotch Hill Brewing Co.,brewpub,71 Main St,,,Fair Haven,Vermont,05743,United States,,https://www.scotchhillbrewing.com/,-73.265751,43.59369
+99943ba1-3105-47f8-957a-6b54e06323cf,Snow Republic Brat,taproom,100 Main St,,,Brattleboro,Vermont,05301,United States,8022220932,https://snowrepublicbrat.toast.site/,-72.55829,42.852217
+9fdbae4f-3723-48db-9190-b3e48ae07a26,Snow Republic Brewery,brewpub,33 VT Route 100,,,West Dover,Vermont,05356,United States,,https://snowrepublicbrewery.com/,-72.848482,42.929167
 12202c8c-0337-4f18-8d69-b65b9e3a0cde,Soulmate Brewing Co,micro,74 Portland St,,,Morrisville,Vermont,05661,United States,8028518569,https://www.soulmatebrewing.com,-72.598127,44.562801
 b02a3dcf-6e21-4ae4-9c14-efdd618b42d6,Stone Corral Brewery,micro,83 Huntington Rd Unit 1,,,Richmond,Vermont,05477-9839,United States,8024345787,http://stonecorral.com,,
-,Stowe Cider,cidery,17 Town Farm Ln,,,Stowe,Vermont,05672,United States,8022532065,https://www.stowecider.com/,-72.701833,44.475784
+7318a1e8-6f09-4935-a525-ba4a125dfc6b,Stowe Cider,cidery,17 Town Farm Ln,,,Stowe,Vermont,05672,United States,8022532065,https://www.stowecider.com/,-72.701833,44.475784
 45d47b1f-2968-4adb-848c-f46e0d43362f,Switchback Brewing Co,regional,160 Flynn Ave,,,Burlington,Vermont,05401-5400,United States,8026514114,http://www.switchbackvt.com,-73.22068075,44.45680085
 b68a7e7e-29fa-427a-a40b-1216a00af829,Ten Bends Beer,micro,590 E Main St,,,Hyde Park,Vermont,05655-9267,United States,8025217139,https://www.tenbendsbeer.com,-72.60515022,44.58894694
 5e3c3edf-7aa5-4c52-92ef-769f6ac6e918,The Norwich Inn - Jasper Murdock's Alehouse,brewpub,325 Main St,,,Norwich,Vermont,05055-9453,United States,8026491143,http://www.norwichinn.com,-72.3091387,43.7150119
-,The Tropic Brewing,nano,40 Foundry St,,,Waterbury,Vermont,05676,United States,8025605895,https://www.thetropic.com/,-72.754512,44.337459
+ea898b15-24b7-44b4-80db-d4773b7b0c65,The Tropic Brewing,nano,40 Foundry St,,,Waterbury,Vermont,05676,United States,8025605895,https://www.thetropic.com/,-72.754512,44.337459
 24254222-c29b-45c0-a106-40f14bc03e4d,Two Heroes Brewery & Public House,brewpub,252 US-2,,,South Hero,Vermont,05486,United States,8023720111,https://www.twoheroesbrewery.com/,,
 7217ca2a-393c-4b27-a87c-70c948d113c3,Upper Pass,brewpub,1127 North Ave Ste 8,,,Burlington,Vermont,05408-2756,United States,,https://www.upperpassbeer.com/,,
 a660c7d9-3f2b-43dc-9ccf-a4bd4c163243,Valley Craft Ales,contract,18 N Main St,,,Wilmington,Vermont,05363,United States,8022890032,https://valleybeer.io,-72.869902,42.86929
 784b40eb-252d-4e8e-a002-e11de9c3b59a,Vermont Pub and Brewery,closed,144 College St,,,Burlington,Vermont,05401-8416,United States,8028650500,http://www.vermontbrewery.com,-73.2143746,44.4772683
 77a8265c-2d3b-4f30-babe-87a1e0a4c37d,Von Trapp Brewing,micro,1333 Luce Hill Rd,,,Stowe,Vermont,05672,United States,8022535750,https://www.vontrappbrewing.com,-72.791432,44.470714
 2151a210-0008-45b5-902a-6300cd87bea6,Weird Window Brewing,micro,82 Ethan Allen Dr,,,South Burlington,Vermont,05403-5971,United States,8024895279,https://www.weirdwindowbrewing.com/,-73.15391274,44.48290389
-,Whirligig Brewing,brewpub,397 Railroad St Unit 2,,,St. Johnsbury,Vermont,05819,United States,,https://whirligigbrewing.com/,-72.016038,44.418561
-,Woodchuck Cider House,cidery,1321 Exchange St,,,Middlebury,Vermont,05753,United States,8023853656,https://www.woodchuck.com/ciderhouse,-73.165494,44.036954
-,Wunderkammer Biermanufaktur - Beer Garden,beergarden,7628 VT-14,,,Craftsbury Common,Vermont,05827,United States,,https://www.wunderkammerbier.com/visit-find,-72.39454,44.697365
+bd2b1cce-2397-4f3e-93b4-ec3edd11da4a,Whirligig Brewing,brewpub,397 Railroad St Unit 2,,,St. Johnsbury,Vermont,05819,United States,,https://whirligigbrewing.com/,-72.016038,44.418561
+a29cb801-1de6-4eab-9daf-bb3a5536669a,Woodchuck Cider House,cidery,1321 Exchange St,,,Middlebury,Vermont,05753,United States,8023853656,https://www.woodchuck.com/ciderhouse,-73.165494,44.036954
+3cca56ba-0ec7-48ce-b1f4-ae4d2f10df24,Wunderkammer Biermanufaktur - Beer Garden,beergarden,7628 VT-14,,,Craftsbury Common,Vermont,05827,United States,,https://www.wunderkammerbier.com/visit-find,-72.39454,44.697365
 f192e49e-e2c9-485a-bdee-35ce3189ef93,Zero Gravity Craft Brewery,brewpub,716 Pine St,,,Burlington,Vermont,05401-4922,United States,8024970054,http://www.zerogravitybeer.com,-73.2140363,44.4595462
