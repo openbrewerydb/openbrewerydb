@@ -59,4 +59,3 @@ jobs:
       env:
         GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         VERIFICATION_APPLY: ${{ vars.VERIFICATION_APPLY }}
-        VERIFICATION_LARGE_PR_AUTHORS: ${{ vars.VERIFICATION_LARGE_PR_AUTHORS }}

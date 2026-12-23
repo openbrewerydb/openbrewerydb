@@ -123,10 +123,10 @@ export function revisionKey(items: ChecklistItem[], headSha: string) {
 const commentMarker = (revision: string) => `${COMMENT_MARKER_PREFIX}${revision}${COMMENT_MARKER_SUFFIX}`;
 
 /** Renders the one bot-owned comment that the PR author reacts to after manual verification. */
-export function renderChecklist(items: ChecklistItem[], revision: string, authorLogin: string, allowLarge = false) {
+export function renderChecklist(items: ChecklistItem[], revision: string, authorLogin: string) {
   const lines = [commentMarker(revision), "## Human verification", ""];
 
-  if (items.length > MAX_ITEMS && !allowLarge) {
+  if (items.length > MAX_ITEMS) {
     lines.push(
       `This PR changes ${items.length} breweries (limit ${MAX_ITEMS}). ` +
         "Please split it into smaller PRs so each change can be verified.",
@@ -141,9 +141,6 @@ export function renderChecklist(items: ChecklistItem[], revision: string, author
   lines.push(
     `Hi **@${authorLogin}**! Thank you so much for your contribution to this dataset! 🍻`,
     "",
-    ...(items.length > MAX_ITEMS
-      ? [`**Maintainer override:** @${authorLogin} is allowlisted to verify this oversized batch.`, ""]
-      : []),
     "Open Brewery DB depends on **human** review, so please take the time to verify each change below against its source.",
     "",
     "While it's fine to use AI to gather information, please make the final verification yourself.",
@@ -168,22 +165,11 @@ export function renderChecklist(items: ChecklistItem[], revision: string, author
     lines.push(`- ${item.action}: ${item.breweryName}${location}${fields}`);
   }
 
-  // ponytail: one checklist comment; add paged verification if batches exceed GitHub's limit.
-  const comment = lines.join("\n");
-  if (comment.length > 65_536) {
-    throw new Error("Checklist exceeds GitHub's 65,536-character comment limit; split this PR.");
-  }
-  return comment;
+  return lines.join("\n");
 }
 
-export function isLargePrAuthor(authorLogin: string, allowedAuthors = "") {
-  return allowedAuthors.split(",").some(
-    (login) => login.trim().toLowerCase() === authorLogin.toLowerCase(),
-  );
-}
-
-export function verificationStatus(items: ChecklistItem[], verification: AuthorVerification, allowLarge = false) {
-  if (items.length > MAX_ITEMS && !allowLarge) {
+export function verificationStatus(items: ChecklistItem[], verification: AuthorVerification) {
+  if (items.length > MAX_ITEMS) {
     return { state: "failure", description: `${items.length} changes; please split into PRs of at most ${MAX_ITEMS}` };
   }
   if (items.length === 0) return { state: "success", description: "No brewery data changes" };
@@ -335,19 +321,18 @@ async function verifyPullRequest(prNumber: number) {
     description: "Refreshing human verification",
   });
 
-  const allowLarge = isLargePrAuthor(pr.user.login, process.env.VERIFICATION_LARGE_PR_AUTHORS);
   let verification: AuthorVerification = "none";
   if (items.length > 0) {
-    const body = renderChecklist(items, revision, pr.user.login, allowLarge);
+    const body = renderChecklist(items, revision, pr.user.login);
     const comment = await ensureChecklistComment(prNumber, revision, body);
-    if ((items.length <= MAX_ITEMS || allowLarge) && typeof comment.id === "number") {
+    if (items.length <= MAX_ITEMS && typeof comment.id === "number") {
       verification = await authorVerificationForComment(comment.id, pr.user.login);
     }
   }
 
   await writeToGitHub("POST", `/statuses/${pr.head.sha}`, {
     context: STATUS_CONTEXT,
-    ...verificationStatus(items, verification, allowLarge),
+    ...verificationStatus(items, verification),
   });
 }
 

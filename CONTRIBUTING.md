@@ -63,7 +63,7 @@ Pull requests that change brewery data get a **Human verification** comment from
 
 The workflow polls open pull requests hourly and refreshes the `human-verification` status automatically. Reactions do not start Github Actions by themselves, so the update can take up to an hour (and occasionally longer when Github delays scheduled workflows). A maintainer can rerun the workflow manually for a faster refresh. The maintainer's approving pull request review is a separate requirement.
 
-The verification comment applies to the current pull request revision and exact rows. If you push another commit or change the rows, the bot posts a new comment and you must check and react again. Reactions to older comments do not count. Pull requests that change more than 200 breweries fail verification unless the author is an explicitly allowlisted maintainer; all other oversized pull requests must be split. Allowlisted batches still require the same human verification and must fit within GitHub's comment-size limit. Pull requests that do not change brewery data pass `human-verification` automatically and do not need the reaction.
+The verification comment applies to the current pull request revision and exact rows. If you push another commit or change the rows, the bot posts a new comment and you must check and react again. Reactions to older comments do not count. Pull requests that change more than 200 breweries fail verification; please split them into smaller pull requests. Pull requests that do not change brewery data pass `human-verification` automatically and do not need the reaction.
 
 ### Maintainer verification operations
 
