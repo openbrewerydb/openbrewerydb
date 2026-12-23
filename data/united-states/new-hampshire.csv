@@ -24,7 +24,7 @@ e431db8a-9c36-46c0-90e0-05644f37a056,Candia Road Brewing Co,micro,840 Candia Rd,
 c34f869b-04f7-4614-bfbc-9a0d9f142ed8,Chapel + Main,brewpub,83 Main St,,,Dover,New Hampshire,03820,United States,6038425170,https://www.chapelandmain.com,,
 fecd5791-19fe-43ae-b618-3ddf1e3d9761,Concord Craft Brewery,micro,117 Storrs St,,,Concord,New Hampshire,03301-4839,United States,6038567625,http://www.concordcraftbrewing.com,-71.534205,43.204108
 dc9adb8d-5b69-44fb-9a80-46a9b3fd4688,Copper Pig Brewery,closed,1 Middle St,,,Lancaster,New Hampshire,03584,United States,6036312273,https://www.copperpigbrewery.com/,,
-9011ccfc-f054-47f3-9cdd-b52191746738,Dark Nebula Brewing  Co,planning,612 Tenney Mountain Highway,,,Plymouth,New Hampshire,03264,United States,6033694211,https://www.darknebulabrewing.com/,,
+9011ccfc-f054-47f3-9cdd-b52191746738,Dark Nebula Brewing  Co,micro,612 Tenney Mountain Highway,Unit 1,,Plymouth,New Hampshire,03264,United States,6032389060,https://www.darknebulabrewing.com/,-71.749848,43.770794
 5abd655a-b5ac-4a21-b014-1f88ffae1641,Daydreaming Brewing Company,micro,1 1/2 E Broadway,,,Derry,New Hampshire,03038,United States,6039653454,,,
 f8eb2cdf-8cda-482f-9df5-53e7bdc3d42f,Deciduous Brewing Company,micro,12 Weaver St,,,Newmarket,New Hampshire,03857-2307,United States,6032925809,,,
 b9304a09-0ecf-488b-a437-e4654edf1148,Earth Eagle Brewing,closed,165 High Street,,,Portsmouth,New Hampshire,03801,United States,,http://www.eartheaglebrewings.com,-70.75957196,43.0792548
@@ -46,12 +46,14 @@ efabcc36-ebba-44f1-82ad-5194fc55574e,"Henniker Brewing Company, LLC",micro,129 C
 1f184a2d-344d-448f-9317-2cd0908fced6,Hobbs Brewing Co - Ossipee,micro,765 White Mountain Hwy,,,Ossipee,New Hampshire,03864,United States,6035393795,https://hobbsbeer.com,-71.099559,43.694239
 5a5cbcd9-1316-40a8-8c75-6037a8d5ccf2,Hobbs Tavern & Brewing Co.,brewpub,2415 NH Route 16,,,West Ossipee,New Hampshire,03890,United States,6035392000,https://hobbsbeer.com,,
 42ff0098-10cf-4c8a-af0c-ddacd0c59717,Hoptimystic Brewing,micro,31 River Rd,,,Sunapee,New Hampshire,03782,United States,6037630341,https://www.hoptimysticbrewing.com,,
+,Hoptimystic Brewing - Bow Beer Garden,beergarden,516 South St,,,Bow,New Hampshire,03304,United States,,https://www.hoptimysticbrewing.com/new-page,-71.534957,43.170957
 423ee00b-63c8-47da-9ef6-52cd5e864356,Hoptimystic Brewing - Enfield,micro,59 Main St,,,Enfield,New Hampshire,03748,United States,6035405001,https://www.hoptimysticbrewing.com,-72.146317,43.641185
 0938598a-808e-4d37-98ef-d38539e19a7f,Hornburg Brewing Company,micro,165 Peterborough Road,,,Hancock,New Hampshire,03449-6011,United States,7814024308,http://www.hornburgbrewingcompany.com/,-71.9689697,42.94829817
 ef7d4225-1ebe-40a3-86d8-9cc79a1fc609,In the Woods Brewing and Spirits,micro,80 State St,,,Groveton,New Hampshire,03582,United States,6036365090,https://www.inthewoodsbrewing.com,-71.517677,44.600824
 4a58cbd0-a8da-4ea7-8eea-d9be42ec6375,Iron Furnace Brewing,micro,115 Main St,,,Franconia,New Hampshire,03580,United States,6038232119,https://www.ironfurnacebrewing.com/,,
 c7eb5f72-f903-4578-bc8d-9ca20592d23c,Kelsen Brewing Company,brewpub,44 Nashua Rd,,,Londonderry,New Hampshire,03053,United States,6039653708,https://kelsenbrewing.com,-71.348961,42.867239
 7818c5b5-3446-4c29-80ac-e0e51cc5bccc,Kettlehead Brewing Company,brewpub,407 W Main St,,,Tilton,New Hampshire,03276-5012,United States,6033258266,http://www.kettleheadbrewing.com,-71.60013898,43.44219881
+,Kettlehead Brewing Company - Stevens Mill,taproom,40 Canal St,,,Franklin,New Hampshire,03235,United States,6036717009,https://kettleheadbrewing.com/,-71.645948,43.445812
 a3ef04d0-9ef2-4492-a716-332410fa43a6,Kettlehead Tavern & Brewery,brewpub,8 Plymouth St,,,Meredith,New Hampshire,03253,United States,6036777081,https://www.kettleheadbrewing.com,-71.501268,43.65836
 347f8eaf-8de7-4f8d-9055-7bb3d9634210,Last Chair Brewery & Restaurant,brewpub,5 NH-25,,,Plymouth,New Hampshire,03264,United States,6032389545,https://www.thelastchairnh.com/,,
 b95af364-dbcf-4842-8a12-59d3c2e41fea,Laughinghouse Brewing,nano,7 Austin Rd,,,Amherst,New Hampshire,03031,United States,,,,
@@ -84,6 +86,7 @@ cd9739f8-8782-4827-91c8-fcfefdc212fb,Redhook - Cataqua Public House,closed,35 Co
 4a65c3de-531c-4190-a9d8-d61612593d13,Rek-Lis Brewing Company,micro,2085 Main Street,,,Bethlehem,New Hampshire,03574,United States,6039912357,https://www.reklisbrewing.com,-71.687376,44.28042825
 70d250b8-6079-4a34-b873-c51123071bc4,Republic Brewing Company,brewpub,72 Old Granite St,,,Manchester,New Hampshire,03101,United States,6038363188,https://republicbrewingcompany.com/,,
 61cdc5d9-7649-48e7-b3df-c5a78bd42756,Rockingham Brewing Company,brewpub,1 Corporate Park Dr Unit 1,,,Derry,New Hampshire,03038-2276,United States,6032162324,http://www.rockinghambrewing.com,,
+,Rockingham Brewing West,taproom,300 Sunapee St,,,Newport,New Hampshire,03773,United States,,https://www.rockinghambrewing.com/new-page-3,-72.158072,43.373208
 b80b3ac2-b5a3-45e9-b38d-b6492f928767,Saco River Brewing,brewpub,2686 S Main St Suite 3,,,North Conway,New Hampshire,03860,United States,6033560457,https://www.sacorivertaphaus.com,,
 1f876d25-9192-45b7-a71f-3c184d4608e0,Schilling Beer Co,brewpub,18 Mill St,,,Littleton,New Hampshire,03561-4000,United States,6034444800,http://www.schillingbeer.com,-71.77281065,44.30592045
 a573715c-9468-4d3f-b90c-4c5754e87531,Sea Dog Brewing Co,brewpub,1976 White Mountain Hwy #9,,,North Conway,New Hampshire,03860,United States,6033560593,https://www.seadogbrewing.com/location/north-conway/,-71.1217669,44.0333227
@@ -98,6 +101,7 @@ e4bb4eb0-1d37-488b-b2d0-ced76345059d,Sublime Brewing Company,closed,5 Route 25,,
 def3d990-95bc-40df-a996-c0eab6f54e08,Sunstone Brewing Company,micro,298 Rockingham Rd,,,Londonderry,New Hampshire,03053,United States,6032161808,https://sunstonebrewing.com,-71.40209,42.92138
 20095f2b-d1bc-401d-959b-f078135940f6,TaleSpinner Craft Brewery,planning,,,,Nashua,New Hampshire,03062-1033,United States,6032339636,http://www.talespinnerbrew.com,,
 91037e0d-5b3d-4355-8f0c-f7f7a1878a17,The Brewers of Nye Hill Farm,micro,250 Middletown Rd,,,Roxbury,New Hampshire,03431-8705,United States,6037623110,http://nyehillbrewers.com/,,
+,The Cryptic Beer Lounge,taproom,40 Manchester Rd,,,Derry,New Hampshire,03038,United States,6039653708,https://kelsenbrewing.com/the-cryptic-beer-lounge/,-71.336991,42.898975
 fcfb5072-290a-4da6-b833-4d7b215fd3cf,"The Dam Brewhouse, LLC",micro,1323 New Hampshire Rte 175,,,Campton,New Hampshire,03223,United States,6037264500,https://www.dambrewhouse.com/,,
 1659960d-4953-4546-8008-e7f54c0fbdc7,The Lone Wolfe Brewing Co.,brewpub,36 Mill St,,,Wolfeboro,New Hampshire,03894-4485,United States,6035151273,http://www.thelonewolfe.com,-71.21503305,43.58572415
 91557e74-fcdb-496c-b10c-43a488ae4e11,The Neighborhood Beer Co.,closed,156 Epping Rd,,,Exeter,New Hampshire,03833-4521,United States,6035126228,http://nhbeerco.com,-70.97431918,42.99880009
