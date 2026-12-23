@@ -1,16 +1,21 @@
 // Self-check for geocode.ts. Run with: npm run check:geocode
 import assert from "node:assert/strict";
-import { geocodeBreweries, selectBreweries } from "./geocode.ts";
+import { geocodeBreweries, selectBreweries, STREET_LEVEL_TYPES } from "./geocode.ts";
+import { Brewery } from "./types.ts";
 
-const brewery = {
+const brewery: Brewery = {
   id: "123e4567-e89b-12d3-a456-426614174000",
   name: "Test Brewery",
   brewery_type: "micro",
   address_1: "123 Main St",
+  address_2: null,
+  address_3: null,
   city: "Albany",
   state_province: "New York",
   postal_code: "12207",
   country: "United States",
+  phone: null,
+  website_url: null,
   longitude: null,
   latitude: null,
 };
@@ -27,7 +32,6 @@ const eligible = selectBreweries([
 ]);
 assert.deepEqual(eligible.map((row) => row.id), [brewery.id, "colorado", "partial"]);
 assert.deepEqual(selectBreweries(eligible, { state: "new york" }).map((row) => row.id), [brewery.id, "partial"]);
-assert.deepEqual(selectBreweries(eligible, { limit: 1 }).map((row) => row.id), [brewery.id]);
 
 const originalFetch = globalThis.fetch;
 let requestUrl = "";
@@ -73,14 +77,7 @@ assert.deepEqual(JSON.parse(String(requestInit?.body)), [{
 }]);
 assert.doesNotMatch(requestUrl, /secret/);
 
-const acceptedTypes = [
-  "rooftop",
-  "point",
-  "range_interpolation",
-  "nearest_rooftop_match",
-  "intersection",
-  "street_center",
-];
+const acceptedTypes = [...STREET_LEVEL_TYPES];
 const qualityMatches = [
   ...acceptedTypes.map((accuracy_type) => ({
     formatted_address: "123 Main St, Albany, NY 12207",
@@ -140,6 +137,8 @@ globalThis.fetch = (async () => new Response("bad key", { status: 403 })) as typ
 await assert.rejects(geocodeBreweries([{ ...brewery }], "secret"), /403: bad key/);
 globalThis.fetch = (async () => Response.json({ results: [] })) as typeof fetch;
 await assert.rejects(geocodeBreweries([{ ...brewery }], "secret"), /returned 0 results for 1 queries/);
+globalThis.fetch = (async () => Response.json({ results: [{}] })) as typeof fetch;
+await assert.rejects(geocodeBreweries([{ ...brewery }], "secret"));
 globalThis.fetch = (async () => {
   throw new Error("fetch should not be called");
 }) as typeof fetch;

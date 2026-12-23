@@ -2,17 +2,22 @@ import { globSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { parseArgs } from "node:util";
 import Papa from "papaparse";
+import { z } from "zod";
 import { headers, papaParseOptions } from "./config.ts";
 import { Brewery } from "./types.ts";
 
-type GeocodioMatch = {
-  formatted_address: string;
-  location: { lat: number; lng: number };
-  accuracy: number;
-  accuracy_type: string;
-};
+const GeocodioMatch = z.object({
+  location: z.object({ lat: z.number(), lng: z.number() }).optional(),
+  accuracy: z.number(),
+  accuracy_type: z.string(),
+});
+type GeocodioMatch = z.infer<typeof GeocodioMatch>;
 
-const STREET_LEVEL_TYPES = new Set([
+const GeocodioResponse = z.object({
+  results: z.array(z.object({ response: z.object({ results: z.array(GeocodioMatch) }) })),
+});
+
+export const STREET_LEVEL_TYPES = new Set([
   "rooftop",
   "point",
   "range_interpolation",
@@ -23,9 +28,9 @@ const STREET_LEVEL_TYPES = new Set([
 
 export function selectBreweries(
   breweries: Brewery[],
-  { state, limit }: { state?: string; limit?: number } = {},
+  { state }: { state?: string } = {},
 ) {
-  const selected = breweries.filter(
+  return breweries.filter(
     (brewery) =>
       brewery.country === "United States" &&
       brewery.address_1 &&
@@ -33,7 +38,6 @@ export function selectBreweries(
       (brewery.latitude == null || brewery.longitude == null) &&
       (!state || brewery.state_province.toLowerCase() === state.toLowerCase()),
   );
-  return limit === undefined ? selected : selected.slice(0, limit);
 }
 
 export async function geocodeBreweries(breweries: Brewery[], apiKey: string) {
@@ -57,21 +61,19 @@ export async function geocodeBreweries(breweries: Brewery[], apiKey: string) {
   if (!response.ok) {
     throw new Error(`Geocodio request failed ${response.status}: ${await response.text()}`);
   }
-  const payload = await response.json() as {
-    results: { response: { results: GeocodioMatch[] } }[];
-  };
-  if (!Array.isArray(payload.results) || payload.results.length !== breweries.length) {
-    throw new Error(`Geocodio returned ${payload.results?.length ?? 0} results for ${breweries.length} queries.`);
+  const payload = GeocodioResponse.parse(await response.json());
+  if (payload.results.length !== breweries.length) {
+    throw new Error(`Geocodio returned ${payload.results.length} results for ${breweries.length} queries.`);
   }
 
   return breweries.map((brewery, index) => {
-    const match = payload.results[index].response.results[0] as GeocodioMatch | undefined;
-    if (!match) return { status: "skipped" as const, brewery, reason: "no match", match };
+    const match = payload.results[index].response.results[0];
+    if (!match) return { status: "skipped" as const, brewery, reason: "no match" };
     if (!STREET_LEVEL_TYPES.has(match.accuracy_type)) {
-      return { status: "skipped" as const, brewery, reason: match.accuracy_type, match };
+      return { status: "skipped" as const, brewery, reason: match.accuracy_type };
     }
     if (match.accuracy < 0.8) {
-      return { status: "skipped" as const, brewery, reason: `accuracy ${match.accuracy}`, match };
+      return { status: "skipped" as const, brewery, reason: `accuracy ${match.accuracy}` };
     }
 
     const updated = {
@@ -84,9 +86,9 @@ export async function geocodeBreweries(breweries: Brewery[], apiKey: string) {
       updated.longitude == null ||
       !Brewery.safeParse(updated).success
     ) {
-      return { status: "skipped" as const, brewery, reason: "invalid coordinates", match };
+      return { status: "skipped" as const, brewery, reason: "invalid coordinates" };
     }
-    return { status: "updated" as const, brewery: updated, match, reason: undefined };
+    return { status: "updated" as const, brewery: updated, match };
   });
 }
 
@@ -110,7 +112,7 @@ async function main() {
       breweries: Papa.parse<Brewery>(readFileSync(path, "utf8"), papaParseOptions).data,
     }));
   const eligible = selectBreweries(files.flatMap((file) => file.breweries), { state: values.state });
-  const selected = selectBreweries(eligible, { limit });
+  const selected = limit === undefined ? eligible : eligible.slice(0, limit);
   const counts = selected.reduce<Record<string, number>>((result, brewery) => {
     result[brewery.state_province] = (result[brewery.state_province] ?? 0) + 1;
     return result;
