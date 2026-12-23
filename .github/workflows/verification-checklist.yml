@@ -6,11 +6,13 @@
 name: Human verification checklist
 
 on:
+  # Adding or removing a reaction doesn't trigger Actions. Poll open PRs so the
+  # author's response counts even if they never push another commit.
   schedule:
   - cron: '30 * * * *'
 
-  # Maintainers can enroll or refresh an existing PR by number. This workflow must exist on
-  # the default branch before GitHub offers the manual trigger.
+  # Refresh one PR (or all open PRs if blank) without waiting for the next scan.
+  # Manual runs use the selected ref, so choose a trusted branch such as master.
   workflow_dispatch:
     inputs:
       pr_number:
@@ -18,36 +20,44 @@ on:
         required: false
         type: number
 
-  # Most data PRs come from forks, and a plain `pull_request` run on a fork only gets a
-  # read-only token, so it couldn't update the PR. `pull_request_target` runs the version of
-  # this workflow on the base branch, with a token that can write.
-  #
-  # SECURITY: because this token can write, never check out or run code from the PR here.
-  # The PR's CSV files are only read as data with `git show`.
+  # A fork PR's `pull_request` token is normally read-only. `pull_request_target`
+  # runs trusted default-branch code so the bot can respond to incoming PRs.
+  # Keep the Actions policy allowing this event scoped to this workflow file.
+  # https://docs.github.com/en/actions/reference/security/securely-using-pull_request_target
+  # `synchronize` refreshes the checklist on new commits: old reactions don't carry over.
   pull_request_target:
     types: [opened, reopened, synchronize]
 
+# The bot reads repository files but writes only checklist comments and the
+# human-verification status on the PR's head commit, not changes to the code.
 permissions:
   contents: read
   issues: write
   pull-requests: write
   statuses: write
 
+# A full scan and a PR run can both try to create the same comment. Keep one
+# writer, but queue up to 100 runs instead of replacing the previous pending PR.
+# https://docs.github.com/en/actions/how-tos/write-workflows/choose-when-workflows-run/control-workflow-concurrency
 concurrency:
   group: verification-checklist
+  queue: max
   cancel-in-progress: false
 
 jobs:
   checklist:
-    # Run only in the upstream repository, including for PRs submitted from forks.
+    # Skip copies of this job in forks, including their scheduled scans.
+    # For a PR from a fork, github.repository is still the receiving repository.
     if: github.repository == 'openbrewerydb/openbrewerydb'
     runs-on: ubuntu-latest
     env:
       VERIFICATION_PR_NUMBER: ${{ inputs.pr_number || github.event.pull_request.number }}
     steps:
-    # With pull_request_target, workflow_dispatch, or schedule, this checks out the base branch, not the PR.
+    # SECURITY: Never check out or run PR code with this job's write access.
+    # The script reads PR CSVs as data with `git show`.
     - uses: actions/checkout@v7
       with:
+        # Find the merge base so unrelated changes on master stay out of the checklist.
         fetch-depth: 0
         persist-credentials: false
     - uses: actions/setup-node@v7
