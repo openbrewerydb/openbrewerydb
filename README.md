@@ -45,6 +45,14 @@ The following npm scripts help maintain and manage the dataset:
   - Helps maintain organized, manageable data files for each region
   - Creates directories if they don't exist
 
+- `npm run geocode`
+  - Previews active US breweries with an address and missing coordinates; no API key, requests, or writes
+  - Filter with `-- --state "New York"` and optionally cap the batch with `--limit 200`
+  - Apply a batch with `GEOCODIO_API_KEY` set and `-- --state "New York" --apply`
+  - Updates only street-level-or-better Geocodio matches with an accuracy score of at least 0.8; unmatched and lower-quality rows remain blank for manual review
+  - Writes regional CSVs only after the entire batch succeeds, then requires `npm run workflow:maintain`
+  - Uses one Geocodio lookup per selected row and accepts at most 10,000 rows per batch
+
 ### Data Generation
 
 - `npm run generate:json`
@@ -463,7 +471,7 @@ This project follows the [all-contributors](https://github.com/all-contributors/
 | address_1 | 94.0% |
 | website_url | 89.0% |
 | phone | 87.0% |
-| longitude | 76.0% |
-| latitude | 76.0% |
+| longitude | 77.0% |
+| latitude | 77.0% |
 | address_2 | 3.0% |
 | address_3 | 0.0% |

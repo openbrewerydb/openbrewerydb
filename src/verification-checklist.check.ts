@@ -3,6 +3,7 @@ import assert from "node:assert/strict";
 import {
   authorVerification,
   diffRows,
+  isLargePrAuthor,
   listOpenPullRequestNumbers,
   MAX_ITEMS,
   renderChecklist,
@@ -92,6 +93,21 @@ const hugeCsv = header + Array.from({ length: MAX_ITEMS + 1 }, (_, n) => `,Brewe
 const hugeItems = diffRows("data/x.csv", header, hugeCsv);
 assert.equal(verificationStatus(hugeItems, "approved").state, "failure");
 assert.match(renderChecklist(hugeItems, revisionKey(hugeItems, "head"), "contributor"), /split it into smaller PRs/);
+assert.equal(verificationStatus(hugeItems, "none", true).state, "pending");
+assert.equal(verificationStatus(hugeItems, "approved", true).state, "success");
+assert.equal(verificationStatus(hugeItems, "rejected", true).state, "failure");
+const allowedLargeComment = renderChecklist(hugeItems, revisionKey(hugeItems, "head"), "chrisjm", true);
+assert.match(allowedLargeComment, /Maintainer override/);
+assert.match(allowedLargeComment, /### Changes to verify/);
+assert.match(allowedLargeComment, /Brewery 200/);
+assert.equal(isLargePrAuthor("ChrisJM", "other, chrisjm"), true);
+assert.equal(isLargePrAuthor("chris", "chrisjm"), false);
+assert.equal(isLargePrAuthor("chrisjm", ""), false);
+const oversizedCommentItems = hugeItems.map((item) => ({ ...item, breweryName: "x".repeat(400) }));
+assert.throws(
+  () => renderChecklist(oversizedCommentItems, revisionKey(hugeItems, "head"), "chrisjm", true),
+  /65,536-character comment limit/,
+);
 
 process.env.GITHUB_REPOSITORY = "owner/repo";
 process.env.GITHUB_TOKEN = "token";
