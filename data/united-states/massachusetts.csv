@@ -4,11 +4,11 @@ id,name,brewery_type,address_1,address_2,address_3,city,state_province,postal_co
 842d193f-7a1b-4960-86f8-7d6614884005,3cross Fermentation Cooperative,micro,4 Knowlton Ave,,,Worcester,Massachusetts,01603,United States,5086158195,http://www.3cross.coop,-71.83057593,42.24364875
 2cd1ca76-4f22-4aa2-8bbf-e71acf0db92a,67 Degrees Brewing,contract,,,,Franklin,Massachusetts,02038,United States,,https://67degreesbrewing.com,,
 947c6eeb-f787-4a3a-adf0-a0d073651a0d,67 Degrees Brewing - The Cellar,beergarden,1 Premium Outlets Blvd,,,Wrentham,Massachusetts,02093,United States,,https://67degreesbrewing.com,-71.353414,42.040143
-c7b3260a-b441-4dc8-958f-34c045e26f22,7th Wave Brewing,micro,120 N Meadows Rd Ste 8,,,Medfield,Massachusetts,02052-1594,United States,6176453397,http://www.7thwavebrewing.com,,
-5a7b05f9-bf7b-49a2-a1de-0c1fe01b9374,Abandoned Building Brewery,micro,142 Pleasant St Unit 103A,,,Easthampton,Massachusetts,01027-2805,United States,4132827062,http://www.abandonedbuildingbrewery.com,,
+c7b3260a-b441-4dc8-958f-34c045e26f22,7th Wave Brewing,micro,120 N Meadows Rd Ste 8,,,Medfield,Massachusetts,02052-1594,United States,6176453397,http://www.7thwavebrewing.com,-71.328502,42.193149
+5a7b05f9-bf7b-49a2-a1de-0c1fe01b9374,Abandoned Building Brewery,micro,142 Pleasant St Unit 103A,,,Easthampton,Massachusetts,01027-2805,United States,4132827062,http://www.abandonedbuildingbrewery.com,-72.661245,42.273565
 59b8c8b8-6850-4b24-81f0-a16a9cd87773,Aeronaut Brewing Company,micro,14 Tyler St,,,Somerville,Massachusetts,02143-3224,United States,6179874236,http://www.aeronautbrewing.com,-71.1062676,42.3819723
 18aa2d95-0c48-421a-af53-9b3b6dd81bb2,Alfalfa Farm Cellars,micro,267 Rowley Bridge Rd,,,Topsfield,Massachusetts,01983,United States,9786247328,https://alfalfafarmcellars.com,-70.965178,42.602782
-c1e6f260-1f52-4e38-bc14-ae58fdb7bb14,Altruist Brewing Company,brewpub,559 Main St Unit 105,,,Sturbridge,Massachusetts,01518-1208,United States,7742418022,http://www.altruistbrewing.com,,
+c1e6f260-1f52-4e38-bc14-ae58fdb7bb14,Altruist Brewing Company,brewpub,559 Main St Unit 105,,,Sturbridge,Massachusetts,01518-1208,United States,7742418022,http://www.altruistbrewing.com,-72.113072,42.116044
 fb1c5883-f652-4375-b887-a424584d0d9d,Amherst Brewing Co / Hangar Pub and Grill,brewpub,10 University Dr,,,Amherst,Massachusetts,01002-2243,United States,4132534400,http://www.amherstbrewing.com,-72.5318418,42.3728635
 be80d6fe-27bc-4b12-a046-e7fc8fd947b6,Amorys Tomb Brewing Co,micro,76 Main St,,,Maynard,Massachusetts,01754-2516,United States,9782430875,http://amorystomb.com,-71.45315644,42.43203845
 bdc1beb9-2832-4c44-aa63-289726c3a13f,Anawan Brewing Company,planning,,,,Dighton,Massachusetts,02764,United States,7742296300,http://www.anawanbrewingco.com,,
@@ -23,37 +23,37 @@ c2ca768e-16ab-4805-b3f6-2029d0459b94,Backbeat Brewing Company,brewpub,31A Park S
 44f8ad30-40a3-481d-b8b7-883440570a1a,Bad Martha Farmer's Brewery - Falmouth,brewpub,876 E Falmouth Hwy,,,East Falmouth,Massachusetts,02536,United States,5084446571,https://badmarthabeer.com,-70.542591,41.579232
 1c1fec67-f169-4646-b4d4-aeda1643fafb,BareWolf Brewing,micro,12 Oakland St,,,Amesbury,Massachusetts,01913,United States,9783906540,http://www.barewolfbrewing.com,-70.92336518,42.85606929
 c6c6e790-345d-4f46-90e3-6264d4962e1d,Barnstable Brewing,micro,485 W Main St,,,Hyannis,Massachusetts,02601-3644,United States,7744706989,http://www.barnstablebrewing.com,-70.31159594,41.64913517
-2949226a-b599-4e47-9c00-5e19012dd22b,Barrel House Z,micro,95 Woodrock Rd,,,Weymouth,Massachusetts,02189-2335,United States,3392017888,http://www.barrelhousez.net,,
-d92bd59c-e6ad-4311-90a0-ff2c7fa721ee,Barrington Brewery and Restaurant,brewpub,420 Stockbridge Rd Ste 4,,,Great Barrington,Massachusetts,01230-9512,United States,4135288282,http://www.barringtonbrewery.net,,
+2949226a-b599-4e47-9c00-5e19012dd22b,Barrel House Z,micro,95 Woodrock Rd,,,Weymouth,Massachusetts,02189-2335,United States,3392017888,http://www.barrelhousez.net,-70.92785,42.19255
+d92bd59c-e6ad-4311-90a0-ff2c7fa721ee,Barrington Brewery and Restaurant,brewpub,420 Stockbridge Rd Ste 4,,,Great Barrington,Massachusetts,01230-9512,United States,4135288282,http://www.barringtonbrewery.net,-73.343209,42.212775
 bbacaa05-6e27-4383-8e2d-f36e3f52b8d5,Battle Road Brewing Co,micro,5 Clock Tower Pl,,,Maynard,Massachusetts,01754-2530,United States,9782985229,http://www.battleroadbh.com,-71.45416113,42.43001225
 eb869777-2904-4e42-bff5-c3251b88735a,Bay State Beer Company,micro,112 Harding St,,,Worcester,Massachusetts,01604,United States,7744202233,https://baystatebrewing.com/,-71.796085,42.258251
-5703ac6f-9a97-4529-b62e-7034433e0636,Bear and Bramble Brewing Company,micro,10 Payson Ave # 1,,,Easthampton,Massachusetts,01027-2207,United States,,,,
-05d4fc7f-58bc-4cc0-b5f8-c6829b0f6d86,Bent Water Brewing Company,micro,180 Commercial St Ste 18,,,Lynn,Massachusetts,01905-3058,United States,,http://www.bentwaterbrewing.com,,
+5703ac6f-9a97-4529-b62e-7034433e0636,Bear and Bramble Brewing Company,micro,10 Payson Ave # 1,,,Easthampton,Massachusetts,01027-2207,United States,,,-72.673023,42.266228
+05d4fc7f-58bc-4cc0-b5f8-c6829b0f6d86,Bent Water Brewing Company,micro,180 Commercial St Ste 18,,,Lynn,Massachusetts,01905-3058,United States,,http://www.bentwaterbrewing.com,-70.957115,42.456601
 fdc796fe-ad16-4995-ad31-c7e896422d47,Berkley Beer Company,micro,10 Ingell St,,,Taunton,Massachusetts,02780,United States,5083269954,https://www.berkleybeer.com/,-71.082023,41.895227
 3cbbbfeb-a69b-4cea-be92-f7ae2808a1eb,Berkshire Brewing Co Inc,regional,12 Railroad St,,,South Deerfield,Massachusetts,01373-0096,United States,4136656600,http://www.Berkshire-Brewing.com,-72.61025086,42.47779797
 0aff7bc2-29eb-4127-b80c-d5fc3e05274a,Big Elm Brewing,micro,65 Silver St,,,Sheffield,Massachusetts,01257,United States,4132292348,http://www.bigelmbrewery.com,-73.351236,42.093595
-61d6bc91-4366-49a9-ac55-5eed49482fc7,Black Hat Brew Works,micro,25 Scotland Blvd # 1,,,Bridgewater,Massachusetts,02324-2302,United States,5088075172,http://www.blackhatbrewworks.com,,
+61d6bc91-4366-49a9-ac55-5eed49482fc7,Black Hat Brew Works,micro,25 Scotland Blvd # 1,,,Bridgewater,Massachusetts,02324-2302,United States,5088075172,http://www.blackhatbrewworks.com,-71.005963,41.974521
 8428c5dd-c356-482d-a9de-8af6b633447c,Bog Iron Brewing Co,micro,33 W Main St,,,Norton,Massachusetts,02766-2711,United States,5089520555,,-71.18849942,41.96658468
 f5da109c-ab26-413e-9c86-51a3c6086e29,Bolton Beer Works,brewpub,100 Wattaquadock Hill Rd,,,Bolton,Massachusetts,01740-1238,United States,9787795521,http://boltonbeerworks.com,-71.619812,42.430173
 1c8aad05-295e-4362-b173-c4c48c287077,Bone Up Brewing Co.,micro,38 Norman St,,,Everett,Massachusetts,02149-1932,United States,7816919092,http://www.boneup.beer,-71.0663396,42.405551
-9375dc3a-6315-4ef4-a5e6-35a257deb8a3,Boston Beer Co,micro,1 Design Center Pl Ste 850,,,Boston,Massachusetts,02210-2300,United States,6173685000,,,
-214c08f5-53a3-458a-a011-63b41d62254d,Boston Beer Co,micro,30 Germania St Ste 1,,,Boston,Massachusetts,02130-2312,United States,6173685000,http://www.samueladams.com,,
-beebe3c2-f56b-4f0b-ab06-983ac5259c3a,Brazo Fuerte Artisanal Beer,proprietor,15 Main St Ste 125,,,Watertown,Massachusetts,02472-4403,United States,6176008140,http://www.brazofuertebeer.com,,
+9375dc3a-6315-4ef4-a5e6-35a257deb8a3,Boston Beer Co,micro,1 Design Center Pl Ste 850,,,Boston,Massachusetts,02210-2300,United States,6173685000,,-71.033008,42.344264
+214c08f5-53a3-458a-a011-63b41d62254d,Boston Beer Co,micro,30 Germania St Ste 1,,,Boston,Massachusetts,02130-2312,United States,6173685000,http://www.samueladams.com,-71.103747,42.314704
+beebe3c2-f56b-4f0b-ab06-983ac5259c3a,Brazo Fuerte Artisanal Beer,proprietor,15 Main St Ste 125,,,Watertown,Massachusetts,02472-4403,United States,6176008140,http://www.brazofuertebeer.com,-71.184792,42.365814
 12f92ba2-6c65-4027-af49-71f3ab03882e,Break Rock Brewing,micro,534 Victory Rd,,,Quincy,Massachusetts,02171,United States,6174810019,https://breakrockbrewing.com,-71.030867,42.299979
 89948fc1-81d5-4b23-ad27-5730b2872e33,"Brew Practitioners, LLC.",micro,45 Baldwin St,,,East Longmeadow,Massachusetts,01028,United States,,https://brewpractitioners.com/,-72.517366,42.06574
-144475ef-c5b1-424e-ab67-c78020fe90e6,Brewery 44,micro,2 Montello St,,,Carver,Massachusetts,02367,United States,7742745648,https://brewery44.com,,
+144475ef-c5b1-424e-ab67-c78020fe90e6,Brewery 44,micro,2 Montello St,,,Carver,Massachusetts,02367,United States,7742745648,https://brewery44.com,-70.811632,41.935866
 e193cecd-958f-4820-97d3-df215dea84b5,Brewery Silvaticus,brewpub,9 Water St,,,Amesbury,Massachusetts,01913-2936,United States,9785042337,http://www.silvaticusbeers.com,-70.9295559,42.8573815
 dc230b28-7686-4c2f-897c-fd54afd55e33,Brewmasters Tavern / Brewmasters Brewing Services,micro,4 Main St,,,Williamsburg,Massachusetts,01096-9428,United States,4132682199,,-72.7305059,42.3923659
-776e95e1-cb7b-4a88-89a6-9829bde7a4f2,Brick and Feather Brewery,micro,78 11th St,,,Turners Falls,Massachusetts,01376-1020,United States,4138632574,http://www.brickandfeatherbrewery.com,,
-573c1ccf-e13b-4084-be06-3e4b4cf6c848,Bright Ideas Brewing,micro,111 Mass Moca Way,,,North Adams,Massachusetts,01247-2411,United States,4133464460,http://www.brightideasbrewing.com,,
+776e95e1-cb7b-4a88-89a6-9829bde7a4f2,Brick and Feather Brewery,micro,78 11th St,,,Turners Falls,Massachusetts,01376-1020,United States,4138632574,http://www.brickandfeatherbrewery.com,-72.565045,42.602562
+573c1ccf-e13b-4084-be06-3e4b4cf6c848,Bright Ideas Brewing,micro,111 Mass Moca Way,,,North Adams,Massachusetts,01247-2411,United States,4133464460,http://www.brightideasbrewing.com,-73.113941,42.702057
 5b72f4b3-7213-4d36-a82f-304915b58dc0,Bright Ideas Brewing - Westfield,micro,109 Apremont Way,,,Westfield,Massachusetts,01085,United States,4135795339,https://www.brightideasbrewing.com/westfield,-72.722656,42.15596
-f20f4c6b-9e45-4ff6-af3e-c3f11d6a1828,Building 8 Brewing,micro,320 Riverside Dr Ste 8,,,Florence,Massachusetts,01062-2750,United States,4132501602,,,
-e098a1d2-6efb-4aff-854f-4013ba2b9e57,Burke's Alewerks,micro,200 Webster St Ste 3,,,Hanover,Massachusetts,02339-1230,United States,7813128207,http://www.burkesalewerks.com,,
+f20f4c6b-9e45-4ff6-af3e-c3f11d6a1828,Building 8 Brewing,micro,320 Riverside Dr Ste 8,,,Florence,Massachusetts,01062-2750,United States,4132501602,,-72.665228,42.320183
+e098a1d2-6efb-4aff-854f-4013ba2b9e57,Burke's Alewerks,micro,200 Webster St Ste 3,,,Hanover,Massachusetts,02339-1230,United States,7813128207,http://www.burkesalewerks.com,-70.854433,42.153748
 3fba5b89-2f49-4d45-8cf6-efc97bea8933,Buzzards Bay Brewing Co,micro,98 Horseneck Rd,,,Westport,Massachusetts,02790-1399,United States,5086362288,http://www.buzzardsbrew.com,-71.04970461,41.55207456
 a4979f24-580a-467a-8cb3-5ce9df1d30b4,Cambridge Brewing Co,closed,1 Kendall Sq Ste B1102,,,Cambridge,Massachusetts,02139-1592,United States,6174941994,http://www.cambridgebrewingcompany.com,,
 16832604-f24f-4b17-8f7d-1dcf2f464c4e,Canned Heat Craft Beer Company,micro,52 Ferry St,,,Fall River,Massachusetts,02721,United States,,https://www.cannedheatcraftbeer.com,-71.168461,41.701403
 9749c8f4-5273-449f-9563-0dcd12a14e42,Cape Ann Brewing Co,brewpub,11 Rogers St,,,Gloucester,Massachusetts,01930-5014,United States,9782827399,,-70.66509344,42.61161602
-972823fa-5950-4bba-94e7-9a959b09a2bf,Cape Cod Beer,micro,1336 Phinneys Ln Ste 2-2,,,Hyannis,Massachusetts,02601-1875,United States,5087904200,http://www.capecodbeer.com,,
+972823fa-5950-4bba-94e7-9a959b09a2bf,Cape Cod Beer,micro,1336 Phinneys Ln Ste 2-2,,,Hyannis,Massachusetts,02601-1875,United States,5087904200,http://www.capecodbeer.com,-70.310203,41.677922
 ae99dbe7-5a51-473f-8461-882be8e88a94,Castle Island Brewing - South Boston,taproom,10 Old Colony Ave,,,South Boston,Massachusetts,02127,United States,7819512029,https://castleislandbeer.com/southie,-71.05605,42.33687
 de3d4ee8-375c-4980-8ed1-c053afaf121e,Castle Island Brewing Co.,micro,31 Astor Ave,,,Norwood,Massachusetts,02062-5016,United States,7819512029,http://www.castleislandbeer.com,-71.19186438,42.16931297
 efecf28c-1f97-43b4-b283-11b8ad902d42,Cedar Point Brewery,planning,,,,Scituate,Massachusetts,02066-1317,United States,7818311724,,,
@@ -65,11 +65,11 @@ d7646611-58cd-4b1d-9572-c373a8c33401,Charlton Beer Company,micro,,,,Charlton,Mas
 336a0103-0311-42b3-9766-a4bc967d1d5a,Clover Road Brewing Company,micro,312 Main St,,,Hudson,Massachusetts,01749,United States,,https://www.cloverrdbrewing.com,-71.558667,42.392818
 259535ec-278a-4967-8a08-c3f3efaec83b,Clown Shoes Beer,contract,,,,Boston,Massachusetts,02210,United States,,http://www.clownshoesbeer.com,,
 66e64264-1859-4b86-a1d8-da62c958e586,Coastal Mass. Brewing,micro,95 Rantoul St,,,Beverly,Massachusetts,01915,United States,9789693071,https://coastalmassbrewing.com,-70.884387,42.544776
-6214314a-396b-4807-be4f-6033a61341ce,Cold Harbor Brewing Company,micro,108 Milk St Ste 6,,,Westborough,Massachusetts,01581-1228,United States,,http://www.coldharborbrewing.com,,
+6214314a-396b-4807-be4f-6033a61341ce,Cold Harbor Brewing Company,micro,108 Milk St Ste 6,,,Westborough,Massachusetts,01581-1228,United States,,http://www.coldharborbrewing.com,-71.625092,42.273908
 4d3b43ed-2028-4981-bb8a-74f350c561f6,Couch Dog Brewing Co.,micro,76 Lafayette St,,,Salem,Massachusetts,01970,United States,,https://www.couchdogbrewing.com,-70.89376,42.519284
 4b460a51-933e-4146-9d7a-1aa9104752e7,Courthouse Brew Co.,micro,3 Brussels St,Ste 120,,Worcester,Massachusetts,01610,United States,,https://courthousebrewcompany.com,-71.815478,42.241345
-26292d30-c367-4055-937b-c5c56aa6e170,"CraftRoots Brewing, LLC.",micro,4 Industrial Rd Ste 8,,,Milford,Massachusetts,01757-3589,United States,5083811920,http://www.craftrootsbrewing.com,,
-96380a97-d12b-423e-9a03-a42991ecfb16,Crue Brew Brewery,micro,95 Ryan Dr Ste 6,,,Raynham,Massachusetts,02767-1992,United States,5082726090,http://www.cruebrewbrewery.com,,
+26292d30-c367-4055-937b-c5c56aa6e170,"CraftRoots Brewing, LLC.",micro,4 Industrial Rd Ste 8,,,Milford,Massachusetts,01757-3589,United States,5083811920,http://www.craftrootsbrewing.com,-71.492289,42.141599
+96380a97-d12b-423e-9a03-a42991ecfb16,Crue Brew Brewery,micro,95 Ryan Dr Ste 6,,,Raynham,Massachusetts,02767-1992,United States,5082726090,http://www.cruebrewbrewery.com,-71.073226,41.977781
 d2f3c749-faf4-4551-a912-c207ccbc141a,Deadwood Brewery / Boston Bowl,brewpub,820 William T Morrissey Blvd,,,Boston,Massachusetts,02122-3404,United States,6177401440,http://www.deadwoodbrewery.com,-71.04799748,42.29485605
 a78baae3-6e1e-496a-b014-544a5dc5d8d0,Democracy Brewing,brewpub,35 Temple Pl,,,Boston,Massachusetts,02111,United States,8572172739,http://www.democracybrewing.com,-71.06231578,42.35529623
 ec0fbbcf-8ac8-4517-8e92-de1b580c9ed2,Democracy Brewing - East Boston,brewpub,154 Maverick St,,,East Boston,Massachusetts,02128,United States,8572638604,https://www.democracybrewing.com/locations/eastboston,-71.037913,42.369908
@@ -82,7 +82,7 @@ b027c72f-2c20-4d4d-8406-a555a9ec70ce,Doctor's Island Brewing Company,nano,19 Hul
 113d2b74-bb5c-4954-9277-da0101571737,Dorchester Brewing Company,micro,1250 Massachusetts Ave,,,Dorchester,Massachusetts,02125-1698,United States,6175140900,http://www.dorchesterbrewing.com,-71.0615585,42.3204879
 309b6fec-3acf-4648-ba40-d965060cb2cb,Double Down Brewing Company,micro,455B Park Ave,,,Worcester,Massachusetts,01610,United States,,https://www.doubledownbeer.com,-71.825475,42.254596
 e1e4d221-608a-4a65-9a55-4f142ffb57d8,Down the Road Brewery,micro,199 Ashland Street,,,Everett,Massachusetts,02149,United States,6174544255,http://www.downtheroadbrewery.com,-71.061481,42.397645
-a181ca2b-a81a-45a0-ab34-6b919ba217c1,Drawdown Brewing Company,micro,3204 Washington St,,,Boston,Massachusetts,02130,United States,6175532363,https://www.drawdownbrewing.com,,
+a181ca2b-a81a-45a0-ab34-6b919ba217c1,Drawdown Brewing Company,micro,3204 Washington St,,,Boston,Massachusetts,02130,United States,6175532363,https://www.drawdownbrewing.com,-71.101196,42.312601
 cfff9480-fc9e-4ac6-addc-f64fbb834fef,Drunken Rabbit Brewing,micro,749A New Ludlow Rd,,,South Hadley,Massachusetts,01020,United States,4137282739,http://www.rabbit.beer,-72.553245,42.217914
 0d74af7e-6fd9-440c-9149-72fd2e7bb6db,East Regiment Beer Company,micro,30 Church St,,,Salem,Massachusetts,01970,United States,,https://eastregimentbeercompany.com,-70.895067,42.522739
 60b90e2b-7e2d-4478-927e-7a3b94173b86,Easy Company Brewing,micro,PO Box 15288,,,Springfield,Massachusetts,01115,United States,,https://easycompanybrewing.com,,
@@ -99,7 +99,7 @@ d9cfd74a-5062-4956-b1bb-615aefef5178,Floodwater Brewing Company,micro,40 State S
 99143ec6-594d-4ce6-8e94-cffe750dae0b,Fort Hill Brewery,micro,30 Fort Hill Rd,,,Easthampton,Massachusetts,01027-1268,United States,4132035754,http://www.forthillbrewery.com,-72.64143098,42.28503154
 f2186bfe-5dde-48d9-be97-b0b5a0d7676b,Forty Second Brew Co.,micro,77 Summer St,,,Kingston,Massachusetts,02364,United States,,https://www.fortysecondbrewco.com,-70.730191,41.998553
 50c8843d-9309-4c4f-9ee7-947ffcca7a8a,Four Phantoms Brewing,nano,301 Wells St,,,Greenfield,Massachusetts,01301,United States,,https://www.fourphantoms.net,-72.606574,42.601461
-930f5822-bf77-4379-991e-a78d606b6a41,Gentile Brewing Company,micro,59 Park St # 1,,,Beverly,Massachusetts,01915-4253,United States,9789696496,http://www.gentilebrewing.com,,
+930f5822-bf77-4379-991e-a78d606b6a41,Gentile Brewing Company,micro,59 Park St # 1,,,Beverly,Massachusetts,01915-4253,United States,9789696496,http://www.gentilebrewing.com,-70.884229,42.549379
 553e835b-4c41-4d59-954d-25f773afcf80,Goat Creek Brewing,planning,,,,Northampton,Massachusetts,01062-1326,United States,,,,
 109a2991-6e57-47c5-aa87-ab49816ca687,Granite Coast Brewing,micro,77B Main St,,,Peabody,Massachusetts,01960,United States,9785952775,https://www.granitecoastbrewing.com,-70.924318,42.524297
 7fc10d9b-8289-4db8-9bc4-c09e72d94b6e,Greasy Luck Brewery,brewpub,791 Purchase St,,,New Bedford,Massachusetts,02740-6345,United States,7744254600,http://www.greasyluckbrewery.com,-70.92607527,41.63507079
@@ -110,32 +110,32 @@ ab35c280-7c9c-4dad-9f9d-0662ea6897b1,Harper Lane Brewery,micro,16 Wareham St,,,M
 3b88a2c7-a7be-48e9-9da9-590482876f57,Harpoon Brewery,regional,306 Northern Ave Ste 2,,,Boston,Massachusetts,02210-2367,United States,6175749551,http://www.harpoonbrewery.com,-71.0348293,42.3465637
 9d1339aa-42b0-4e97-a074-bf4a9cf2a0d6,Henry And Fran Brewing,micro,185 Laurel St,,,West Boylston,Massachusetts,01583-1535,United States,4253273457,,-71.81026703,42.39166897
 82f0d496-e55f-4f4d-944f-1cfefc7f9fbf,High Horse Brewery and Bistro,contract,24 N Pleasant St,,,Amherst,Massachusetts,01002-1703,United States,4132303034,http://www.highhorsebrewing.com,-72.5201343,42.376218
-62dcbcdd-ffa4-4a9e-ad1e-bffba2b5cba5,Hingham Beer Works,brewpub,18 Shipyard Dr Ste 1K,,,Hingham,Massachusetts,02043-1670,United States,7817492337,,,
+62dcbcdd-ffa4-4a9e-ad1e-bffba2b5cba5,Hingham Beer Works,brewpub,18 Shipyard Dr Ste 1K,,,Hingham,Massachusetts,02043-1670,United States,7817492337,,-70.92288,42.25192
 93793161-bc9b-46f7-908c-10d7af3cbbf8,Hitchcock Brewing Company,micro,129 Christian Ln,,,Whately,Massachusetts,01093,United States,4136952400,http://www.hitchcockbrewing.com,-72.60641222,42.44606511
 0d66df52-905e-492d-8565-1fa33fe40195,Hog Island Beer Company,micro,PO Box 1901,,,Orleans,Massachusetts,02653-1901,United States,5082552337,http://www.hogislandbeerco.com,,
-38f8fcee-7784-493b-9c86-b09443060a59,Hog Island Surf Lodge & Beer Yard,bar,842 US-6,,,Wellfleet,Massachusetts,02667,United States,,https://www.facebook.com/hogislandsurflodge/,,
-a86a5712-7d32-4ade-a350-2245056ad635,Homefield Brewing,brewpub,3 Arnold Rd,,,Fiskdale,Massachusetts,01518-,United States,7742426365,http://www.homefieldbrewing.com,,
-06b628c9-8bfb-40c3-abb5-bec1c15dc01f,Honest Weight Artisan Beer,micro,131 W Main St Ste 104,,,Orange,Massachusetts,01364-1159,United States,4135376659,http://www.honestweightbeer.com,,
+38f8fcee-7784-493b-9c86-b09443060a59,Hog Island Surf Lodge & Beer Yard,bar,842 US-6,,,Wellfleet,Massachusetts,02667,United States,,https://www.facebook.com/hogislandsurflodge/,-69.97418,41.807381
+a86a5712-7d32-4ade-a350-2245056ad635,Homefield Brewing,brewpub,3 Arnold Rd,,,Fiskdale,Massachusetts,01518-,United States,7742426365,http://www.homefieldbrewing.com,-72.106562,42.115539
+06b628c9-8bfb-40c3-abb5-bec1c15dc01f,Honest Weight Artisan Beer,micro,131 W Main St Ste 104,,,Orange,Massachusetts,01364-1159,United States,4135376659,http://www.honestweightbeer.com,-72.316264,42.591799
 3115bc8f-31c5-4d59-be87-27965607e63e,Hopothecary Ales,brewpub,303 Main St,,,North Reading,Massachusetts,01864,United States,9782071254,https://hopothecaryales.com,-71.119342,42.595575
 19daae01-234c-471b-8541-5ec2ebda543f,Hopsters,brewpub,292 Centre St,,,Newton,Massachusetts,02458-1618,United States,6179160752,http://www.hopstersbrew.com,-71.1852104,42.3560516
 e4013b16-1901-4dc7-b9bf-8ef08f2faee0,Hot Plate Brewing Co.,micro,1 School St,,,Pittsfield,Massachusetts,01201,United States,,https://www.hotplatebeer.com,-73.25359,42.449408
 ac61b0f1-cb04-4362-9446-ad4ade13ec74,Idle Hands Craft Ales,micro,89 Commercial St,,,Malden,Massachusetts,02148-5509,United States,7813336070,http://www.idlehandscraftales.com,-71.07473084,42.4243819
 ec752372-ac6e-4f34-80da-e25ca72e75ef,Incandescent Brewing,micro,203 South St,,,Bernardston,Massachusetts,01337,United States,,https://www.facebook.com/IncandescentBrewing/,-72.561356,42.658801
-73357541-682f-4a38-89c0-599682ed8dbc,Independent Fermentations Brewing,micro,127 Camelot Dr Ste 3,,,Plymouth,Massachusetts,02360-3039,United States,5087464634,http://www.independentfermentations.com,,
-783cf348-6a53-404f-99f6-eac225d1334d,Ipswich Ale Brewery,regional,2 Brewery Pl,,,Ipswich,Massachusetts,01938-1196,United States,9783563329,http://www.ipswichalebrewery.com,,
+73357541-682f-4a38-89c0-599682ed8dbc,Independent Fermentations Brewing,micro,127 Camelot Dr Ste 3,,,Plymouth,Massachusetts,02360-3039,United States,5087464634,http://www.independentfermentations.com,-70.644909,41.92754
+783cf348-6a53-404f-99f6-eac225d1334d,Ipswich Ale Brewery,regional,2 Brewery Pl,,,Ipswich,Massachusetts,01938-1196,United States,9783563329,http://www.ipswichalebrewery.com,-70.841415,42.681045
 9002264c-b636-4bd0-a691-16c4ad772a0e,Irish Brewing Boston,micro,83 Morse St,Units 4A-4B,,Norwood,Massachusetts,02062,United States,7813520877,https://www.irishbrewingboston.com,-71.205852,42.170992
 6299623b-bae2-4152-88a5-47e5b63bb4f8,Jack's Abby Brewing,regional,100 Clinton St,,,Framingham,Massachusetts,01702-6748,United States,5088720900,http://www.jacksabbybrewing.com,-71.4109021,42.2800852
 45f45287-e619-4497-87cb-79fab92d6ef7,John Harvards Brew House - Framingham,brewpub,1 Worcester Rd,,,Framingham,Massachusetts,01701-5359,United States,5088752337,http://www.johnharvards.com,-71.39619245,42.30411485
 c343a4f2-8c31-4424-8ac6-ae514fe7f64e,Kismet Brewing Company,micro,66 S Broad St,,,Westfield,Massachusetts,01085,United States,9789957711,http://www.kismetbrewing.com,-72.7493891,42.1100364
 703642bf-e271-404d-9da3-7f753a0e7fb4,Kretschmann Brewing Company,micro,9 Frederick St,,,Webster,Massachusetts,01570-2286,United States,5086717711,http://kbcbrewery.com,-71.8807961,42.05004191
-52ea2f4a-4fa3-4b6e-9c96-bd89a8689d16,Lamplighter Brewing Co.,micro,284 Broadway,,,Cambridge,Massachusetts,02139-1808,United States,6179450450,http://www.lamplighterbrewing.com,,
+52ea2f4a-4fa3-4b6e-9c96-bd89a8689d16,Lamplighter Brewing Co.,micro,284 Broadway,,,Cambridge,Massachusetts,02139-1808,United States,6179450450,http://www.lamplighterbrewing.com,-71.097958,42.367787
 91fdeb3c-a63c-4b76-a7f5-d00c9f276e94,Lamplighter Brewing Co. - CX,taproom,110 N First St,,,Cambridge,Massachusetts,02141,United States,6179452743,https://lamplighterbrewing.com/pages/110-n-first-street-cx-taproom,-71.075314,42.372102
 7e1b62e7-054d-4dc9-8359-da4c874cc154,Laneside Pub & Brewery,brewpub,53 Gloucester Ave,,,Gloucester,Massachusetts,01930,United States,9782839753,https://www.capeannlanes.com/laneside-pub-brewery,-70.67151,42.622391
 a76228a8-8ca7-4796-a43c-7c84ea687ee2,Leadfoot Brewing,micro,95 N Chicopee St,,,Chicopee,Massachusetts,01020,United States,14133159828,https://leadfootbrewing.com,-72.60109,42.19442
 69d7f5d8-0d45-48dc-8f7c-95d3c05efcbc,Lefty's Craft,contract,,,,Greenfield,Massachusetts,01301,United States,,https://www.leftyscraft.com/,-72.60686067,42.60121604
 a322715b-c30c-4a06-b6b3-e3f4962a1631,Little Willow Brewing,contract,,,,Florence,Massachusetts,01062,United States,,https://www.facebook.com/littlewillowbrewing/,,
 62f54083-3083-4ffb-bc01-f0161b348718,Llama Nama Beer Labs,nano,49 Cordage Park Circle,Bay 2,,Plymouth,Massachusetts,02360,United States,,https://llamanamabeerlabs.square.site,-70.685496,41.978867
-0febadeb-2667-4821-b855-b458dde0e78b,Long Live Beerworks,micro,152 Hampden St,,,Boston,Massachusetts,02119,United States,,https://www.longlivebeerworks.com,,
+0febadeb-2667-4821-b855-b458dde0e78b,Long Live Beerworks,micro,152 Hampden St,,,Boston,Massachusetts,02119,United States,,https://www.longlivebeerworks.com,-71.07492,42.32779
 e7c13236-3cde-47c5-83e1-1698ce94e45e,Lookout Farm Brewing And Cider Co,micro,89 Pleasant St,,,Natick,Massachusetts,01760-5669,United States,5086511539,http://www.lookoutfarmbrewing.com,-71.37096888,42.32235516
 f20679b3-c890-43f1-9631-a93aad9497c9,Loophole Brewing,contract,,,,Springfield,Massachusetts,01103,United States,4134786555,https://www.loophole.beer,,
 50a4210f-7250-4601-9846-41a9db655065,Lord Hobo Boston,brewpub,2 Drydock Ave,,,Boston,Massachusetts,02210,United States,6178726224,https://lordhobo.com/boston/,-71.037677,42.34496
@@ -161,7 +161,7 @@ ab554af2-05cd-43cf-865a-2e5442ff8f2a,"Moon Hill Brewing Co., Inc.",brewpub,74 Pa
 8de27ce6-0a50-4c0c-99a1-52f361e954a0,Mystic Brewery,micro,174 Williams St,,,Chelsea,Massachusetts,02150-3804,United States,,,-71.0445104,42.3915659
 4aac21f5-3cd7-450e-9245-fa07d1c444f7,Naukabout Brewery,micro,13 Lake Ave,,,Mashpee,Massachusetts,02649-2075,United States,7743130200,http://www.naukabout.com,-70.48425901,41.64936239
 facec4b8-02cb-4257-b12f-6188679557d8,Navigation Brewing Co,micro,15 Central Square,,,Chelmsford,Massachusetts,01824,United States,,https://www.navigationbrewing.com/,-71.35221,42.596349
-a0ee9d3c-4672-45c4-9d1c-372ce110fd01,New City Brewery,micro,180 Pleasant St Ste 2,,,Easthampton,Massachusetts,01027-1297,United States,4135292000,,,
+a0ee9d3c-4672-45c4-9d1c-372ce110fd01,New City Brewery,micro,180 Pleasant St Ste 2,,,Easthampton,Massachusetts,01027-1297,United States,4135292000,,-72.659374,42.274715
 c94db1c9-bd81-4a4d-a3c6-bfab07f991cc,Newburyport Brewing Co,micro,4 New Pasture Rd,,,Newburyport,Massachusetts,01950-4040,United States,9784638700,http://www.nbptbrewing.com,-70.88715582,42.8019577
 9cac1034-004e-42e5-803a-20051f1f79f3,Night Shift Brewing - Lovejoy Wharf,regional,1 Lovejoy Wharf,#101,,Boston,Massachusetts,02114,United States,,,-71.05970684922868,42.36766253624923
 b5e1df63-f7fe-4350-b724-f55935e77638,"Night Shift Brewing, Inc",regional,87 Santilli Hwy,,,Everett,Massachusetts,02149-1906,United States,6172944233,http://www.nightshiftbrewing.com,-71.0677001,42.4059393
@@ -173,7 +173,7 @@ bc51f83c-2df2-487b-8a3a-fcc2c7a7650b,Notch Brewing - Brighton,micro,525 Western 
 42a80e7f-5a03-4923-9039-27cff4898d23,Oakholm Brewing Company,micro,80 Lake Rd,,,Brookfield,Massachusetts,01506,United States,4135443066,https://www.oakholmbrewing.com,-72.080777,42.194129
 3208af9a-4b72-4023-827c-8f41336a6227,Off The Cuff Brewing Company,planning,,,,West Brookfield,Massachusetts,01585-6023,United States,4132810525,,,
 9e3524ee-a548-4089-8de2-7a82c9cd767f,Offshore Ale Co,brewpub,30 Kennebec Ave,,,Oak Bluffs,Massachusetts,02557,United States,5086932626,http://www.offshoreale.com,-70.55790959,41.45488324
-ba6f163e-34ae-4314-9003-59f0720e2197,Old Colony Brewing,micro,605 Bedford St Unit 1,,,Whitman,Massachusetts,02382-2088,United States,7815237105,http://www.oldcolonybrew.com,,
+ba6f163e-34ae-4314-9003-59f0720e2197,Old Colony Brewing,micro,605 Bedford St Unit 1,,,Whitman,Massachusetts,02382-2088,United States,7815237105,http://www.oldcolonybrew.com,-70.946049,42.077442
 2582e5ad-5382-4e33-a5a3-7c0e321b7208,Old Planters Brewing Co.,micro,100 Corning St,,,Beverly,Massachusetts,01915-3837,United States,9785226446,http://www.oldplanters.com,-70.86287139,42.55499645
 e78252ce-9dba-46ab-8e57-bb9356e4ce86,One Way Brewing,micro,807 Maple Rd,,,Longmeadow,Massachusetts,01106,United States,4137543158,https://www.1waybrewing.com/,-72.5551493,42.0325864
 e7098631-04bb-4065-bf60-1416a452a022,Opa Opa Brewery,contract,19 Wemelco Way,,,Easthampton,Massachusetts,01027,United States,4135270808,http://www.opaopasteakhousebrewery.com,-72.69191299,42.25467048
@@ -193,11 +193,11 @@ c65e474c-8782-43ce-bffe-39e782902ae7,Powder Hollow Brewery at Yankee Candle Vill
 76808884-c4bb-49f2-8083-6cb3fd165c43,Rapscallion Pub,bar,3 Arnold Rd,,,Sturbridge,Massachusetts,01518,United States,5083477500,https://visitrapscallion.com/sturbridge/,-72.106562,42.115539
 f8dad557-f4a4-4ca0-ae18-b8b4411ca6ff,Red Bird,planning,,,,Waltham,Massachusetts,02453-5208,United States,7818915486,http://www.redbirdwaltham.com,,
 681ecfca-4f34-401f-9009-90cf4c617928,Red Hand Brewing Co.,brewpub,348 Bedford St,,,Lakeville,Massachusetts,02347,United States,7812919359,https://redhandbrewing.com,-70.945121,41.839978
-8fe6ed9e-872b-46dd-a33d-1a2661bb1fbf,Remnant Brewing,micro,2 Bow Market Way,,,Somerville,Massachusetts,02143,United States,,http://www.remnantsomerville.com,,
+8fe6ed9e-872b-46dd-a33d-1a2661bb1fbf,Remnant Brewing,micro,2 Bow Market Way,,,Somerville,Massachusetts,02143,United States,,http://www.remnantsomerville.com,-71.098015,42.381125
 f3aeb883-5ed4-41c2-a4da-0ca55516affd,River Styx Brewing,micro,166 Boulder Dr Ste 112,,,Fitchburg,Massachusetts,01420-3168,United States,9786965176,http://www.riverstyxbrewing.com,-71.7946112,42.5817291
 b3ff8d79-69ef-41d5-b907-1f154bd5fe7a,Riverwalk Brewing Co.,micro,40 Parker St,,,Newburyport,Massachusetts,01950-4056,United States,9784992337,http://www.riverwalkbrewing.com,-70.86726727,42.79921535
 887e4b59-b6b1-4e9a-94c6-a13327762b75,Rockport Brewing Company,micro,17 Railroad Ave,,,Rockport,Massachusetts,01966,United States,,https://rockportbrewingcompany.com,-70.625892,42.655897
-0ca58d28-7237-40f7-a7e4-a5e0db7c2282,Roundhead Brewing Company,micro,1 Westinghouse Plz,,,Boston,Massachusetts,02136,United States,6173607070,https://roundheadbrewing.com,,
+0ca58d28-7237-40f7-a7e4-a5e0db7c2282,Roundhead Brewing Company,micro,1 Westinghouse Plz,,,Boston,Massachusetts,02136,United States,6173607070,https://roundheadbrewing.com,-71.131975,42.245355
 dc344535-3c1e-41db-a78d-1cb36e06f79a,Rushford & Sons Brewhouse,micro,8 Grove St,,,Upton,Massachusetts,01568,United States,5086031380,https://www.rasbrewhouse.com,-71.602452,42.172498
 45b03d68-d082-4652-bd86-5a1a01e41ad8,Rushford & Sons Brewhouse,taproom,747 Washington St,Ste A,,Holliston,Massachusetts,01746,United States,7748068741,https://www.rasbrewhouse.com,-71.429879,42.20065
 5e8b7170-7a16-4aa3-9255-17e6ac84277e,Rustic Brewing Company,brewpub,34 Front St,Studio G21,,Indian Orchard,Massachusetts,01151,United States,4132737166,https://www.rusticbrewco.com,-72.506092,42.160396
@@ -214,7 +214,7 @@ c6b73809-b0c4-465d-840d-f6456233b4c0,Seven Railroads Brewing Company,micro,1235 
 69f38437-e155-4835-9cb0-c1dc3e35c26a,Seven Saws Brewing Company,micro,112 Industrial Dr,,,Holden,Massachusetts,01520,United States,,https://www.sevensawsbrewing.com,-71.843339,42.336531
 45b3a0c3-d06b-4b72-9059-fd1550641193,Shakesbeer,contract,,,,Hingham,Massachusetts,02043,United States,7812692690,https://www.drinkshakesbeer.com,,
 84c013fc-1f60-4569-b009-973a48e480dc,Shire Breu Hous,brewpub,63 Flansburg Ave,,,Dalton,Massachusetts,01226,United States,4138428313,http://www.shire.beer,-73.1730985,42.4745867
-721d8224-c432-47ec-a706-3a888cdb72f2,"Shovel Town Brewery, Inc.",brewpub,50 Oliver St Rear,,,North Easton,Massachusetts,02356-1446,United States,5082057151,,,
+721d8224-c432-47ec-a706-3a888cdb72f2,"Shovel Town Brewery, Inc.",brewpub,50 Oliver St Rear,,,North Easton,Massachusetts,02356-1446,United States,5082057151,,-71.103067,42.071228
 c8b05101-42dc-4760-b4e9-1c2d21e15f68,Skyline Beer Company,micro,98 Southwick Rd,,,Westfield,Massachusetts,01085,United States,4133783333,https://skylinebeerco.com,-72.764141,42.107112
 e7cde6c1-fce9-43cd-8cb8-6867172e084c,Skyroc Brewery,micro,11 Riverbank Rd,,,Attleboro,Massachusetts,02703-,United States,7743312336,http://www.skyrocbrewery.com,-71.28788917,41.94462967
 6d654268-585f-4da4-9bcd-bc6a3fd550e2,Slesar Bros Brewing Co - Boston Beer Works,brewpub,112 Canal St,,,Boston,Massachusetts,02114-1805,United States,6178962337,http://www.beerworks.net,-71.0603412,42.364473
@@ -230,7 +230,7 @@ ebe3d590-e35e-49ba-9ce6-df24e50fe330,Spencer Brewery,micro,167 N Spencer Rd,,,Sp
 c9a1ebf3-3172-4c02-b524-6a437f14ce4a,Sterling Street Brewery,micro,175 Sterling St,,,Clinton,Massachusetts,01510,United States,,https://www.sterlingstreetbrewery.com,-71.693555,42.422933
 ac0cd448-09f3-4936-93e8-016931d2d785,Sterling Street Brewery,taproom,65 Jackson Rd,,,Devens,Massachusetts,01434,United States,,https://www.sterlingstreetbrewery.com,-71.625505,42.537623
 51406172-17ff-49ec-a1ec-218756528dd4,Still River Brewery,micro,121 Clinton Shore Dr.,,,Still River,Massachusetts,01467-0157,United States,,,,
-28e04f1d-11f9-4ea9-b67c-a155e8c88b81,Stone Cow Brewery,micro,500 West St (Route 122),,,Barre,Massachusetts,01005,United States,4135526048,,,
+28e04f1d-11f9-4ea9-b67c-a155e8c88b81,Stone Cow Brewery,micro,500 West St (Route 122),,,Barre,Massachusetts,01005,United States,4135526048,,-72.123914,42.424853
 772310d2-06d3-42c6-b494-7622dc87b15d,Stoneman Brewery,micro,20 Stetson Bros Rd,,,Colrain,Massachusetts,01340-9733,United States,4136245195,,,
 1bcf54a5-2ae7-4149-aeda-f5b96842b636,Strong Side Brewing,contract,,,,Hopedale,Massachusetts,01747,United States,,https://www.strongsidebrewing.com,,
 d5adf9c1-6efb-4a52-9827-62b580c60dd6,Swing Oil Beer Company,contract,,,,Amherst,Massachusetts,01002,United States,,https://swingoil.golf,,
@@ -255,7 +255,7 @@ c03a12eb-9a25-4841-8f41-e78d0053fa3d,Trillium Brewing,regional,110 Shawmut Rd,,,
 d97e7749-4fe5-4596-b6aa-b8ce3c8b9bad,Trillium Brewing - Fort Point,brewpub,50 Thomson Pl,,,Boston,Massachusetts,02210,United States,8574490083,https://trilliumbrewing.com/pages/fort-point,-71.047482,42.352133
 97084e89-c1bf-43ea-8886-73fdf08b9ac6,Troy City Brewing and Distilling Co.,micro,16 Anawan St,,,Fall River,Massachusetts,02721,United States,5085671502,https://www.troycitybeer.com,-71.163107,41.703167
 3212e300-8e52-4f6a-a845-e68ca7492c6b,True North Ale Company,micro,116 County Rd,,,Ipswich,Massachusetts,01938-2501,United States,9783126473,http://www.TrueNorthAles.com,-70.837236,42.669841
-4e46363e-54f7-454f-91e7-2aa59c95361d,True West Brewing Company,brewpub,525 Massachusetts Ave Ste 107,,,Acton,Massachusetts,01720-2962,United States,9782061600,http://www.brewtruewest.com,,
+4e46363e-54f7-454f-91e7-2aa59c95361d,True West Brewing Company,brewpub,525 Massachusetts Ave Ste 107,,,Acton,Massachusetts,01720-2962,United States,9782061600,http://www.brewtruewest.com,-71.470727,42.476347
 d80aff0a-64a7-4a7f-b609-4386dc7a1d59,Turtle Swamp Brewing,micro,3377 Washington St,,,Jamaica Plain,Massachusetts,02130-2617,United States,6175220038,http://www.turtleswampbrewing.com,-71.1123668,42.3014592
 aaa7aff8-5016-43ab-a935-c28169514b43,Twisted Fate Brewing,micro,120 Andover St,Ste 4,,Danvers,Massachusetts,01923,United States,6178332791,https://twistedfatebrewing.com,-70.967067,42.555736
 bae7fdd0-f515-4fdf-bc6d-827ed867f610,Twisted Fate Brewing,taproom,64 Salt St,,,Revere,Massachusetts,02151,United States,6173666690,https://twistedfatebrewing.com,-70.993921,42.397163
@@ -270,11 +270,11 @@ affe57b1-0891-4df3-aef1-28a3546e6571,Vitamin Sea Brewing,micro,30 Moore Rd,,,Wey
 b7c284c4-f2ac-4dcd-8cfc-4a7a86423291,Wandering Soul Beer Company,contract,,,,Beverly,Massachusetts,01915,United States,,https://wanderingsoulbeer.com,,
 60cc92dc-9216-4fff-81cf-24d84adfe8aa,Wandering Star Brewing Co,micro,11 Gifford St,,,Pittsfield,Massachusetts,01201-3701,United States,9175733942,http://www.wanderingstarbrewing.com,-73.21202303,42.45706449
 44c00cc8-f329-452b-9d37-1ba777144535,Westfield River Brewing Co,micro,707 College Hwy,,,Southwick,Massachusetts,01077-9733,United States,4133748425,http://www.westfieldriverbrewing.com,-72.765248,42.062268
-f7fed178-dc61-473d-a847-efc5fd887105,White Lion Brewing Company,brewpub,1500 Main St,,,Springfield,Massachusetts,01103,United States,4134550820,https://whitelionbrewing.com/,,
-ec93ee84-6dde-43c1-a4fc-c1b37b2fae61,Widowmaker Brewing,micro,220 Wood Rd,,,Braintree,Massachusetts,02184-2408,United States,7812549856,http://www.widowmakerbrew.wordpress.com,,
+f7fed178-dc61-473d-a847-efc5fd887105,White Lion Brewing Company,brewpub,1500 Main St,,,Springfield,Massachusetts,01103,United States,4134550820,https://whitelionbrewing.com/,-72.591919,42.102416
+ec93ee84-6dde-43c1-a4fc-c1b37b2fae61,Widowmaker Brewing,micro,220 Wood Rd,,,Braintree,Massachusetts,02184-2408,United States,7812549856,http://www.widowmakerbrew.wordpress.com,-71.037186,42.220763
 24c056bd-0a0a-401f-a751-a91e9355113a,Widowmaker Taproom and Kitchen,taproom,190 North Beacon St,,,Brighton,Massachusetts,02135,United States,6173900660,https://www.widowmakerbrewing.com/,-71.147902,42.355743
 cb78f91f-0d37-49fc-9e67-f2b69379d0cc,Wild Hare Restaurant & Brewery,brewpub,43 Broad St,B102,,Hudson,Massachusetts,01749,United States,9788756095,https://www.wildhareofhudson.com,-71.564326,42.38889
 35f5df17-9a57-4857-8575-333612476a07,Winch & Pulley Beer Company,micro,81 Morton St,,,Framingham,Massachusetts,01702,United States,,https://www.rightcoast.co,-71.401672,42.278938
-2dabc038-a32f-400d-ac09-84b369df1528,Winter Hill Brewing Company,brewpub,328 Broadway,,,Somerville,Massachusetts,02145-2803,United States,6177182337,http://www.winterhillbrewing.com,,
+2dabc038-a32f-400d-ac09-84b369df1528,Winter Hill Brewing Company,brewpub,328 Broadway,,,Somerville,Massachusetts,02145-2803,United States,6177182337,http://www.winterhillbrewing.com,-71.093995,42.392646
 9ee6e94f-60fb-4770-b250-6801cec8c770,Wormtown Brewery,micro,72 Shrewsbury St,,,Worcester,Massachusetts,01604-4625,United States,7742391555,http://www.wormtownbrewery.com,-71.7912262,42.2634992
 3b703b36-86bb-4d24-846d-80c88bf7df07,ZeLUS Beer Company,contract,120 N Meadows Rd,,,Medfield,Massachusetts,02052-1594,United States,6275100270,http://www.zelusbeer.com,-71.335472,42.200799
