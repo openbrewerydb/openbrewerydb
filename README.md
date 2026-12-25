@@ -379,11 +379,11 @@ This project follows the [all-contributors](https://github.com/all-contributors/
 
 ## 📊 Statistics
 
-> Last updated: 2026-12-23
+> Last updated: 2026-12-25
 
 ### Overview
 - Total Breweries: 12,837
-- Data Completeness: 79.0%
+- Data Completeness: 80.0%
 
 ### 🏛 Top 10 States by Brewery Count
 | State | Count |
@@ -471,7 +471,7 @@ This project follows the [all-contributors](https://github.com/all-contributors/
 | address_1 | 94.0% |
 | website_url | 89.0% |
 | phone | 87.0% |
-| longitude | 77.0% |
-| latitude | 77.0% |
+| longitude | 85.0% |
+| latitude | 85.0% |
 | address_2 | 3.0% |
 | address_3 | 0.0% |
