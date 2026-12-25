@@ -382,8 +382,8 @@ This project follows the [all-contributors](https://github.com/all-contributors/
 > Last updated: 2026-12-25
 
 ### Overview
-- Total Breweries: 12,837
-- Data Completeness: 80.0%
+- Total Breweries: 12,869
+- Data Completeness: 81.0%
 
 ### 🏛 Top 10 States by Brewery Count
 | State | Count |
@@ -393,26 +393,26 @@ This project follows the [all-contributors](https://github.com/all-contributors/
 | Washington | 530 |
 | Colorado | 450 |
 | New York | 421 |
+| Pennsylvania | 379 |
 | Michigan | 375 |
 | Texas | 353 |
-| Pennsylvania | 347 |
 | Florida | 313 |
 | North Carolina | 311 |
 
 ### 🍺 Brewery Types Distribution
 | Type | Count | Percentage |
 |------|--------|------------|
-| micro | 6,303 | 49.1% |
-| brewpub | 3,951 | 30.8% |
-| closed | 702 | 5.5% |
+| micro | 6,304 | 49.0% |
+| brewpub | 3,951 | 30.7% |
+| closed | 714 | 5.5% |
 | contract | 630 | 4.9% |
 | planning | 615 | 4.8% |
 | regional | 233 | 1.8% |
 | large | 143 | 1.1% |
-| taproom | 88 | 0.7% |
+| taproom | 104 | 0.8% |
 | proprietor | 67 | 0.5% |
 | bar | 46 | 0.4% |
-| nano | 37 | 0.3% |
+| nano | 40 | 0.3% |
 | beergarden | 11 | 0.1% |
 | cidery | 11 | 0.1% |
 
@@ -433,9 +433,9 @@ This project follows the [all-contributors](https://github.com/all-contributors/
 ### 🌍 By Country
 | Country | Count | Percentage |
 |---------|------------|------------|
-| United States | 8,438 | 65.7% |
-| Germany | 1,447 | 11.3% |
-| Netherlands | 841 | 6.6% |
+| United States | 8,470 | 65.8% |
+| Germany | 1,447 | 11.2% |
+| Netherlands | 841 | 6.5% |
 | Australia | 514 | 4.0% |
 | Belgium | 478 | 3.7% |
 | Canada | 283 | 2.2% |
@@ -470,8 +470,8 @@ This project follows the [all-contributors](https://github.com/all-contributors/
 | country | 100.0% |
 | address_1 | 94.0% |
 | website_url | 89.0% |
+| longitude | 88.0% |
+| latitude | 88.0% |
 | phone | 87.0% |
-| longitude | 85.0% |
-| latitude | 85.0% |
 | address_2 | 3.0% |
 | address_3 | 0.0% |
