@@ -23,7 +23,7 @@ e5b27570-2203-47b4-b92a-92e8eb46a4f8,Bavarian Bierhaus,brewpub,700 W Lexington B
 903f91f9-2c57-4909-87f7-fa268e44d454,Benjamin Beer Co,closed,507 6th St,,,Racine,Wisconsin,53403-1117,United States,2625832034,http://www.benjaminbeer.com,-87.78630172,42.72641512
 bdd49c54-8f0c-4e5f-8757-802bed30d8c9,Bent Kettle Brewing Company,closed,1507 Montclair Pl,,,Fort Atkinson,Wisconsin,53538-3102,United States,9203909038,http://www.bentkettle.com,-88.861232,42.9348495
 eefcf946-59e2-4ad0-ac41-955cffa9f701,Big Head Brewing Co.,micro,6204 W State St,,,Milwaukee,Wisconsin,53213-2906,United States,6082359636,http://www.bigheadbrewingco.com,-87.9201437,43.0429687
-d238261c-e421-4ee9-a530-2e661d417d62,Biloba Brewing,micro,18720 Pleasant St Stop 4,,,Brookfield,Wisconsin,53045-3447,United States,2623095820,http://www.bilobabrewing.com,,
+d238261c-e421-4ee9-a530-2e661d417d62,Biloba Brewing,micro,18720 Pleasant St Stop 4,,,Brookfield,Wisconsin,53045-3447,United States,2623095820,http://www.bilobabrewing.com,-88.144633,43.073477
 da6ab5c6-b221-47cd-97dc-eedd9bf5e589,Black Husky Brewing LLC,micro,909 E Locust St,,,Milwaukee,Wisconsin,53212,United States,4045098855,http://www.blackhuskybrewing.com,-87.90008457,43.071024
 08270e49-04d2-43a5-ae56-f9025f60668a,Bloomer Brewing Co,micro,1103 9th Ave,,,Bloomer,Wisconsin,54724-1409,United States,7159334995,,-91.48668085783991,45.10745090411906
 ff28c999-2a8b-4f5e-be5c-61708b56d8c2,Blue Heron Brew Pub,brewpub,108 W 9th St,,,Marshfield,Wisconsin,54449-4111,United States,7153891868,http://www.blueheronbrewpub.com,-90.18148902,44.65938079
@@ -71,19 +71,19 @@ c589ab3d-f739-4226-89f7-b84266f8b039,Emprize Brew Mill,brewpub,200 Main St,,,Men
 0f57933a-def7-4c86-8cd3-505b834c0470,Fifth Ward Brewing Company,micro,1009 S Main St,,,Oshkosh,Wisconsin,54902-6019,United States,9204791876,http://www.fifthwardbrewing.com,-88.5408574,44.0206919
 089aef1f-a14e-43bf-84c4-9df503dc637d,Flix Brewhouse - Madison,brewpub,85 East Towne Mall,,,Madison,Wisconsin,53704,United States,5122442739,https://www.flixbrewhouse.com,-89.3040968,43.1283021
 b6490ce6-c91e-4d26-a89d-20e2fc2b118e,Fountain City Brewing Co / Monarch Public House,contract,19 N Main St,,,Fountain City,Wisconsin,54629-,United States,6086874231,http://www.monarchtavern.com,-91.71737039,44.13124401
-c9eea514-e6d7-4f2a-9d2a-7f9004acead7,Fox Head Brewing LLC,micro,2132 S West Ave,,,Waukesha,Wisconsin,53189-7917,United States,4146510504,,,
+c9eea514-e6d7-4f2a-9d2a-7f9004acead7,Fox Head Brewing LLC,micro,2132 S West Ave,,,Waukesha,Wisconsin,53189-7917,United States,4146510504,,-88.235877,42.976456
 11eea10d-fb14-4a44-a196-654121005858,Fox River Brewing Co,brewpub,1501 Arboretum Dr,,,Oshkosh,Wisconsin,54901-2791,United States,9202322337,http://www.foxriverbrewing.com,-88.560941,44.036512
-43b45aff-16e9-4dee-b89d-0652c6574d57,Fox River Brewing Co and Restaurant,brewpub,4301 W Wisconsin Ave Ste 189,,,Appleton,Wisconsin,54913-6530,United States,9209910000,http://www.supplerestaurantgroup.com,,
+43b45aff-16e9-4dee-b89d-0652c6574d57,Fox River Brewing Co and Restaurant,brewpub,4301 W Wisconsin Ave Ste 189,,,Appleton,Wisconsin,54913-6530,United States,9209910000,http://www.supplerestaurantgroup.com,-88.471181,44.269582
 1654ffc5-5e9f-4fc7-ba64-2a9a86c3cc53,Foxtown Brewing,micro,6411 W Mequon Rd,,,Mequon,Wisconsin,53092-1862,United States,2622925700,https://foxtownbrewing.com,-87.98940666714276,43.22158777202196
 f0b97d36-2842-4fcc-9860-4186de1d481c,Funk Factory Geuzeria,closed,1602 Gilson St,,,Madison,Wisconsin,53715-2128,United States,,http://www.funkfactorygeuzeria.com,-89.39197973,43.05010177
 c1208478-57c2-4bea-91e1-f169ac2a4854,Furthermore Beer,contract,320 Pierce St,,,Black River Falls,Wisconsin,54615,United States,6085883300,http://www.furthermorebeer.com,-90.85115523,44.29279126
 235fa557-4fbf-4a82-9b8e-a53f1bc35540,Gathering Place Brewing Company,micro,811 E Vienna Ave,,,Milwaukee,Wisconsin,53212-1775,United States,4143646328,http://www.gatheringplacebrewing.com,-87.90107445,43.0857359
-75519fe1-b769-48c8-84f1-28abb719e7d0,Geneva Lake Brewing Co,micro,750 Veterans Pkwy Unit 107,,,Lake Geneva,Wisconsin,53147-4950,United States,2622154955,http://www.genevalakebrewingcompany.com,,
-9d2c5b71-2dab-4acb-90f0-671fccc5c0f0,Giant Jones Brewing LLC,micro,931 E Main St Suite 9,,,Madison,Wisconsin,53703,United States,6086205172,http://Www.giantjones.com,,
+75519fe1-b769-48c8-84f1-28abb719e7d0,Geneva Lake Brewing Co,micro,750 Veterans Pkwy Unit 107,,,Lake Geneva,Wisconsin,53147-4950,United States,2622154955,http://www.genevalakebrewingcompany.com,-88.410995,42.583448
+9d2c5b71-2dab-4acb-90f0-671fccc5c0f0,Giant Jones Brewing LLC,micro,931 E Main St Suite 9,,,Madison,Wisconsin,53703,United States,6086205172,http://Www.giantjones.com,-89.370566,43.082137
 c025c15a-c757-402d-adf2-331a35f3721a,Gnarly Cedar Brewing,nano,6381 Hwy 57,,,Greenleaf,Wisconsin,54126,United States,9205324384,https://www.ledgestonevineyards.xyz/gnarly-cedar-brewing/,-88.0909977,44.3341752
 a20eb612-f3de-4e44-aef5-5a8d0c3548c6,Good City Brewing Company,brewpub,2108 N Farwell Ave,,,Milwaukee,Wisconsin,53202-1115,United States,4145394173,http://www.goodcitybrewing.com,-87.8889038,43.0565468
 8e5e28a5-6bfb-4b74-8a0e-760cf636fd96,Gray Brewing Co,micro,2424 W Court St,,,Janesville,Wisconsin,53548,United States,6087565430,,-89.04972689,42.67930794
-87921dc2-786e-412d-a560-399768f7cd7b,Great Dane Pub and Brewing Co - Downtown,brewpub,123 E Doty St Ste 1,,,Madison,Wisconsin,53703-5134,United States,6082840000,http://www.greatdanepub.com,,
+87921dc2-786e-412d-a560-399768f7cd7b,Great Dane Pub and Brewing Co - Downtown,brewpub,123 E Doty St Ste 1,,,Madison,Wisconsin,53703-5134,United States,6082840000,http://www.greatdanepub.com,-89.380179,43.074396
 7efb41b5-7e36-44e0-86a6-23ff349c0265,Great Dane Pub and Brewing Co - Fitchburg,brewpub,2980 Cahill Main,,,Fitchburg,Wisconsin,53711-7146,United States,6084429000,http://www.greatdanepub.com,-89.42370903,43.01816267
 986c3bd0-6cf7-4949-83af-25c4b7439257,Great Dane Pub and Brewing Co -- Hilldale,brewpub,357 Price Pl,,,Madison,Wisconsin,53705-3208,United States,6086619400,http://www.greatdanepub.com,-89.45243818,43.07061375
 d69ee73d-78ca-4d7f-b293-0a02f0df6e5f,Great Dane Pub and Brewing Co- Wausau,brewpub,2305 Sherman St,,,Wausau,Wisconsin,54401-1708,United States,7158453000,http://www.greatdanepub.com,-89.66482568,44.9511963
@@ -92,11 +92,11 @@ d69ee73d-78ca-4d7f-b293-0a02f0df6e5f,Great Dane Pub and Brewing Co- Wausau,brewp
 403b0470-79bd-4b27-afba-1e1e85ca6943,Hillsboro Brewing Company,brewpub,815 Water Ave,,,Hillsboro,Wisconsin,54634-6213,United States,6084897486,http://www.hillsborobrewingcompany.com,-90.33984807,43.65066416
 2b528499-e24d-4805-90c7-63fff1dd99e2,Hinterland Brewery,micro,1001 Lombardi Ave,,,Green Bay,Wisconsin,54304-3956,United States,9204388050,http://www.hinterlandbeer.com,-88.04890406,44.49896002
 57f24b40-a0cc-4a68-b82f-97b0767f6aa7,Hop & Barrel Brewing Company LLC,micro,310 2nd St,,,Hudson,Wisconsin,54016-1508,United States,6517959439,http://www.hopandbarrelbrewing.com,-92.75667116,44.97329671
-0971ac37-3c31-494d-816b-14c1b503d649,Hop Garden Brewing,contract,N8668 County Road D,,,Belleville,Wisconsin,53508-9626,United States,6085169649,http://www.thehopgarden.net,,
+0971ac37-3c31-494d-816b-14c1b503d649,Hop Garden Brewing,contract,N8668 County Road D,,,Belleville,Wisconsin,53508-9626,United States,6085169649,http://www.thehopgarden.net,-89.51704,42.819423
 c18babf8-a7fa-48d1-97eb-d78671e0284e,Hop Haus Brewing Co,brewpub,231 S Main St,,,Verona,Wisconsin,53593-1470,United States,6084973165,http://www.hophausbrewing.com,-89.53353021,42.98803486
 5e1386c5-7e61-4b0c-b169-1cab682478c6,Hops and Leisure,contract,1225 Robruck Dr # A,,,Oconomowoc,Wisconsin,53066-4446,United States,2625678536,http://www.hopsandleisure.com,-88.4785191,43.09224436
 84534d53-9739-4eea-bbe6-ff80ca5d0d9f,House of Brews,micro,4539 Helgesen Dr,,,Madison,Wisconsin,53718-6747,United States,6083477243,,-89.3053312,43.0662949
-0d053ee5-78ec-4087-b82b-a2fa796144b4,Hubbleton Brewing,micro,W10445 Hubbleton Rd,,,Waterloo,Wisconsin,53594,United States,9202537141,,,
+0d053ee5-78ec-4087-b82b-a2fa796144b4,Hubbleton Brewing,micro,W10445 Hubbleton Rd,,,Waterloo,Wisconsin,53594,United States,9202537141,,-88.910918,43.216759
 bd199c9c-e52c-4b26-80b1-4b18bf5f69a2,Inventors Brewpub,brewpub,435 N Lake St,,,Port Washington,Wisconsin,53074-1608,United States,,,-87.86700105,43.39195039
 5ef5d4fd-bc0f-4000-9149-fcf75b9f2168,Jacob Leinenkugel Brewing Co,large,1 Jefferson Ave,,,Chippewa Falls,Wisconsin,54729-1318,United States,7157235558,http://www.leinie.com,-91.396442,44.944606
 6b57c0d0-2f3f-46b0-9de6-5216d8f9bd21,K Point Brewing,brewpub,507 Main St,,,Eau Claire,Wisconsin,54701-3736,United States,,http://www.thecoffeegrounds.com/k-point-brewing/,-91.49634405,44.81114834
@@ -106,7 +106,7 @@ ab339ec9-e818-404e-aa83-98adf4669f9c,Knuth Brewing Company,brewpub,221 Watson St
 b0739f36-9c8a-47d3-b9cf-04873f11ea1d,Kul Brewing,contract,1106 3rd St S,,,La Crosse,Wisconsin,54601,United States,,http://www.kulbrewing.com,-91.25359353,43.80249029
 07b2c580-d9ef-4618-a2d4-bcbf4799a854,Lake Louie Brewing Co,micro,7556 Pine Rd,,,Arena,Wisconsin,53503-9236,United States,6087532675,http://www.lakelouie.com,-89.93226918,43.17299719
 fad85278-37f6-437b-b9bc-825f20882475,Lakefront Brewery Inc,regional,1872 N Commerce St,,,Milwaukee,Wisconsin,53212-3701,United States,4143728800,http://www.lakefrontbrewery.com,-87.9051723,43.0547874
-2df2e1c7-aa9e-4d9a-8c71-fbb28559e840,Lazy Monk Brewing,micro,320 Putnam St Unit 4,,,Eau Claire,Wisconsin,54703-3896,United States,7152710848,http://www.lazymonkbrewing.com,,
+2df2e1c7-aa9e-4d9a-8c71-fbb28559e840,Lazy Monk Brewing,micro,320 Putnam St Unit 4,,,Eau Claire,Wisconsin,54703-3896,United States,7152710848,http://www.lazymonkbrewing.com,-91.496307,44.81662
 c437ef44-0417-4548-876f-7e003b2f3b9c,Legends Brewhouse and Eatery (#1),brewpub,2840 Shawano Ave,,,Green Bay,Wisconsin,54313-6725,United States,9206621111,http://www.legendseatery.com,-88.036448,44.521795
 834dad12-1f54-4555-935b-6a54a72e028f,Legends Brewhouse and Eatery (#2),brewpub,875 Heritage Rd,,,de Pere,Wisconsin,54115-3148,United States,9203368036,http://www.legendseatery.com,-88.06410764,44.42819213
 069b495e-6e2a-4c09-808f-fe3b3e20fe23,Leinenkugel's 10th Street Brewery,large,1515 N 10th St,,,Milwaukee,Wisconsin,53205-2157,United States,4149313900,http://www.leinie.com,-87.92455083,43.05050335
@@ -123,26 +123,26 @@ e1d96308-ade4-439a-b4e0-a90552b8b701,Lucky's 1313 Brewpub,brewpub,1313 Regent St
 37e2d21b-cd0d-4e31-90e7-be86149ec9bf,Milwaukee Brewing Company,micro,613 S 2nd St,,,Milwaukee,Wisconsin,53204-1616,United States,4142262337,http://www.mkebrewing.com,-87.91303682,43.02500965
 20aad2db-4ce7-42b7-9a72-c2d4c2b833da,Milwaukee Premium Brewing Co,contract,6591 N Sidney Pl,,,Glendale,Wisconsin,53209-3215,United States,4143625000,,-87.9486093,43.13845743
 b3731fa3-236f-46f9-bc36-d3556d32b4d1,Minhas Craft Brewery,regional,1208 14th Ave,,,Monroe,Wisconsin,53566-2055,United States,6083289120,http://www.minhasbrewery.com,-89.641509,42.59863051
-c5b7e295-6109-4e4a-9eb9-7ae493fb4967,Minocqua Brewing Co,brewpub,238 Lake Shore Dr,,,Minocqua,Wisconsin,54548-0081,United States,7153562600,http://minocquabrewingcompany.com,,
+c5b7e295-6109-4e4a-9eb9-7ae493fb4967,Minocqua Brewing Co,brewpub,238 Lake Shore Dr,,,Minocqua,Wisconsin,54548-0081,United States,7153562600,http://minocquabrewingcompany.com,-89.710322,45.872691
 f2d6ec98-b9b1-448c-948a-93bd0e8a3528,MobCraft Beer,proprietor,505 S 5th St,,,Milwaukee,Wisconsin,53204-1518,United States,6083463003,http://www.mobcraftbeer.com,-87.91693739,43.02618384
-da2e1ebe-3db9-4d34-8db5-70e12becbd60,Modicum Brewing,micro,3732 Spooner Ave Ste A,,,Altoona,Wisconsin,54720-1097,United States,7158958585,http://www.modicumbrewing.com,,
+da2e1ebe-3db9-4d34-8db5-70e12becbd60,Modicum Brewing,micro,3732 Spooner Ave Ste A,,,Altoona,Wisconsin,54720-1097,United States,7158958585,http://www.modicumbrewing.com,-91.468146,44.807815
 4d7c0a97-2e29-473d-9544-653346bb9ee5,MoonRidge Brewpub,brewpub,501 Bridge St,,,Cornell,Wisconsin,54732-8392,United States,7152391341,http://www.facebook.com/MoonRidge-Brew-Pub-1501996800095070,-91.1589648,45.1653752
 e316621b-7562-49c0-9f76-37a3af389eb8,New Barons Brewing Cooperative,planning,,,,Milwaukee,Wisconsin,53202-2821,United States,3147050016,http://www.newbaronsbrewing.com,,
 c33c63b9-317d-4f75-a5ea-fc492766cae9,New Glarus Brewing Co,regional,2400 State Highway 69,,,New Glarus,Wisconsin,53574,United States,6085275850,http://www.newglarusbrewing.com,-89.6312918,42.8095311
-edc8857b-8955-48f1-8b22-a16b5693d1fc,New Glarus Brewing Co - Riverside,micro,2400 State Hwy 69,,,New Glarus,Wisconsin,53574,United States,6085275851,http://www.newglarusbrewing.com,,
+edc8857b-8955-48f1-8b22-a16b5693d1fc,New Glarus Brewing Co - Riverside,micro,2400 State Hwy 69,,,New Glarus,Wisconsin,53574,United States,6085275851,http://www.newglarusbrewing.com,-89.630126,42.794195
 cc6d0abb-b1d2-4ff0-be2a-d5b506804d26,Next Door Brewing Company,brewpub,2439 Atwood Ave,,,Madison,Wisconsin,53704-5604,United States,6087293683,http://www.nextdoorbrewing.com,-89.34572018,43.09371275
 be4d1a52-2a5c-493b-9000-6e2d46ca6fed,Noble Roots Brewing,micro,2790 University Ave,,,Green Bay,Wisconsin,54311-5856,United States,,,-87.996992,44.51462
 10e225f0-d48e-40c8-8d58-1393404ff7a2,Northwoods Brewpub and Grill,brewpub,50918 West Street,,,Osseo,Wisconsin,54758,United States,7155520510,http://www.northwoodsbrewpub.com,-91.22665123,44.58270666
 0464077b-c2c4-4bf1-b777-b26ec800b7ea,O'so Brewing,micro,3028 Village Park Dr,,,Plover,Wisconsin,54467-4300,United States,7152542163,http://www.osobrewing.com,-89.52343053,44.45340044
 c9edf2c6-268f-459c-9223-f41fcf2a710c,Octopi Brewing / Untitled Art,micro,1131 Uniek Dr,,,Waunakee,Wisconsin,53597-8947,United States,6086204705,http://www.octopibrewing.com,-89.4223579,43.1858364
 78f58f23-0430-49bf-b50b-9371cb7ab9cb,Old Bavarian Brewing Co,contract,1515 Greendale St,,,Menasha,Wisconsin,54952-2620,United States,9207300202,http://www.oldbavarian.com,-88.416059,44.217357
-9ee73057-9c01-46b3-b5fd-7900bfbc2eb0,Oliphant Brewing,micro,350 Main St Ste 2,,,Somerset,Wisconsin,54025-9108,United States,6513077881,http://www.oliphantbrewing.com,,
+9ee73057-9c01-46b3-b5fd-7900bfbc2eb0,Oliphant Brewing,micro,350 Main St Ste 2,,,Somerset,Wisconsin,54025-9108,United States,6513077881,http://www.oliphantbrewing.com,-92.678364,45.1227
 853b4f3f-35bd-48e7-a735-0e3364043a8a,Ombibulous Brewing Company,planning,,,,Fall Creek,Wisconsin,54742-4965,United States,7155779151,,,
 e5f2f0af-a281-4c82-a065-98689363dd4c,Omega Brewing Experience,micro,115 E. Main St,,,Omro,Wisconsin,54963,United States,,https://www.facebook.com/Omega-Brewing-Experience-163883807641712/,-88.7441189,44.0396052
 8aeb41b6-5d7e-4b56-8170-af58e83e6c3d,One Barrel Brewing Company,micro,2001 Atwood Ave,,,Madison,Wisconsin,53704-5324,United States,6086309286,http://www.onebarrelbrewing.com,-89.35499479,43.09180985
 48c665c3-108e-4c2d-8a61-7dece8271027,Ooga Brewing Company,brewpub,301 S Spring St,,,Beaver Dam,Wisconsin,53916,United States,9203065100,https://oogabrewing.com/,-88.8393255,43.4530921
 95218728-13e3-4eef-9fa5-1deec394c2f6,Pabst Milwaukee Brewery,large,1037 W Juneau Ave,,,Milwaukee,Wisconsin,53233-1405,United States,4149080025,,-87.9255251,43.04554365
-581a681e-b5e8-4595-8cc6-f579304f804e,Parched Eagle Brewpub,brewpub,5440 Willow Rd Ste 112,,,Waunakee,Wisconsin,53597-8431,United States,6082049192,http://www.parchedeaglebrewpub.com,,
+581a681e-b5e8-4595-8cc6-f579304f804e,Parched Eagle Brewpub,brewpub,5440 Willow Rd Ste 112,,,Waunakee,Wisconsin,53597-8431,United States,6082049192,http://www.parchedeaglebrewpub.com,-89.415893,43.150632
 49c63f60-1304-43cb-839f-d4b05eb592be,Pearl Street Brewery,micro,1401 Saint Andrew St,,,La Crosse,Wisconsin,54603-2866,United States,,http://pearlstreetbrewery.com/,-91.23526334,43.835173
 ab15fe9b-7b80-4ba9-88e4-9bd9fafac949,Petskull Brewing,micro,220 N 9th St,,,Manitowoc,Wisconsin,54220-4637,United States,9209465670,http://www.petskullbrewing.com,-87.65931012,44.0940222
 adb1a784-30f8-4e7f-a43c-2759087c4dc7,Pigeon River Brewing,brewpub,1103 N Main St,,,Marion,Wisconsin,54950-9182,United States,7152567721,http://www.pigeonriverbrewing.com,-88.88978978,44.67986485
@@ -155,12 +155,12 @@ dfa14d71-6c4f-4a62-9a73-907af8f4ed16,Potosi Brewing Co,micro,209 S Main St,,,Pot
 fa812afd-8652-4cd9-b5d5-af26b115dfdd,R’Noggin Brewing,micro,6521 120th Ave,,,Kenosha,Wisconsin,53142,United States,2629601298,http://www.rnogginbrewing.com,-87.9532178,42.57624125
 3830bd5c-0997-4a3c-b2d5-9f56386cdc21,Racine Brewing Co,micro,303 Main St,,,Racine,Wisconsin,53403,United States,2626310670,http://www.racinebrewingcompany.com,-87.78339257,42.73050741
 4b15db52-05ef-4a27-8d0f-12572da07b9b,Railhouse Restaurant and Brewery,brewpub,2029 Old Peshtigo Ct,,,Marinette,Wisconsin,54143-1066,United States,7157324646,http://www.railhousebrewpub.com,-87.6543602,45.085149
-d8572428-9a8a-4087-8b6a-d815d63698f4,Raised Grain Brewing Company,brewpub,2244 W Bluemound Rd Ste E,,,Waukesha,Wisconsin,53186-2921,United States,,,,
+d8572428-9a8a-4087-8b6a-d815d63698f4,Raised Grain Brewing Company,brewpub,2244 W Bluemound Rd Ste E,,,Waukesha,Wisconsin,53186-2921,United States,,,-88.182604,43.036496
 e7e2bd8c-995b-4268-bb5b-4b733127b9f0,Raw Deal,brewpub,603 Broadway St S,,,Menomonie,Wisconsin,54751-2457,United States,7152313255,http://www.rawdealwi.weebly.com,-91.9298545,44.8773142
 c4f46e22-5527-4998-8e4c-639b0c8dd51e,Red Eye Brewing Co,brewpub,612 Washington St,,,Wausau,Wisconsin,54403-5439,United States,7158437334,http://www.redeyebrewing.com,-89.6228425,44.9588496
 b360441e-a145-4059-a49c-92b6c47e95ff,Rhinelander Brewing Co,contract,59 S Brown St,,,Rhinelander,Wisconsin,54501-3450,United States,7155502337,http://www.rhinelanderbrewery.com,-89.41264622,45.63733288
 81de27d4-0ccb-4810-b0b8-074f30983f3c,Riverside Brewery &  Restaurant,brewpub,255 S Main St,,,West Bend,Wisconsin,53095-3323,United States,2623342739,,-88.18128088,43.42164792
-862e1ac8-fd6a-4d8f-9f12-4938206da0cc,Rock Bottom Brewery - Milwaukee,brewpub,740 N Plankinton Ave Fl 1,,,Milwaukee,Wisconsin,53203-2403,United States,4142763030,http://www.rockbottom.com,,
+862e1ac8-fd6a-4d8f-9f12-4938206da0cc,Rock Bottom Brewery - Milwaukee,brewpub,740 N Plankinton Ave Fl 1,,,Milwaukee,Wisconsin,53203-2403,United States,4142763030,http://www.rockbottom.com,-87.911521,43.039632
 44077c53-4222-4274-920b-67acc073a101,Rock County Brewing Company,micro,10 N Parker Dr,,,Janesville,Wisconsin,53545-,United States,6085318120,http://www.rockcounty.beer,-89.02177314,42.68354565
 978b9a41-bade-4d32-9944-b05894afffde,Rockhound Brewing Co,brewpub,444 S Park St,,,Madison,Wisconsin,53715-1618,United States,6082859023,http://www.rockhoundbrewing.com,-89.40064641,43.06238355
 c79e3446-b800-42b8-bd42-e12eb4dbd285,Rocky Reef Brewing Company,micro,1101 1st Ave,,,Woodruff,Wisconsin,54568-0615,United States,2623391230,http://www.rockyreefbrewing.com,-89.695183,45.895883
@@ -174,53 +174,53 @@ cf190fc8-5842-4e12-8fd3-80b1fda0bf4e,Sand Creek Brewing Co,micro,320 Pierce St,,
 a29dd725-49eb-4f82-b7c0-28ae9cdf21b2,Sapporo Brewery USA,large,,,,La Crosse,Wisconsin,54601,United States,,,,
 6a5802e9-b70d-425e-bf9e-028ff8efe332,Sawmill Brewing Co,micro,1110 E 10th St,,,Merrill,Wisconsin,54452-1221,United States,7157720230,http://www.sawmillbrewing.net,-89.6830878,45.18859223
 ecbd9c7e-4207-4b40-a9ca-682fa1bb77fc,Sawmill Pizza and Brew Shed,brewpub,805 30th Ave,,,Clear Lake,Wisconsin,54005,United States,,http://www.weddingsinechovalley.com,-92.29614,45.252594
-1d66e2c7-e688-4e8c-9892-cb55efcfd9ab,Sconnie Beverage,contract,1403 N SUMMIT AVE,,,Oconomowoc,Wisconsin,53066,United States,6085563112,http://www.sconniebeer.com,,
+1d66e2c7-e688-4e8c-9892-cb55efcfd9ab,Sconnie Beverage,contract,1403 N SUMMIT AVE,,,Oconomowoc,Wisconsin,53066,United States,6085563112,http://www.sconniebeer.com,-88.474322,43.050372
 5101fa06-b65a-453d-9d94-d1163065633b,Second Salem Brewing Company,brewpub,111 W Whitewater St,,,Whitewater,Wisconsin,53190-1935,United States,2624732920,http://www.secondsalem.com,-88.73175257,42.8327499
-96a20f94-b865-451a-bc62-da10e3a59998,Shipwrecked Restaurant and Brewery,brewpub,7791 Egg Harbor Road,,,Egg Harbor,Wisconsin,54209,United States,9208682767,http://www.shipwreckedmicrobrew.com,,
+96a20f94-b865-451a-bc62-da10e3a59998,Shipwrecked Restaurant and Brewery,brewpub,7791 Egg Harbor Road,,,Egg Harbor,Wisconsin,54209,United States,9208682767,http://www.shipwreckedmicrobrew.com,-87.280315,45.049378
 471a6b86-befa-4d68-84fd-d8a2e2246112,Silver Creek Brewing Co,micro,N57 W6172 Portland Rd,,,Cedarburg,Wisconsin,53012,United States,2623754444,http://www.silvercreekbrewing.com,,
-c22c2cce-f622-416c-97be-60e9ebf09154,Skeleton Crew Brew,micro,575 Lester Ave Ste 206,,,Onalaska,Wisconsin,54650-8694,United States,7155709463,http://www.skeletoncrewbrew.com,,
-9a23baf2-a0b8-43cd-a9ff-aa496d1123e9,Some Nerve Brewing Company,micro,5586 US Highway 51,,,Manitowish Waters,Wisconsin,54545-6325,United States,6085766040,http://www.somenervebrewing.com,,
+c22c2cce-f622-416c-97be-60e9ebf09154,Skeleton Crew Brew,micro,575 Lester Ave Ste 206,,,Onalaska,Wisconsin,54650-8694,United States,7155709463,http://www.skeletoncrewbrew.com,-91.197294,43.873423
+9a23baf2-a0b8-43cd-a9ff-aa496d1123e9,Some Nerve Brewing Company,micro,5586 US Highway 51,,,Manitowish Waters,Wisconsin,54545-6325,United States,6085766040,http://www.somenervebrewing.com,-89.841227,46.116903
 ab5a979d-928d-47fd-94ee-2dd578ab2cad,South Shore Brewery,micro,808 Main St W,,,Ashland,Wisconsin,54806-1404,United States,7156829199,http://www.southshorebrewery.com,-90.89277984,46.58720123
 e90d03bc-7ada-42b4-b60b-1c2fc352be31,South Shore Brewery - Washburn,micro,532 W Bayfield St,,,Washburn,Wisconsin,54891-1138,United States,7156829199,,-90.90116464,46.67061427
 79572eef-8de1-40ed-a2d2-19e8ecb77f6f,Sprecher Brewing Co / Chameleon Brewing,micro,701 W Glendale Ave,,,Glendale,Wisconsin,53209-6509,United States,4149647837,http://www.sprecherbrewery.com,-87.91969511,43.09929865
 f46a0c87-024d-42b5-ab54-3b41c202276d,St. Francis Brewing Company,brewpub,3825 S Kinnickinnic Ave,,,Saint Francis,Wisconsin,53235-4225,United States,4147444448,http://www.stfrancisbrewery.com,-87.875747,42.97452
 0a1697ea-5f82-4b35-8fe5-c3cd470f04d1,Starboard Brewing Co,brewpub,151 N 3rd Ave,,,Sturgeon Bay,Wisconsin,54235-2415,United States,9208181062,http://www.starboardbrewing.com,-87.37752984,44.83540984
-1638e0aa-5017-4c87-9b60-4de2a5b4d8f4,Steel Squared Brewing Company,contract,1597 Tiffany Ct,,,de Pere,Wisconsin,54115-9042,United States,,,,
+1638e0aa-5017-4c87-9b60-4de2a5b4d8f4,Steel Squared Brewing Company,contract,1597 Tiffany Ct,,,de Pere,Wisconsin,54115-9042,United States,,,-88.11595,44.435714
 7a9a8bce-cd3d-4518-9647-82f6b4408abb,SteelHead Aleworks,micro,,,,Mukwonago,Wisconsin,53149,United States,,http://www.stealheadaleworks.com,,
 608d1bd1-4164-484d-851a-8b83f958a211,Stevens Point Brewery,regional,2617 Water St,,,Stevens Point,Wisconsin,54481-5248,United States,7153449310,http://www.pointbeer.com,-89.57398078,44.51026271
 a8a67e73-3473-4323-88c3-ab3ca4ed5f32,Stillmank Brewing Company,micro,215 N Henry St,,,Green Bay,Wisconsin,54302-2613,United States,9207852337,http://www.stillmankbrewery.com,-87.97838833,44.5044596
-73832571-cba1-4383-bd2d-d72ef2e0a053,Stone Cellar Brewpub / Stone Arch Brew House,brewpub,1004 S Olde Oneida St Uppr,,,Appleton,Wisconsin,54915-1753,United States,9207313322,http://www.stonecellarbrewpub.com,,
+73832571-cba1-4383-bd2d-d72ef2e0a053,Stone Cellar Brewpub / Stone Arch Brew House,brewpub,1004 S Olde Oneida St Uppr,,,Appleton,Wisconsin,54915-1753,United States,9207313322,http://www.stonecellarbrewpub.com,-88.403242,44.25324
 259107e5-6645-48b5-a986-80d207d43aa0,Stoney Acres Farm,brewpub,7002 Rangeline Rd,,,Athens,Wisconsin,54411,United States,7154326285,http://www.stoneyacresfarm.net,,
 b76e442b-6c7e-442f-aeac-b40a7e321b41,Sunshine Brewing Company,micro,121 S Main St,,,Lake Mills,Wisconsin,53551-1613,United States,9206508579,http://www.sunshinebrewco.com,-88.91296397,43.0791731
 86d1fa06-fad8-4251-aa9e-e10f910f1deb,Swinging Bridge Brewing Co,brewpub,122 S Main St,,,River Falls,Wisconsin,54022-2423,United States,7156291464,http://swingingbridgebrewing.com,-92.62629149,44.85774743
 6b076ecd-c79f-41b2-a5c6-e19faa9cf8aa,SwitchGear Brewing Co,micro,44 D Gottfried St,,,Elkhart Lake,Wisconsin,53020,United States,9207815120,http://www.switchgearbrewing.com,-88.019601,43.834243
 7bdcbe2a-d562-4fb6-b427-fc0768b5a4c9,The Brewing Projekt,micro,1807 N Oxford Ave,,,Eau Claire,Wisconsin,54703-5187,United States,7154562486,http://www.thebrewingprojekt.com,-91.50950908,44.81894024
-456665eb-9672-4143-bdc5-d93b36286b60,The Crafter Space,contract,1550 N Warren Ave Apt 114,,,Milwaukee,Wisconsin,53202-2298,United States,4144188888,http://www.thecrafterspace.com,,
-7be712d0-50c7-471a-b289-3f0fc999a7c4,The Explorium Brewpub,brewpub,5300 S 76th St Unit 1450A,,,Greendale,Wisconsin,53129-1102,United States,4145537702,http://exploriumbrew.com,,
-85d23a93-4a1d-4d11-9d34-9789de79e400,The Fermentorium,brewpub,7481 Hwy 60,,,Cedarburg,Wisconsin,53012-9702,United States,,,,
-c091b80f-b526-406a-80bf-efe69faa3df0,The Lone Girl Brewing Company,brewpub,114 E Main St Ste 101,,,Waunakee,Wisconsin,53597-1274,United States,6088507175,http://www.thelonegirl.com,,
+456665eb-9672-4143-bdc5-d93b36286b60,The Crafter Space,contract,1550 N Warren Ave Apt 114,,,Milwaukee,Wisconsin,53202-2298,United States,4144188888,http://www.thecrafterspace.com,-87.896025,43.050221
+7be712d0-50c7-471a-b289-3f0fc999a7c4,The Explorium Brewpub,brewpub,5300 S 76th St Unit 1450A,,,Greendale,Wisconsin,53129-1102,United States,4145537702,http://exploriumbrew.com,-88.004411,42.94657
+85d23a93-4a1d-4d11-9d34-9789de79e400,The Fermentorium,brewpub,7481 Hwy 60,,,Cedarburg,Wisconsin,53012-9702,United States,,,-88.002717,43.321887
+c091b80f-b526-406a-80bf-efe69faa3df0,The Lone Girl Brewing Company,brewpub,114 E Main St Ste 101,,,Waunakee,Wisconsin,53597-1274,United States,6088507175,http://www.thelonegirl.com,-89.454181,43.19172
 1280bcdc-bead-4120-9d6b-003ee242be0f,Third Space Brewing,micro,1505 W Saint Paul Ave,,,Milwaukee,Wisconsin,53233,United States,4149092337,http://www.thirdspacebrewing.com,-87.9146199,43.0346679
 eec21616-2b23-4863-a3fd-9cc5fe3bf108,Thirsty Pagan Brewing Co,brewpub,1623 Broadway St,,,Superior,Wisconsin,54880-1616,United States,7153942500,http://www.thirstypaganbrewing.com,-92.1021385,46.7267785
-ae0cb939-c688-4a2e-92e5-096100397cbc,Thumb Knuckle Brewing Company,micro,E0208 State Rd 54,,,Luxemburg,Wisconsin,54217,United States,,http://www.thumbknuckle.beer,,
+ae0cb939-c688-4a2e-92e5-096100397cbc,Thumb Knuckle Brewing Company,micro,E0208 State Rd 54,,,Luxemburg,Wisconsin,54217,United States,,http://www.thumbknuckle.beer,-87.760447,44.545481
 ae5e5f5f-b96d-4251-880c-ae129319e48f,Titletown Brewing Co,brewpub,200 Dousman St,,,Green Bay,Wisconsin,54303-2712,United States,9204372337,http://www.titletownbrewing.com,-88.018517,44.51892
 e41000c2-f355-4cad-ab5c-bd1b96185861,Trap Rock Brewing Co.,planning,,,,Saint Croix Falls,Wisconsin,54024,United States,,http://traprockbrewing.com,,
 895ddfb0-8827-49d4-914e-c289559e854d,Tribute Brewing Co,micro,1106 N Bluebird Rd,,,Eagle River,Wisconsin,54521-7557,United States,7154802337,http://www.tributebrewing.com,-89.2579185,45.92935062
 7c79df16-b284-4388-99f8-7960b6d66504,Turtle Stack Brewery,micro,125 2nd St S,,,La Crosse,Wisconsin,54601-3206,United States,6085192284,http://www.turtlestackbrewery.com,-91.2539366,43.81301528
-1bc963a8-bc05-4e51-ad51-79bf80e8e426,Two Beagles Brewpub,brewpub,910 2nd Ave N,,,Onalaska,Wisconsin,54650-2277,United States,6085191921,http://www.twobeaglesbrewpub.com,,
+1bc963a8-bc05-4e51-ad51-79bf80e8e426,Two Beagles Brewpub,brewpub,910 2nd Ave N,,,Onalaska,Wisconsin,54650-2277,United States,6085191921,http://www.twobeaglesbrewpub.com,-91.239536,43.895351
 33178929-9e93-4e46-ab90-72c5a91a128f,Tyranena Brewing Co,micro,1025 Owen St,,,Lake Mills,Wisconsin,53551-0736,United States,9206488699,http://www.tyranena.com,-88.8965312,43.0861774
 b1ef75c0-ad17-4e34-aaf1-761af30aee08,Union House Brewing LLC,planning,,,,Plum City,Wisconsin,54761-0055,United States,,,,
 28b9934a-0dcf-40eb-9a9c-815e9f3eb62b,Urban Harvest Brewing Company,micro,1024 S 5th St,,,Milwaukee,Wisconsin,53204-1733,United States,4142494074,http://www.urbanharvestbrewing.com,-87.91672749,43.02080941
-f009d054-be17-483a-a58c-d7f9021aea80,Valkyrie Brewing,micro,234 W Dallas St,,,Dallas,Wisconsin,54733-9706,United States,7158371824,http://www.valkyriebrewery.com,,
+f009d054-be17-483a-a58c-d7f9021aea80,Valkyrie Brewing,micro,234 W Dallas St,,,Dallas,Wisconsin,54733-9706,United States,7158371824,http://www.valkyriebrewery.com,-91.818079,45.258747
 9fb445cd-bd7c-4b97-a249-ef17e9856cc0,Viking Brewpub,brewpub,211 E Main St,,,Stoughton,Wisconsin,53589-1700,United States,6087195041,,-89.2188242,42.9166357
 d2cf661a-d6dc-4e6e-b15d-a5100adc6ef4,Vintage Brewing Co,brewpub,674 S Whitney Way,,,Madison,Wisconsin,53711-1035,United States,6082042739,http://www.vintagebrewingco.com,-89.47266345,43.05171633
 f7660e19-369a-41f8-b77e-10d094e67142,Vintage Brewing Co,brewpub,600 Water Street,,,Sauk City,Wisconsin,53583,United States,6082042739,,-89.7180892,43.2820804
 0a9c77ee-1b34-4746-8c96-33c22a20d95c,Water Street Brewery,micro,1101 N Water St,,,Milwaukee,Wisconsin,53202-3107,United States,4142721195,http://www.waterstreetbrewery.com,-87.9112223,43.0447248
-ff58cf5e-a4d6-4cfb-9a20-fc43f8d219fa,Water Street Brewery - Grafton,brewpub,1251 Gateway Dr 143 & Highway 60,,,Grafton,Wisconsin,53024-9336,United States,2623752222,http://www.waterstreetbrewery.com,,
-8c82cec9-aaad-4f63-acd9-8bd13b1b0f60,Water Street Brewery - Lake County,brewpub,3191 Golf Rd,,,Delafield,Wisconsin,53018-2156,United States,2626467878,http://www.waterstreetbrewery.com,,
+ff58cf5e-a4d6-4cfb-9a20-fc43f8d219fa,Water Street Brewery - Grafton,brewpub,1251 Gateway Dr 143 & Highway 60,,,Grafton,Wisconsin,53024-9336,United States,2623752222,http://www.waterstreetbrewery.com,-87.918704,43.318587
+8c82cec9-aaad-4f63-acd9-8bd13b1b0f60,Water Street Brewery - Lake County,brewpub,3191 Golf Rd,,,Delafield,Wisconsin,53018-2156,United States,2626467878,http://www.waterstreetbrewery.com,-88.366344,43.052479
 3d232e50-e58a-4343-a372-6885c76c38c0,Water Street Brewery - Oak Creek,brewpub,140 W Town Square Way,,,Oak Creek,Wisconsin,53154-6811,United States,4143015288,,-87.91210007,42.90064865
 97785f2d-ca0d-41a0-8aeb-fc513eb02a4e,West Bend Lithia Beer Co,contract,825 Schoenhaar Dr,,,West Bend,Wisconsin,53090-2633,United States,2623343000,http://www.lithiabeer.com,-88.15775153,43.43136188
 22edeb4c-52ba-463e-a23f-3f27762505eb,Westallion Brewing Company,micro,1825 S 72nd St,,,West Allis,Wisconsin,53214-4714,United States,4145787998,http://www.westallionbrewing.com,-88.0027165,43.01130525
 16a14354-1767-4c6d-ae83-d0d069c1275e,Wisconsin Brewing Co,regional,1079 American Way,,,Verona,Wisconsin,53593-9384,United States,6088481079,http://www.wisconsinbrewingcompany.com,-89.50895494,42.9688832
-c0c7f8b9-433c-4c64-a993-c348b2ef174d,Wisconsin Dells Brewing Company,brewpub,110 Wisconsin Dells Pkwy S,,,Wisconsin Dells,Wisconsin,53965-8304,United States,6082541122,http://www.dellsmoosejaw.com,,
+c0c7f8b9-433c-4c64-a993-c348b2ef174d,Wisconsin Dells Brewing Company,brewpub,110 Wisconsin Dells Pkwy S,,,Wisconsin Dells,Wisconsin,53965-8304,United States,6082541122,http://www.dellsmoosejaw.com,-89.791701,43.588798
 5f057cf6-831b-43d0-911b-1f95b54b1b21,Working Draft Beer Company,micro,1129 E Wilson St,,,Madison,Wisconsin,53703-3758,United States,,http://www.workingdraftbeer.com,-89.3652802,43.0833378
 74576e44-ee28-43ea-870a-1f2801bb2d9c,Zambaldi Beer,contract,,,,Green Bay,Wisconsin,54305-0246,United States,6124707926,http://www.zambaldi.com,,
