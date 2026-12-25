@@ -1,17 +1,20 @@
 id,name,brewery_type,address_1,address_2,address_3,city,state_province,postal_code,country,phone,website_url,longitude,latitude
 896f26a1-d80e-4790-9287-026a86c1799d,180 and Tapped,micro,2010 A State Ave,,,Coraopolis,Pennsylvania,15108,United States,4127375273,http://www.180andtapped.com,-80.15020356,40.50984957
 8436b02b-9a06-474c-b5eb-8ff9aedf1f99,2 Dogz and A Guy Brewing,micro,228 Church St,,,Montrose,Pennsylvania,18801-1271,United States,5704320069,http://2dogzandaguybrewing.com,-75.8800318,41.8336364
-fb8eee34-da8a-42b2-bc4c-77020024a7f0,2nd Story Brewing Company,brewpub,117 Chestnut St Frnt,,,Philadelphia,Pennsylvania,19106-4700,United States,2673145770,http://www.2ndstorybrewing.com/,-75.143475,39.948506
-3cf2698f-4193-4591-aab3-a8ef0fbedcab,2SP Brewing Company,micro,120 Concord Rd,,,Aston,Pennsylvania,19014-2909,United States,4844837860,http://www.2spbrewing.com,-75.477378,39.866656
-ef60f8cf-0fdc-4ea1-aa94-09e1f869176b,412 Brews,brewpub,706 Island Ave,,,Mc Kees Rocks,Pennsylvania,15136-3287,United States,,http://www.412brews.com,-80.061732,40.472811
-f8ab9530-289b-4684-89f1-474e89f4c5ae,Abjuration Brewing,micro,644 Broadway Ave,,,Mc Kees Rocks,Pennsylvania,15136-3008,United States,4127661668,http://www.abjurationbrewing.com,-80.072422,40.472027
+fb8eee34-da8a-42b2-bc4c-77020024a7f0,2nd Story Brewing Company,brewpub,117 Chestnut St Frnt,,,Philadelphia,Pennsylvania,19106-4700,United States,2673145770,http://www.2ndstorybrewing.com/,,
+3cf2698f-4193-4591-aab3-a8ef0fbedcab,2SP Brewing Company,micro,120 Concord Rd,,,Aston,Pennsylvania,19014-2909,United States,4844837860,http://www.2spbrewing.com,,
+ef60f8cf-0fdc-4ea1-aa94-09e1f869176b,412 Brews,brewpub,706 Island Ave,,,Mc Kees Rocks,Pennsylvania,15136-3287,United States,,http://www.412brews.com,,
+f8ab9530-289b-4684-89f1-474e89f4c5ae,Abjuration Brewing,micro,644 Broadway Ave,,,Mc Kees Rocks,Pennsylvania,15136-3008,United States,4127661668,http://www.abjurationbrewing.com,,
+,Abjuration Brewing - Hazelwood,micro,5011 Lytle St,Bay 3,,Pittsburgh,Pennsylvania,15207,United States,4123539399,https://www.abjurationbrewing.com/,-79.945514,40.407659
 8135f18c-0c31-4b4d-bb22-84eccf498e9c,Aldus Brewing Company,micro,555 Centennial Ave,,,Hanover,Pennsylvania,17331-3936,United States,7176342407,http://www.aldusbrewing.com,-76.98030009,39.79422185
 61853d49-62af-44bc-b0f7-bbc0faa89d30,All Saints Brewing Co,micro,1602 State Route 119,,,Greensburg,Pennsylvania,15601-7317,United States,7242891202,http://www.allsaintscraftbrewing.com,-79.526434,40.311629
 0924f3af-e548-446b-baf8-687ea51b02ae,Allegheny City Brewing,micro,507 Foreland St,,,Pittsburgh,Pennsylvania,15212-4910,United States,4129043732,http://www.alleghenycitybrewing.com,-80.00061073,40.45424933
+,Allegheny City Brewing - Brighton Heights,taproom,3627 California Ave,Unit A,,Pittsburgh,Pennsylvania,15212,United States,,https://www.alleghenycitybrewing.com/copy-of-510-east-ohio-st,-80.041547,40.481
 3f583ab8-71bf-4009-9257-193ef53a1fe1,Allentown Brew Works,brewpub,812 Hamilton St,,,Allentown,Pennsylvania,18101-2437,United States,6104337777,http://www.thebrewworks.com,-75.4575021,40.6060468
 4c92654b-a82a-4a9a-8c3f-fc03886a0be7,American Honor Beer Co,contract,700 N Pennsylvania Ave,,,Wilkes Barre,Pennsylvania,18705-2451,United States,,http://www.BoondoggleBeer.com,-75.859363,41.254896
-855b2e6e-9fa0-40da-bcba-343bef14d556,Appalachian Brewing Co - Collegeville,brewpub,50 W Third Ave Collegeville Station 2nd Floor,,,Collegeville,Pennsylvania,19426-3655,United States,4849736064,http://www.abcbrew.com,-75.452271,40.185581
-cb55778e-fc31-4634-b56f-570961484c8d,Appalachian Brewing Co - Gettysburg Gateway,brewpub,70 Presidential Cir,,,Gettysburg,Pennsylvania,17325-8399,United States,7173982419,http://www.abcbrew.com,-77.191942,39.842636
+,Anomaly Craft Brewing - Williamsport,taproom,913 Arch St,,,Williamsport,Pennsylvania,17701,United States,5704472928,https://www.anomalycraftbrewing.com/,-77.053431,41.240143
+855b2e6e-9fa0-40da-bcba-343bef14d556,Appalachian Brewing Co - Collegeville,brewpub,50 W Third Ave Collegeville Station 2nd Floor,,,Collegeville,Pennsylvania,19426-3655,United States,4849736064,http://www.abcbrew.com,,
+cb55778e-fc31-4634-b56f-570961484c8d,Appalachian Brewing Co - Gettysburg Gateway,brewpub,70 Presidential Cir,,,Gettysburg,Pennsylvania,17325-8399,United States,7173982419,http://www.abcbrew.com,,
 48fd38a6-736f-4e76-b69a-8642d82c67df,Appalachian Brewing Co - Harrisburg,brewpub,50 N Cameron St,,,Harrisburg,Pennsylvania,17101-2407,United States,7172211080,http://www.abcbrew.com,-76.8816961,40.291059
 dddd1391-58ad-4a74-bd0d-93997ccaf17d,Appalachian Brewing Co - Lititz,brewpub,55 N Water St,,,Lititz,Pennsylvania,17543-1612,United States,7172211080,http://www.abcbrew.com,-76.30100986,40.15827375
 19693f1b-962f-4b88-8d53-7faf3e176208,Appalachian Brewing Co - Mechanicsburg,brewpub,6462 Carlisle Pike,,,Mechanicsburg,Pennsylvania,17050-2384,United States,7177954660,http://www.abcbrew.com,-77.016968,40.24739
@@ -19,10 +22,12 @@ dddd1391-58ad-4a74-bd0d-93997ccaf17d,Appalachian Brewing Co - Lititz,brewpub,55 
 215dc8f1-754b-4dac-a448-255375c5a8d9,Aston Abbey Brewing Co,micro,340 Turner Industrial Way,,,Aston,Pennsylvania,19014-3014,United States,6102452178,http://www.astonabbeybrewing.com,-75.426046,39.85478
 87d71c35-9537-4ef1-b232-668bea736ffa,Attic Brewing,planning,,,,Philadelphia,Pennsylvania,19144-3603,United States,7082047376,,,
 506f8ec3-7cac-42c1-b7fd-9fe1a5865b2c,Aurochs Brewing Company,micro,8321 Ohio River Blvd,,,Pittsburgh,Pennsylvania,15202-1451,United States,7242608737,,-80.0221567,40.4488158
-5d408c7c-fb56-4012-bd83-3471f43ffc2f,Bangor Trust Brewing,brewpub,15 Broadway,,,Bangor,Pennsylvania,18013-2601,United States,6104523232,http://bangortrustbrewing.com,-75.204904,40.865863
+,Balance Brewing Company,micro,2257 Babcock Blvd,,,Pittsburgh,Pennsylvania,15237,United States,4124079011,https://www.balancebrewingcompany.com/,-79.999487,40.512999
+5d408c7c-fb56-4012-bd83-3471f43ffc2f,Bangor Trust Brewing,brewpub,15 Broadway,,,Bangor,Pennsylvania,18013-2601,United States,6104523232,http://bangortrustbrewing.com,,
 a834c4b5-4852-4887-aa6f-c872dfc10824,Bar Hygge / Brewery Techne,brewpub,1720 Fairmount Ave,,,Philadelphia,Pennsylvania,19130-2858,United States,,,-75.16567302,39.96707286
 6267a2b4-289e-4720-8baf-6ab825f30380,Barley Creek Brewing Co,brewpub,1774 Sullivan Trl,,,Tannersville,Pennsylvania,18372-7893,United States,5706299399,http://www.barleycreek.com,-75.32890575,41.05236395
-b5857838-ef52-47ed-b4e4-849a321374eb,Battlefield Brew Works,brewpub,248 Hunterstown Rd,,,Gettysburg,Pennsylvania,17325-7840,United States,7173982907,http://www.battlefieldbrewworks.com,-77.210429,39.845899
+,Battle Royale Brewing Co,nano,21 E Springfield Rd,,,Springfield,Pennsylvania,19064,United States,,https://brbrewingco.com/,-75.328907,39.933847
+b5857838-ef52-47ed-b4e4-849a321374eb,Battlefield Brew Works,brewpub,248 Hunterstown Rd,,,Gettysburg,Pennsylvania,17325-7840,United States,7173982907,http://www.battlefieldbrewworks.com,,
 fa0b9910-a718-4a33-ace8-59e9def925f6,Bayonet Cider Company,planning,,,,Pittsburgh,Pennsylvania,15206-5111,United States,5134841943,,,
 c0b53d0f-5c81-435b-920d-a193e02e1b73,Beaver Brewing Co,brewpub,1820 7th Ave,,,Beaver Falls,Pennsylvania,15010-4001,United States,,http://www.beaverbrewingcompany.com,-80.3192793,40.7650557
 709f000d-826d-45e8-ab4f-c89137a58790,Benny Brewing Co.,micro,1429 Sans Souci Pkwy,,,Wilkes Barre,Pennsylvania,18706-6025,United States,5702356995,http://www.martysblueroom.com,-75.940569,41.222548
@@ -31,9 +36,11 @@ eeabc125-dc98-49cf-a9da-969ee820c348,Bent Run Brewing Co,brewpub,5607 SR 957,,,L
 b635b07f-9dba-4619-ac00-f17ca8313c43,Bespoke Brewing Company,brewpub,242 Gap Rd,,,Ronks,Pennsylvania,17572,United States,7172882255,https://www.bespokebrewingco.com,-76.164294,39.98252
 4dd9752b-954d-41fa-b899-c3e26aef7812,Big Bottom Brewery,micro,6 Tristan Dr,,,Dillsburg,Pennsylvania,17019-1627,United States,7175028800,http://www.facebook.com/bigbottombrewery,-77.019101,40.133775
 27c38f61-cc1b-4e9c-baea-a55193ba486b,Birthright Brewing Co.,brewpub,57 S Main St,,,Nazareth,Pennsylvania,18064-2037,United States,6103652225,http://www.birthrightbrewingco.com,-75.31224579,40.74211365
-d3eba4df-b289-4ee6-ada9-da33ef0567aa,Black Forest Brewery,brewpub,301 W Main St,,,Ephrata,Pennsylvania,17522-1713,United States,7174507217,http://www.blackforestbrewery.net,-76.183579,40.181767
+,Black Brewhouse,taproom,339 Forbes Ave,,,Pittsburgh,Pennsylvania,15222,United States,7242527399,https://www.blackbrewhousepa.com/,-80.000018,40.43988
+d3eba4df-b289-4ee6-ada9-da33ef0567aa,Black Forest Brewery,closed,301 W Main St,,,Ephrata,Pennsylvania,17522-1713,United States,7174507217,http://www.blackforestbrewery.net,-76.183579,40.181767
 08bc0229-4621-4ddd-a27e-8da88d0a5800,Black Wolf Brewing LLC,planning,,,,Pocono Pines,Pennsylvania,18350,United States,,,,
 b5c811b0-dcf0-42d2-801b-74b0519227e5,Bloom Brew,micro,100 Riverside Dr,,,West Newton,Pennsylvania,15089-1542,United States,7243224494,http://www.bloombrew.com,-79.768066,40.210228
+,Blue Ball Brewing Company,brewpub,301 W Main St,,,Ephrata,Pennsylvania,17522,United States,2239010513,https://blueballbrewingcompany.com/,-76.181456,40.18125
 956f2d40-477b-455a-bc21-b03779150cf0,Blue Canoe Brewery,brewpub,113 S Franklin St,,,Titusville,Pennsylvania,16354-1737,United States,8147750077,,-79.6733234,41.6230211
 4ff360b9-b45b-45d2-8646-c2b91975890f,Blueprint Brewing Co.,micro,1571 Gehman Rd,,,Harleysville,Pennsylvania,19438-2930,United States,4843197901,http://www.blueprintbrewco.com,-75.346702,40.254182
 6e5e63f5-4465-4ea8-9dbf-b55213db2775,Bluestone Brewing Company,brewpub,18 Pitney St,,,Sayre,Pennsylvania,18840-2720,United States,5707310222,http://www.bluestonebrewingcompany.com,-76.54508776,41.99222929
@@ -49,6 +56,7 @@ e9a7e33f-8187-4dba-9f5d-a6955fd566bc,Brew Gentlemen,micro,512 Braddock Ave,,,Bra
 a82d1b5a-b811-4252-97e4-af7887f2ffab,"Brewerie at Union Station, The",brewpub,123 W 14th St,,,Erie,Pennsylvania,16501-1717,United States,8144542200,http://www.brewerie.com,-80.0819415,42.1211965
 6b04fb31-0531-49fc-8dbf-517138e6c1dd,Brewery ARS,micro,1927-29 W Passyunk Ave,,,Philadelphia,Pennsylvania,19145-3620,United States,2159605173,http://breweryars.com,-75.178878,39.923969
 f208c762-c903-4be2-927b-47716692794d,Brewtus Brewing Co,micro,23 Chestnut Ave,,,Sharon,Pennsylvania,16146-,United States,7243086293,http://www.brewtusbrewing.com,-80.50749936,41.23267888
+,Brix Brewhouse,brewpub,128 PA-715,,,Brodheadsville,Pennsylvania,18322,United States,5702139298,https://brixbrewhouse.com/,-75.394689,40.927102
 01dc9824-efc8-4ee4-a90a-a67d11bec14d,Brixton Brewing,brewpub,165 Brighton Ave,,,Rochester,Pennsylvania,15074-2203,United States,7247282227,http://www.brixtonbrewing.com,-80.2828549,40.70091875
 9f079ccb-8469-4fe9-a2d6-679f40facc8b,Broken Chair Brewery,micro,424 East Penn Ave,,,West Reading,Pennsylvania,19611-1130,United States,4848663948,http://www.brokenchairbrewery.com,-75.946688,40.335478
 9852df06-5377-40b5-9ba1-e008bfa15d70,Broken Goblet Brewing,brewpub,1500 Grundy Ln Bldg 1,,,Bristol,Pennsylvania,19007-1521,United States,2678125653,http://www.brokengoblet.com,-74.900879,40.107868
@@ -56,9 +64,13 @@ a75a8cd7-7531-4df5-8edb-48782916a3da,Bubes Brewery,brewpub,102 N Market St,,,Mou
 f58e18b4-a2ff-4917-8bb3-d9a5e852add6,Bucks County Brewery,micro,31 Appletree Ln,,,Pipersville,Pennsylvania,18947-1083,United States,6094392468,http://www.buckscountybrewery.com,-75.154273,40.397558
 b495c351-4df5-430d-9776-fc48d062b311,Bullfrog Brewery,brewpub,229 W 4th St,,,Williamsport,Pennsylvania,17701-6112,United States,5703264700,http://www.bullfrogbrewery.com,-77.051529,41.2399548
 eb1f4dd4-a8f7-44ea-8bbe-958893a45b22,Bullfrog Brewery - Production Only,micro,229 W 4th St,,,Williamsport,Pennsylvania,17701-6112,United States,5703264700,,-77.051529,41.2399548
-fdec8f24-19f5-4415-b7a0-b029db48735f,Buon Appetito Ristorante,brewpub,6147 York Rd,,,Spring Grove,Pennsylvania,17362-9120,United States,7172250666,http://www.buon-appetito-ristorante.com,-76.899753,39.84645
-358b70d1-d86d-4001-9a3f-2acf644cc88b,Burgh’ers Brewing,micro,22410 Perry Hwy Ste 410E,,,Zelienople,Pennsylvania,16063-2935,United States,4129739628,http://Burgherspgh.com,-80.132515,40.778233
-29444b11-30a1-4b43-9b9f-541ea67afc94,Butler Brew Works,brewpub,101 S Main St,,,Butler,Pennsylvania,16001-5907,United States,7242645347,http://www.butlerbrewworks.com,-79.895238,40.860914
+fdec8f24-19f5-4415-b7a0-b029db48735f,Buon Appetito Ristorante,brewpub,6147 York Rd,,,Spring Grove,Pennsylvania,17362-9120,United States,7172250666,http://www.buon-appetito-ristorante.com,,
+,Burghers Brewing - Southside,taproom,46 S 4th St,,,Pittsburgh,Pennsylvania,15219,United States,4128398890,https://www.burgherspgh.com/southside,-79.995804,40.430709
+358b70d1-d86d-4001-9a3f-2acf644cc88b,Burgh’ers Brewing,micro,22410 Perry Hwy Ste 410E,,,Zelienople,Pennsylvania,16063-2935,United States,4129739628,http://Burgherspgh.com,,
+29444b11-30a1-4b43-9b9f-541ea67afc94,Butler Brew Works,closed,101 S Main St,,,Butler,Pennsylvania,16001-5907,United States,7242645347,http://www.butlerbrewworks.com,-79.895238,40.860914
+,Cahoots Taproom & Arcade,brewpub,1 S Union St,,,Middletown,Pennsylvania,17057,United States,7176168799,https://www.yahbrewco.com/taproom-1-1,-76.7315523,40.1949515
+,Carbon Copy - Bella Vista,taproom,613 S 7th St,,,Philadelphia,Pennsylvania,19147,United States,,https://www.carboncopyphilly.com/,-75.153849,39.941652
+,Cartel Brewing & Blending - Extended Play,taproom,201 Rock Lititz Blvd,Suite 22,,Lititz,Pennsylvania,17543,United States,,https://cartelbrewing.com/locations/lititz/,-76.313558,40.174995
 282e53a4-054a-4047-a7ff-bde26dfad708,Cave Brewing Co,micro,1407 Seidersville Rd,,,Bethlehem,Pennsylvania,18015-4219,United States,6107391381,http://www.cavebrewing.com,-75.3464618,40.5910341
 a15b076b-cec2-43fc-bd9b-dd530d8985dc,Cellar Works Brewing Co.,micro,110 S Pike Rd Ste 205,,,Sarver,Pennsylvania,16055-9682,United States,7245242120,http://www.cellarworksbrewing.com,-79.754685,40.717482
 1fcb0371-fb13-48b5-bfd4-a87939d6650c,Center Square Brewing / Altland House,brewpub,1 Center Sq,,,Abbottstown,Pennsylvania,17301-9502,United States,7172599535,http://centersquarebrew.com,-76.984901,39.88646
@@ -99,6 +111,7 @@ dfc62a12-e290-4c54-b40f-9ce1eb11e683,Doc G's Brewing Company,brewpub,208 W Long 
 5235f708-e30a-49ae-8681-0ff7167c8e76,Dock Street Brewing Co,planning,,,,Philadelphia,Pennsylvania,19146,United States,,,,
 4de6e1d2-9c69-438d-97a6-f9adcfb4c15b,Double D Brewing / Dommy's Pizza,brewpub,1100 Hancock Ave,,,Vandergrift,Pennsylvania,15690-2061,United States,7245676789,http://dommyspizza.com,-79.57625,40.588461
 6b607ba6-859a-4a16-a51f-c0f55f4a98f8,Doylestown Brewing Co,proprietor,52 East State St.,,,Doylestown,Pennsylvania,18901,United States,2153401414,,-75.1291116,40.31027305
+,Dublin Brewing Company,brewpub,137 Wallace Ave,,,Downingtown,Pennsylvania,19335,United States,,https://www.facebook.com/profile.php?id=100070266903753,-75.703518,40.011029
 450263c6-c95c-426c-aee9-c82f5ec11fbb,Duquesne Brewing of Pittsburgh,contract,932 W North Ave,,,Pittsburgh,Pennsylvania,15233-1606,United States,4128312779,,-80.01790691,40.45346755
 18b29afa-682c-4c5e-8ecb-ba0f61cf9f16,Earth Bread + Brewery,brewpub,7136 Germantown Ave,,,Philadelphia,Pennsylvania,19119-1843,United States,2152426666,http://www.earthbreadbrewery.com,-75.1903546,40.0591996
 67ef1ce6-35c8-482d-b054-0b5e6b568e5b,East Branch Brewing Company,brewpub,202 E Lancaster Ave,,,Downingtown,Pennsylvania,19335-2957,United States,6102831989,http://www.eastbranchbrewing.com,-75.70076097,40.0067258
@@ -113,7 +126,7 @@ e29579e9-a9e2-4c53-b966-d2ad4bb698b6,Erie Brewing Co,micro,6008 Knowledge Pkwy #
 339caa7a-481f-4315-bba1-bca6b74d8b89,Evil Genius Beer Co,micro,1727 N Front St,,,Philadelphia,Pennsylvania,19122-3203,United States,2154256820,http://www.evilgeniusbeer.com,-75.13401561,39.97578018
 c2edeb1a-5721-4b01-afe1-82af71c79821,Fegley's Brew Works,brewpub,812 Hamilton St,,,Allentown,Pennsylvania,18101-2437,United States,,,-75.4575021,40.6060468
 e8f67941-37fa-41bd-8c4b-ca598a144217,Fermentery Form,micro,161 Cecil B Moore Ave,,,Philadelphia,Pennsylvania,19122-3234,United States,2675183676,http://www.fermenteryform.com,-75.136886,39.976092
-fe7b7c55-5132-4a41-bb73-47d930337b1b,Fetish Brewing Co,micro,325 Ice Ave,,,Lancaster,Pennsylvania,17602-1930,United States,,http://fetishbrewing.tumblr.com,-76.30114271,40.052413
+fe7b7c55-5132-4a41-bb73-47d930337b1b,Fetish Brewing Co,closed,325 Ice Ave,,,Lancaster,Pennsylvania,17602-1930,United States,,http://fetishbrewing.tumblr.com,-76.30114271,40.052413
 51922063-32fd-458f-aa48-482f612c7cca,Fishtown Brewing Co,brewpub,1101 Frankford Ave,,,Philadelphia,Pennsylvania,19125-4153,United States,2159901396,http://fishtownbrewpub.com,-75.0159588,40.0460129
 ad02f33d-c7f7-48d6-b744-5a0360960541,Forest & Main Brewery and Pub,brewpub,61 N Main St,,,Ambler,Pennsylvania,19002-5728,United States,2155421776,http://www.forestandmain.com,-75.2250879,40.1553233
 78166b84-827e-4226-9327-41c9876338dc,Four Seasons Brewing Co,brewpub,745 Lloyd Ave Ext,,,Latrobe,Pennsylvania,15650,United States,7245204111,http://www.fsbrewing.com,-79.392372,40.310264
@@ -123,6 +136,7 @@ ee3fb7c3-e0ae-42cd-9827-1919269583a2,Free Will Brewing Company,micro,410 E Walnu
 2501d34d-fa74-4dcc-97ae-4a904214b9cd,Fury Brewing Company,micro,13380 US-30,,,Irwin,Pennsylvania,15642,United States,7248265162,http://www.furybrewingcompany.com,-79.7029626,40.3248479
 367a8808-d91e-424b-9e1c-4c8dc1362b81,GearHouse Brewing Company,brewpub,253 Grant St,,,Chambersburg,Pennsylvania,17201-1627,United States,8034226145,http://www.gearhousebrewingco.com,-77.65674215,39.9412218
 aada6ced-9b6b-42ea-8de5-86957754813c,Geronimo Brewing Inc,planning,,,,Doylestown,Pennsylvania,18901,United States,,http://www.geronimobrewing.com,,
+,Golden Age Beer Company - The Bohemian,taproom,22 W North Ave,,,Pittsburgh,Pennsylvania,15212,United States,,https://bohemianpgh.com/,-80.007234,40.455582
 827402bd-02f7-4a94-ae11-fd3b0f7534e5,Golden Avalanche Brewing Co,brewpub,272 W Main St,,,Kutztown,Pennsylvania,19530-1604,United States,6106839600,http://www.kutztowntavern.com/GoldenAvalancheBrewery,-75.7780207,40.5164127
 c395ff94-7641-4115-804b-5eec844b6fdb,Goose Island Philadelphia,brewpub,1002 Canal St,,,Philadelphia,Pennsylvania,19123,United States,,,-75.13506341,39.9648491
 3eb5427c-533e-4d66-acd1-3f5643020f35,Gravity Ales LLC,planning,,,,Swarthmore,Pennsylvania,19081-1421,United States,6105472235,http://gravityales.com,,
@@ -137,27 +151,32 @@ a8985b9c-db4e-4cd0-a318-5d1472caabe5,Hell in a Bucket Brewing Co,brewpub,392 E F
 294a7249-ef76-40dd-828a-67bcd3aea6b7,Here and Now Brewing Co,brewpub,645 Main St,,,Honesdale,Pennsylvania,18431-1842,United States,5702530700,http://hereandnowbrewing.com,-75.25482301,41.5713476
 b7cbad5a-14c1-4a1a-baf5-4ac51b372dda,Hidden River Brewing Co,brewpub,1808 W Schuylkill Rd,,,Douglassville,Pennsylvania,19518-9101,United States,4842732266,http://hiddenriverbrewing.com,-75.720959,40.247793
 a55e613d-e948-47ec-a5d7-a789d015c50b,Hidden Stories Brewing Company,planning,,,,Millerstown,Pennsylvania,17062-8474,United States,6465524847,,,
-b8e3cfd1-8c13-47c4-b0b5-a069b9cb71a7,Highway Manor Brewing Co,micro,2238 Gettysburg Rd,,,Camp Hill,Pennsylvania,17011-7301,United States,7177430613,http://www.HighwayManorBrewing.com,-76.920323,40.230236
-ce4f6c7d-bfe5-4838-89ce-9d56d2d488fc,HiJinx Brewing Co,micro,905 Harrison St,,,Allentown,Pennsylvania,18103-3188,United States,,,-75.47453708,40.59343618
-86590a44-6260-4fc2-a71f-98f52356bc20,Hitchhiker Brewing Co.,brewpub,190 Castle Shannon Blvd,,,Pittsburgh,Pennsylvania,15228-2267,United States,4123431950,http://www.hitchhikerbrewing.com,-80.040686,40.377571
+b8e3cfd1-8c13-47c4-b0b5-a069b9cb71a7,Highway Manor Brewing Co,micro,2238 Gettysburg Rd,,,Camp Hill,Pennsylvania,17011-7301,United States,7177430613,http://www.HighwayManorBrewing.com,,
+ce4f6c7d-bfe5-4838-89ce-9d56d2d488fc,HiJinx Brewing Co,micro,164 Bushkill St,,,Tatamy,Pennsylvania,18085,United States,4847140080,https://www.hijinxbrewing.com/,-75.248205,40.740347
+86590a44-6260-4fc2-a71f-98f52356bc20,Hitchhiker Brewing Co.,brewpub,190 Castle Shannon Blvd,,,Pittsburgh,Pennsylvania,15228-2267,United States,4123431950,http://www.hitchhikerbrewing.com,,
 94f254df-d789-477b-8717-ad89789b9504,Hofbrauhaus Pittsburgh,brewpub,2705 S Water St,,,Pittsburgh,Pennsylvania,15203,United States,4122242328,http://www.hofbrauhauspittsburgh.com,-79.9639442,40.4279919
 1672483e-ca23-4461-b630-3a5bafbb193d,Hollow Earth Brewing Co,brewpub,19 N 3rd St,,,Oxford,Pennsylvania,19363-1423,United States,6107323959,http://www.HollowEarthBrewing.com,-75.97857656,39.78586182
 d249f969-0851-4831-9ae9-b7bbb8849da7,Home Brewing Co Of Pennsylvania,planning,,,,Conneaut Lake,Pennsylvania,16316,United States,4128603015,,,
+,Hop Car Brewing,brewpub,101 S Main St,,,Butler,Pennsylvania,16001,United States,7248410302,https://www.hopcarbrewing.com/,-79.895024,40.860874
 585ef4d8-012b-40ce-b5a9-b1573984d629,Hop Farm Brewing Co,micro,5601 Butler St,,,Pittsburgh,Pennsylvania,15201-2326,United States,,,-79.9224894,40.4884044
-f19a1d1c-5c2b-4da1-91c4-7a5a3a816e9f,Hop Hill Brewing Company,micro,1988 Blair Ave,,,Bethlehem,Pennsylvania,18015-5307,United States,4848930767,http://www.hophillbeer.com,-75.389903,40.5784
+f19a1d1c-5c2b-4da1-91c4-7a5a3a816e9f,Hop Hill Brewing Company,micro,1988 Blair Ave,,,Bethlehem,Pennsylvania,18015-5307,United States,4848930767,http://www.hophillbeer.com,,
+,Hopping Eagle Brewing Company,nano,2420 Route 6,,,Hawley,Pennsylvania,18428,United States,5703907331,https://hoppingeaglebrewing.com/,-75.171025,41.442155
 1cf4be70-96b7-4c19-962a-917e758a2343,Imperium Brewing,planning,,,,Hickory,Pennsylvania,15340-1135,United States,4129991077,http://imperiumbrewing.com,,
-2913aacb-935e-49a5-94cc-8bfa9121e015,Imprint Beer Company,micro,1500 Industry Rd Ste O,,,Hatfield,Pennsylvania,19440-3271,United States,2676403004,http://www.imprintbeer.com,-75.282795,40.263312
+2913aacb-935e-49a5-94cc-8bfa9121e015,Imprint Beer Company,micro,1500 Industry Rd Ste O,,,Hatfield,Pennsylvania,19440-3271,United States,2676403004,http://www.imprintbeer.com,,
+,Inspiration Brewing Company - Elizabethtown Pub,taproom,28 S Market St,,,Elizabethtown,Pennsylvania,17022,United States,7172876263,https://inspirationbrewingco.com/visit-us/elizabethtown,-76.605633,40.150681
 9131dabf-d066-425f-bd88-cb0c3a26952b,Insurrection Aleworks,micro,1635 E Railroad St,,,Heidelberg,Pennsylvania,15106-4026,United States,4122762030,http://insurrectionaleworks.com,-80.08755441,40.39264014
 f560d7a7-7367-4aa8-a0ed-61e52bb081c9,Intercourse Brewing Co,contract,4166 Ironbridge Dr,,,Collegeville,Pennsylvania,19426-1188,United States,6108129426,http://www.intercoursebrewingco.com,,
 742eda93-f91a-4b97-b6f6-b5192b2445de,Iron Hart,brewpub,49 N Church St,,,Carbondale,Pennsylvania,18407-1904,United States,5702802739,http://www.3guysandabeerd.com,-75.50001,41.573825
-12ed139d-06c2-4f93-9491-b798f22b1d9f,Iron Hill Brewery & Restaurant - Chestnut Hill,brewpub,8400 Germantown Ave,,,Philadelphia,Pennsylvania,19118-3328,United States,2159485600,http://www.ironhillbrewery.com,-75.205095,40.075132
+12ed139d-06c2-4f93-9491-b798f22b1d9f,Iron Hill Brewery & Restaurant - Chestnut Hill,closed,8400 Germantown Ave,,,Philadelphia,Pennsylvania,19118-3328,United States,2159485600,http://www.ironhillbrewery.com,-75.205095,40.075132
+,Iron Hill Brewery & Restaurant - Hershey,brewpub,101 W Chocolate Ave,Suite 110,,Hershey,Pennsylvania,17033,United States,2239005010,https://www.ironhillbrewery.com/locations/best-brewery-restaurant-in-hershey-pa/,-76.6530772,40.284789
 77032466-4be5-4202-8609-43c95ebe6a47,Iron Hill Brewery & Restaurant - Huntingdon Valley,brewpub,785 Huntingdon Pike,,,Huntingdon Valley,Pennsylvania,19006-8362,United States,,http://www.ironhillbrewery.com,-75.0674691,40.1192109
 bff3cd82-4867-4d0b-8bea-120e70de2ab0,Iron Hill Brewery & Restaurant - Lancaster,brewpub,781 Harrisburg Pike,,,Lancaster,Pennsylvania,17603-2655,United States,7172919800,http://www.ironhillbrewery.com,-76.3188136,40.0506816
-08af2081-845a-474e-9f80-efbb605e209c,Iron Hill Brewery & Restaurant - Media,brewpub,30 E State Street,,,Media,Pennsylvania,19063-2904,United States,6106279000,http://www.ironhillbrewery.com,-75.38831847,39.9174642
-aeb41458-0b55-4613-9b03-99fc0306f3a5,Iron Hill Brewery & Restaurant - North Wales,brewpub,1460 Bethlehem Pike,,,North Wales,Pennsylvania,19454-2159,United States,2677082000,http://www.ironhillbrewery.com,-75.223183,40.208226
-672b0dd0-5267-4c96-802a-1285bfaa186c,Iron Hill Brewery & Restaurant - Phoenixville,brewpub,130 Bridge St,,,Phoenixville,Pennsylvania,19460-3448,United States,6109839333,http://www.ironhillbrewery.com,-75.51335,40.13418
-cc272e55-527c-4099-9b39-0f9f849612d8,Iron Hill Brewery & Restaurant - West Chester,brewpub,3 West Gay St,,,West Chester,Pennsylvania,19380-3010,United States,6107389600,http://www.ironhillbrewery.com,-75.60564101,39.96059635
-9b34bbbe-c448-442e-87ab-03d22245426a,Iron Hill Brewery & Restaurant (Ardmore),brewpub,60 Greenfield Ave,,,Ardmore,Pennsylvania,19003-1204,United States,3028882739,http://www.ironhillbrewery.com,-75.29755364,40.00854097
+08af2081-845a-474e-9f80-efbb605e209c,Iron Hill Brewery & Restaurant - Media,closed,30 E State Street,,,Media,Pennsylvania,19063-2904,United States,6106279000,http://www.ironhillbrewery.com,-75.38831847,39.9174642
+aeb41458-0b55-4613-9b03-99fc0306f3a5,Iron Hill Brewery & Restaurant - North Wales,closed,1460 Bethlehem Pike,,,North Wales,Pennsylvania,19454-2159,United States,2677082000,http://www.ironhillbrewery.com,,
+672b0dd0-5267-4c96-802a-1285bfaa186c,Iron Hill Brewery & Restaurant - Phoenixville,closed,130 Bridge St,,,Phoenixville,Pennsylvania,19460-3448,United States,6109839333,http://www.ironhillbrewery.com,-75.51335,40.13418
+cc272e55-527c-4099-9b39-0f9f849612d8,Iron Hill Brewery & Restaurant - West Chester,closed,3 West Gay St,,,West Chester,Pennsylvania,19380-3010,United States,6107389600,http://www.ironhillbrewery.com,-75.60564101,39.96059635
+9b34bbbe-c448-442e-87ab-03d22245426a,Iron Hill Brewery & Restaurant (Ardmore),closed,60 Greenfield Ave,,,Ardmore,Pennsylvania,19003-1204,United States,3028882739,http://www.ironhillbrewery.com,-75.29755364,40.00854097
+,Iron Hill Brewery & Restaurant - Center City,brewpub,1150 Market St,,,Philadelphia,Pennsylvania,19107,United States,2152787791,https://www.ironhillbrewery.com/locations/best-brewery-restaurant-in-center-city-philadelphia/,-75.159471,39.951848
 77100b94-fd5e-42fb-ac9f-d256817f1e16,Irving Cliff Brewery,brewpub,2 Chapel St,,,Honesdale,Pennsylvania,18431-2094,United States,5706470644,http://www.irvingcliffbrewery.com,-75.257181,41.574806
 b1351021-a901-4b9c-be60-a691bf42b730,Jam Room Brewing Co,micro,875 Main St,,,Newfoundland,Pennsylvania,18445-5210,United States,5702526122,http://www.jamroombrewing.net,-75.32415972,41.3014372
 1fa23fcf-4e52-4d0d-a7a7-9719fd1a2058,Jigsy's Brewpub & Restaurant,brewpub,225 N Enola Rd,,,Enola,Pennsylvania,17025-2414,United States,7177327708,http://www.jigsyspizza.com,-76.930147,40.29491
@@ -174,8 +193,9 @@ f8b827e6-e5f7-4a49-b8bf-f07450505cff,Laurel Highlands Brewing,micro,21 Enamel St
 602ed446-ac06-416d-bd88-ab80e8e95bec,Lavery Brewing Co,micro,128 W 12th St,,,Erie,Pennsylvania,16501-1750,United States,8144540405,http://www.laverybrewing.com,-80.1219366,42.108963
 10c141e1-c097-46a5-afa6-a59e62db219d,Leaning Cask Brewing Co,micro,850 Pittsburgh St,,,Springdale,Pennsylvania,15144-1623,United States,7247157539,http://www.leaningcaskbrewing.com,-79.77844044,40.54126655
 4f134c49-b755-42d5-ab99-0f091ee345d9,Lebanon Valley Craft Brewery,planning,,,,Lebanon,Pennsylvania,17046,United States,5134048600,,,
-3e578a77-9a52-44ae-ba8a-fd77bfa30ab3,Levante Brewing Company,micro,208 Carter Dr Ste 2,,,West Chester,Pennsylvania,19382-4500,United States,4849998761,http://levantebrewing.com,-75.58792,39.948984
-8fb9e997-a02c-4def-82cd-293821f252d9,Levity Brewing Co,brewpub,1380 Wayne Ave Ste A,,,Indiana,Pennsylvania,15701-3544,United States,,,-79.162008,40.594711
+3e578a77-9a52-44ae-ba8a-fd77bfa30ab3,Levante Brewing Company,micro,208 Carter Dr Ste 2,,,West Chester,Pennsylvania,19382-4500,United States,4849998761,http://levantebrewing.com,,
+8fb9e997-a02c-4def-82cd-293821f252d9,Levity Brewing Co,brewpub,1380 Wayne Ave Ste A,,,Indiana,Pennsylvania,15701-3544,United States,,,,
+,Lighthouse 153,brewpub,34 Broadway,,,Hanover,Pennsylvania,17331,United States,7174174268,https://lighthouse153hanover.toast.site/brewery,-76.982833,39.800969
 25d09c9b-2aad-4f30-94ca-8d84ffddd93b,Lincoln Avenue Brewery,planning,,,,Pittsburgh,Pennsylvania,15202,United States,4124274078,,,
 cc7202c8-310e-4f38-962f-4eeff8179b56,Lindgren Craft Brewery,planning,,,,Duncannon,Pennsylvania,17020,United States,7175147884,,,
 e58c2377-08e3-44e0-828c-1fb5ac0535c0,Links Brewing Company,planning,,,,Pittsburgh,Pennsylvania,15212,United States,4123239774,,,
@@ -183,8 +203,10 @@ e58c2377-08e3-44e0-828c-1fb5ac0535c0,Links Brewing Company,planning,,,,Pittsburg
 d336c30e-a177-4953-8c13-057728e1ed00,Liquid Hero Brewery,micro,50 E North St,,,York,Pennsylvania,17401-2421,United States,7178149250,http://www.liquidhero.com,-76.74375254,39.95854203
 dc51c4f8-e09f-42af-8f4a-a8b10d3d49fc,Locust Lane Craft Brewery,micro,50 Three Tun Rd Ste 4,,,Malvern,Pennsylvania,19355-3988,United States,4843244141,http://www.locustlanecraftbrewery.com,-75.555557,40.035818
 a8527951-694e-41c9-9220-1be979f834f7,Lost Tavern Brewing,micro,782 Main St,,,Hellertown,Pennsylvania,18055-1540,United States,4848513980,http://www.losttavernbrewing.com,-75.3411606,40.5809687
+,Lost Time Brewing Company - Ridge Avenue,taproom,1519 Ridge Ave,,,Philadelphia,Pennsylvania,19130,United States,,https://www.losttimebrewco.com/visit-us,-75.162292,39.968628
 54a64949-a029-4330-89ea-bf17eb7561bb,Loud Brewing Company,planning,,,,Duncannon,Pennsylvania,17020-1201,United States,7173190021,,,
 c9ace846-b6fe-46b2-beca-46f8e081548a,Love City Brewing Company,micro,1016 Buttonwood St,,,Philadelphia,Pennsylvania,19123-3703,United States,,http://www.lovecitybrewing.com,-75.15509414,39.96067782
+,Love City Brewing Company - Manayunk,taproom,4323 Main St,,,Philadelphia,Pennsylvania,19127,United States,2154368150,https://lovecitybrewing.com/manayunk,-75.222732,40.025344
 33228a1a-cbb2-4251-8d61-adae85bf78c4,Lydian Stone Brewery,micro,685 York Haven Rd,,,York Haven,Pennsylvania,17370-9006,United States,7173846055,http://www.lydianstonebrewing.com,-76.7157289,40.0944263
 2db77c0b-76d8-45df-a47a-283d53b171b8,Mad Chef Craft Brewing,brewpub,2023 Miller Rd,,,East Petersburg,Pennsylvania,17520-1624,United States,7172836469,http://www.madchefcraftbrewing.com,-76.3496026,40.09366985
 4c4398d4-5560-4248-ab68-eae17056697c,Mad Princes Brewing,micro,2537 Bogarts Tavern Rd,,,Buckingham,Pennsylvania,18902,United States,2676146104,,-75.0613301,40.32438895
@@ -192,10 +214,11 @@ c9ace846-b6fe-46b2-beca-46f8e081548a,Love City Brewing Company,micro,1016 Button
 38040138-55a0-4f87-9601-0a5744186600,Manayunk Brewing Co & Restaurant,brewpub,4120 Main St,,,Philadelphia,Pennsylvania,19127-1618,United States,2154828220,http://www.manayunkbrewery.com,-75.2189308,40.0223235
 c87c9776-065c-4ce0-8042-9113c7995915,Market Cross Pub & Brewery,micro,113 N Hanover St,,,Carlisle,Pennsylvania,17013-2422,United States,7172581234,http://www.marketcrosspub.com,-77.18872886,40.20335743
 e8c1c4c5-6835-418a-af97-d85a7e73335f,Marley's Brewery,brewpub,1323 Columbia Blvd,,,Bloomsburg,Pennsylvania,17815-8860,United States,5707849600,http://www.marleysbrewery.com,-76.4477386,41.0013964
-d73817c1-57a4-403a-89d4-00533aecf05d,Marzoni's Brick Oven and Brewery,brewpub,165 Patch Way Rd,,,Duncansville,Pennsylvania,16635-8431,United States,8146951300,http://www.marzonis.com,-78.415935,40.432413
-45366282-0e7e-44ba-9aac-4cd9f4f82a8e,McKenzie Brew House,brewpub,451 Wilmington Pike - W Chester Pike,,,Glen Mills,Pennsylvania,19342-1249,United States,6103619800,http://www.mckenziebrewhouse.com,-75.54276,39.857665
-20d49ccb-4a92-4c5d-90ff-ec3e363d8407,McKenzie Brew House (#2),brewpub,240 Lancaster Ave,,,Malvern,Pennsylvania,19355-1802,United States,6102962222,http://www.mckenziebrewhouse.com,-75.542972,40.039869
-aef95b1b-3201-4aa9-8b9e-9bf92bcca975,McKenzie Brew House (#3),brewpub,324 W Swedesford Rd,,,Berwyn,Pennsylvania,19312-1165,United States,6103619800,,-75.443966,40.069442
+d73817c1-57a4-403a-89d4-00533aecf05d,Marzoni's Brick Oven and Brewery,brewpub,165 Patch Way Rd,,,Duncansville,Pennsylvania,16635-8431,United States,8146951300,http://www.marzonis.com,,
+,McCall Collective Brewing Company - Downtown,taproom,732 Hamilton St,,,Allentown,Pennsylvania,18101,United States,,https://www.mccallcollectivebrewing.com/downtown,-75.472971,40.601745
+45366282-0e7e-44ba-9aac-4cd9f4f82a8e,McKenzie Brew House,brewpub,451 Wilmington Pike - W Chester Pike,,,Glen Mills,Pennsylvania,19342-1249,United States,6103619800,http://www.mckenziebrewhouse.com,,
+20d49ccb-4a92-4c5d-90ff-ec3e363d8407,McKenzie Brew House (#2),brewpub,240 Lancaster Ave,,,Malvern,Pennsylvania,19355-1802,United States,6102962222,http://www.mckenziebrewhouse.com,,
+aef95b1b-3201-4aa9-8b9e-9bf92bcca975,McKenzie Brew House (#3),brewpub,324 W Swedesford Rd,,,Berwyn,Pennsylvania,19312-1165,United States,6103619800,,,
 04ca6748-c9f5-4f3f-976f-ea9453c1b073,Mechanistic Brewing,planning,,,,Clarion,Pennsylvania,16214-2018,United States,,,,
 d30adc33-3715-41b2-950c-63c2e906629f,Mexitaly Brick Oven Brewhouse,brewpub,2440 E Market St,,,York,Pennsylvania,17402-2409,United States,7176008226,http://www.mexitaly.com,-76.6781639,39.9735865
 c240ef6b-1834-4be5-815d-7246abfcee05,Millcreek Brewing Company,brewpub,4102 W Lake Rd,,,Erie,Pennsylvania,16505-1561,United States,8146162739,http://www.millcreekbrew.com,-80.3312655,42.029976
@@ -211,9 +234,10 @@ c151de64-d672-4204-ae4f-9d2a97e90eb3,Mortals Key Brewing Company,brewpub,4224 E 
 9a8aa674-ce4f-43a3-9120-b19396612cfb,Naked Brewing Co,micro,51 Buck Rd,,,Huntingdon Valley,Pennsylvania,19006-1501,United States,2673559561,http://www.nakedbrewingcompany.com,-75.026911,40.147411
 ccdbc69e-ab8d-4133-9897-7728cb066c4b,National Beer Museum Development Group,planning,,,,Pittsburgh,Pennsylvania,15212,United States,4123983236,http://www.BrewMuseum.com,,
 bbf8905d-9def-4a8f-b24b-91d3e6cdccd9,Neshaminy Creek Brewing Co,regional,909 Ray Ave,,,Croydon,Pennsylvania,19021-7510,United States,2154587081,http://www.neshaminycreekbrewing.com,-74.90222455,40.08537673
-8a5156f9-1517-4f92-831c-20788cd4e0ef,New Trail Brewing Company,micro,240 Arch St Bldg 18,,,Williamsport,Pennsylvania,17701-7810,United States,,http://www.newtrailbrewing.com,-77.045028,41.231393
-87c2dc5c-0a40-40ee-a689-acff555737b2,Nimble Hill Brewing Co,micro,3971 SR 6,,,Tunkhannock,Pennsylvania,18657,United States,5708369463,http://www.nimblehillbrewingcompany.com,-75.930284,41.537603
-5d6f03de-3d1e-4164-802f-df0ef0addb2b,Noble Stein Brewing Co.,micro,1170-G Wayne Avenue,,,Indiana,Pennsylvania,15701,United States,7248018087,http://www.noblesteinbeer.com,-79.162351,40.608462
+,New France Brewing Company - War Streets,taproom,1500 Arch St,,,Pittsburgh,Pennsylvania,15212,United States,,https://www.newfrancebrewco.com/,-80.009394,40.458007
+8a5156f9-1517-4f92-831c-20788cd4e0ef,New Trail Brewing Company,micro,240 Arch St Bldg 18,,,Williamsport,Pennsylvania,17701-7810,United States,,http://www.newtrailbrewing.com,,
+87c2dc5c-0a40-40ee-a689-acff555737b2,Nimble Hill Brewing Co,micro,3971 SR 6,,,Tunkhannock,Pennsylvania,18657,United States,5708369463,http://www.nimblehillbrewingcompany.com,,
+5d6f03de-3d1e-4164-802f-df0ef0addb2b,Noble Stein Brewing Co.,micro,1170-G Wayne Avenue,,,Indiana,Pennsylvania,15701,United States,7248018087,http://www.noblesteinbeer.com,,
 315984bd-5e4e-4752-bfee-e91c5d77ae8f,North Country Brewing Co. LLC,micro,141 S Main St,,,Slippery Rock,Pennsylvania,16057-1246,United States,7247942337,http://www.northcountrybrewing.com,-80.05566287,41.06345599
 d3d3ffc2-081b-4004-a9b9-b3471061dafc,North Country Canning Co,micro,111 Arrowhead Dr Ste B,,,Slippery Rock,Pennsylvania,16057-2667,United States,7247942337,,-80.070907,41.058711
 f7977b5d-4e21-4f63-aede-1c5ca36e519a,Oakbrook Brewing Company,brewpub,628 Park Ave,,,Reading,Pennsylvania,19611-1926,United States,4847555289,http://www.oakbrookbrew.com,-75.93478919,40.31684944
@@ -232,16 +256,19 @@ c9997ca5-9564-4374-b2b5-12ea56890eeb,Petrucci Brothers Brewing Co,micro,911 5th 
 3b7c7089-8a91-4178-8e66-4438ff0d3e71,Pizza Boy Brewing Co,micro,2240 Millennium Way,,,Enola,Pennsylvania,17025-1484,United States,7177283840,http://www.pizzaboybrewing.com,-76.971328,40.288506
 1910b8fc-28c0-491b-a7fa-abf2973d9ce5,Pocono Brewery Company,brewpub,2092 Route 611,,,Swiftwater,Pennsylvania,18370-7773,United States,5708391500,,-75.328073,41.085305
 cdf91a93-80df-4940-af33-6a5562b7eef8,Point Breeze Brewing,micro,1225 S 28th St,,,Philadelphia,Pennsylvania,19146-,United States,,http://www.pointbreezebrewing.com,-75.1900898,39.9382866
-d88f3979-3660-40cd-820c-f0da9cf4ce22,Quinn Brewing Company,micro,3000 Commerce Loop Ste 3200,,,Irwin,Pennsylvania,15642-8112,United States,7245905916,http://www.quinnbrewing.com,-79.757811,40.390603
-391a35c6-e0b6-4a79-a95b-e6469a674107,Race Street Brew Works,brewpub,511 Spruce St Ste 2,,,Clearfield,Pennsylvania,16830-1923,United States,8142054052,http://www.racestreetbrew.com,-78.447122,41.007089
-aefe68ce-6f3c-45f7-9d3f-c7af686cd8c8,Railroad City Brewing Company,brewpub,1415 11th Ave Ste 1,,,Altoona,Pennsylvania,16601-3303,United States,8142012827,http://www.railroadcitybrewing.com,-78.403916,40.513772
-b3ffcb37-d39e-4294-a09e-0dcd8130725c,Raney Cellars,brewpub,11 Manor Ave,,,Millersville,Pennsylvania,17551,United States,7175845085,http://raneycellarsbrewing.com,-76.358186,40.008553
+,Punch Buggy Brewing Company - Spring City,taproom,77 N Main St,,,Spring City,Pennsylvania,19475,United States,,https://punchbuggybrewing.com/,-75.546925,40.179369
+d88f3979-3660-40cd-820c-f0da9cf4ce22,Quinn Brewing Company,micro,3000 Commerce Loop Ste 3200,,,Irwin,Pennsylvania,15642-8112,United States,7245905916,http://www.quinnbrewing.com,,
+391a35c6-e0b6-4a79-a95b-e6469a674107,Race Street Brew Works,brewpub,511 Spruce St Ste 2,,,Clearfield,Pennsylvania,16830-1923,United States,8142054052,http://www.racestreetbrew.com,,
+aefe68ce-6f3c-45f7-9d3f-c7af686cd8c8,Railroad City Brewing Company,brewpub,1415 11th Ave Ste 1,,,Altoona,Pennsylvania,16601-3303,United States,8142012827,http://www.railroadcitybrewing.com,,
+b3ffcb37-d39e-4294-a09e-0dcd8130725c,Raney Cellars,brewpub,11 Manor Ave,,,Millersville,Pennsylvania,17551,United States,7175845085,http://raneycellarsbrewing.com,,
 7e8e9910-3454-4905-a1c2-0b2e5702f195,Reclamation Brewing Company,brewpub,221 S Main St,,,Butler,Pennsylvania,16001-5908,United States,7242820831,http://www.reclamationbrewing.com,-79.89543627,40.85876516
-2d146fa4-968d-452b-b925-a4684094d2e8,Recon Brewing,brewpub,1747 N Main St Ext,,,Butler,Pennsylvania,16001-1327,United States,7242568747,http://www.reconbrewing.com,-79.925612,40.908227
-a35ee2c4-d008-466c-b071-5d7f97041c13,Riepstines Pub,brewpub,913 Arch St,,,Williamsport,Pennsylvania,17701-5630,United States,5703292739,http://www.riepstinespub.com,-77.05299603,41.23997285
-d5b0b7ee-23a6-4a1c-aca6-1df93bb9f65e,Ritter Brewing Company LLC,micro,449 Gino Merli Dr,,,Peckville,Pennsylvania,18452-1631,United States,,http://www.Ritterbrewing.com,-75.591711,41.483114
-7a724ea4-eab4-434c-ac98-25b39a1c8b05,River Barge Brewing,brewpub,71 Grovedale Ln,,,Wyalusing,Pennsylvania,18853-7854,United States,5707461400,http://www.riverbargebrewing.com,-76.257831,41.660673
-49d641f4-8390-4ba4-bfe1-ee5f7a16d220,River Bend Hop Farm And Brewery,micro,1800 Lower Bailey Rd,,,Newport,Pennsylvania,17074-7622,United States,7173156764,http://www.riverbendhopfarmandbrewery.com,-77.098522,40.486084
+2d146fa4-968d-452b-b925-a4684094d2e8,Recon Brewing,brewpub,1747 N Main St Ext,,,Butler,Pennsylvania,16001-1327,United States,7242568747,http://www.reconbrewing.com,,
+,Red Rose Brewing Company,brewpub,1170 Garfield Ave,,,Lancaster,Pennsylvania,17601,United States,7172875000,https://gonbananas.com/article/redrosebrewingcompany,-76.319297,40.05771
+a35ee2c4-d008-466c-b071-5d7f97041c13,Riepstines Pub,closed,913 Arch St,,,Williamsport,Pennsylvania,17701-5630,United States,5703292739,http://www.riepstinespub.com,-77.05299603,41.23997285
+d5b0b7ee-23a6-4a1c-aca6-1df93bb9f65e,Ritter Brewing Company LLC,micro,449 Gino Merli Dr,,,Peckville,Pennsylvania,18452-1631,United States,,http://www.Ritterbrewing.com,,
+7a724ea4-eab4-434c-ac98-25b39a1c8b05,River Barge Brewing,brewpub,71 Grovedale Ln,,,Wyalusing,Pennsylvania,18853-7854,United States,5707461400,http://www.riverbargebrewing.com,,
+49d641f4-8390-4ba4-bfe1-ee5f7a16d220,River Bend Hop Farm And Brewery,micro,1800 Lower Bailey Rd,,,Newport,Pennsylvania,17074-7622,United States,7173156764,http://www.riverbendhopfarmandbrewery.com,,
+,RiverTide Brewing Company,brewpub,58B E Bridge St,,,Morrisville,Pennsylvania,19067,United States,2677177618,https://rivertidebrewing.com/,-74.7742,40.209094
 f9a0e0bf-2306-4319-991c-cb5327807ddb,Rivertowne Brewery - Production Facility,micro,5578 Old William Penn Hwy,,,Export,Pennsylvania,15632-9303,United States,7245192145,http://www.myrivertowne.com,-79.6373888,40.42147373
 13f854d3-ef7a-4933-b22b-02a13df51bb6,Rivertowne Pour House,micro,312 Center Rd,,,Monroeville,Pennsylvania,15146-1322,United States,4123728199,http://www.myrivertowne.com,-79.76389793,40.44745731
 971a1d10-0d75-4152-8107-ecdb6904534d,Robin Hood Brewing Co,brewpub,,,,Bellefonte,Pennsylvania,16823,United States,8143578399,http://www.robinhoodbrewingco.com,,
@@ -254,7 +281,8 @@ d5aae77c-019d-41b0-ac59-5c3ca2b0ff18,Root Down Brewing Company,brewpub,1 N Main 
 134c9a7a-fee3-4a1c-8914-785a9d7c04ea,Round Guys Brewing Co,brewpub,324 W Main St,,,Lansdale,Pennsylvania,19446-2006,United States,6107151512,http://www.roundguysbrewery.com,-75.28630882,40.24337843
 24c0c343-7f4d-43d4-8a2c-e554e5c0d6fc,Roundabout Brewery,micro,4901 Butler St,,,Pittsburgh,Pennsylvania,15201-2718,United States,4126210540,http://roundaboutbeer.com,-79.956943,40.477161
 c0217206-0b34-4205-8164-a587a1c6653a,Roundback Brewery LLC,planning,,,,Danville,Pennsylvania,17821-7746,United States,5708548067,http://roundbackbrewery.com,,
-a35206a2-4fc6-471c-8b39-a31b0bbb6c23,Roy Pitz Brewing Co,brewpub,301 Roy Pitz Ave Ste 3,,,Chambersburg,Pennsylvania,17201-1668,United States,7174968753,http://www.roypitz.com,-77.656351,39.939594
+a35206a2-4fc6-471c-8b39-a31b0bbb6c23,Roy Pitz Brewing Co,brewpub,301 Roy Pitz Ave Ste 3,,,Chambersburg,Pennsylvania,17201-1668,United States,7174968753,http://www.roypitz.com,,
+,Rubber Soul Brewing Company - Lancaster,taproom,398 Harrisburg Ave,Suite 700,,Lancaster,Pennsylvania,17603,United States,7172201741,https://www.rubbersoulbrewing.com/lancaster-location,-76.313953,40.047725
 b70e163a-8e4d-4b02-93fa-8b4f45732cc9,Rumspringa Brewing Co,micro,3174 Old Philadelphia Pike,,,Bird In Hand,Pennsylvania,17505-9727,United States,7177687194,,-76.18731,40.038905
 2d5e000a-9439-4789-9263-b11a9c7b29ae,Rusty Gold Brewing,micro,43 W Pike St,,,Canonsburg,Pennsylvania,15317,United States,7244852332,,-80.18750486,40.25856457
 b6ae47ee-790a-4490-b8be-574d08ee76be,Rusty Rail Brewing,brewpub,5 N 8th St Ste 1,,,Mifflinburg,Pennsylvania,17844-1003,United States,5709667878,http://www.rustyrailbrewing.com,-77.053193,40.915873
@@ -272,8 +300,8 @@ b65fa2d0-3279-4bfb-a33a-e494e263f874,"ShuBrew, LLC",brewpub,210 S Main St,,,Zeli
 ccfce8d1-c49d-4bb5-af77-36e5e0def26a,Sly Fox Brewhouse and Eatery,micro,520 Kimberton Rd Pikeland Village Square,,,Phoenixville,Pennsylvania,19460-4737,United States,6109354540,http://www.slyfoxbeer.com,-75.547567,40.130875
 acd3da61-7841-48bf-9d0e-5ac89915e9dc,Sly Fox Brewing Co,regional,331 Circle of Progress Dr,,,Pottstown,Pennsylvania,19464-3811,United States,4845248210,http://www.slyfoxbeer.com,-75.66632314,40.26338927
 f520b880-2360-4cb9-88fb-a15f03c01fc0,Snitz Creek Brewery,brewpub,7 N 9th St,,,Lebanon,Pennsylvania,17046-4902,United States,7174504467,http://www.snitzcreekbrewery.com,-76.42637732,40.33937728
-8301bc1c-4f4b-46c7-8217-fecb090a2d7c,"Sobel's Obscure Brewery, LLC",contract,954 Arona Rd,,,New Stanton,Pennsylvania,15672-1109,United States,4125251553,http://www.Sobbrews.com,-79.644316,40.261666
-696cdcee-6898-4e99-b290-5f6e493c0031,Something Wicked Brewing Company,brewpub,34 Broadway Ste 200,,,Hanover,Pennsylvania,17331-3104,United States,7173165488,http://www.somethingwickedbrewing.com,-76.98291017,39.80048752
+8301bc1c-4f4b-46c7-8217-fecb090a2d7c,"Sobel's Obscure Brewery, LLC",contract,954 Arona Rd,,,New Stanton,Pennsylvania,15672-1109,United States,4125251553,http://www.Sobbrews.com,,
+696cdcee-6898-4e99-b290-5f6e493c0031,Something Wicked Brewing Company,closed,34 Broadway Ste 200,,,Hanover,Pennsylvania,17331-3104,United States,7173165488,http://www.somethingwickedbrewing.com,-76.98291017,39.80048752
 b5d293a4-c881-4469-9486-32bdcbc9b43b,South County Brewing Co,micro,104 Mill St,,,Fawn Grove,Pennsylvania,17321-9654,United States,7173824016,http://www.southcountybrewing.com,-76.44958324,39.7322666
 30e025c7-8629-484a-9508-d848208212a6,Southern Tier Brewing Co,brewpub,316 N Shore Dr,,,Pittsburgh,Pennsylvania,15212-5870,United States,4123012337,http://www.stbcbeer.com,-80.008595,40.4464115
 c45da661-0533-4277-8a7b-a8b8dcf669c0,Spoonwood Brewing Company,brewpub,5981 Baptist Rd,,,Pittsburgh,Pennsylvania,15236-3303,United States,4128330333,http://www.spoonwoodbrewing.com,-80.014011,40.345393
@@ -281,6 +309,7 @@ e2d456b2-1c64-488b-9c11-8c9f3e7e06e0,Sprague Farm and Brew Works,brewpub,22043 U
 46d4fd81-7f86-4a5e-82fd-4aa41d6039f7,Spring Gate Brewery,micro,5790 Devonshire Rd,,,Harrisburg,Pennsylvania,17112-3508,United States,7174800066,http://www.springgatebrewery.com,-76.788753,40.30442
 f09b40bb-4707-4988-9d36-3335dd8ca12a,Spring House Brewery,micro,209 Hazel St,,,Lancaster,Pennsylvania,17603-5629,United States,7178720925,http://www.springhousebeer.com,-76.30710904,40.02936738
 27d36dac-a058-47ee-ae9b-a73f7e440bef,Spring Mountain Brewing Company,planning,,,,Schwenksville,Pennsylvania,19473-1811,United States,,,,
+,Spruce on Blackbridge,brewpub,333 Arsenal Rd,,,York,Pennsylvania,17402,United States,7173784000,https://spruceonblackbridge.com/,-76.724499,39.984278
 525c36b6-823a-4a5a-b25c-054748e6e6a4,Stable 12 Brewing Company,brewpub,368 Bridge St,,,Phoenixville,Pennsylvania,19460-3358,United States,,http://www.stable12.com,-75.5195231,40.1335808
 03667e97-bece-4519-80c1-0aafc0f90403,Stargazer Brewing Company,planning,,,,Coatesville,Pennsylvania,19320,United States,6102096346,,,
 a47291a8-90f1-4b37-b517-e857fbf66b5f,Sterling Pig Brewery,brewpub,609 W State St,,,Media,Pennsylvania,19063-2641,United States,4844442526,http://www.sterlingpigbrewery.com,-75.3949477,39.918688
@@ -296,11 +325,12 @@ f69603de-05b8-45b0-8212-38a36c45b432,Super Fun Time Brewing Company,planning,,,,
 84cb4e3a-34b1-4259-916a-9c5c170d4c23,Susquehanna Brewing Co,micro,635 S Main St,,,Pittston,Pennsylvania,18640-3215,United States,5706543557,http://www.sbcbeer.com,-75.7912216,41.321577
 6992bfe1-3a44-40fc-af3c-55c22ef97a87,Swashbuckler Brewing Co,micro,2775 Lebanon Rd,,,Manheim,Pennsylvania,17545-8711,United States,7176657021,http://www.parenfaire.com,-76.428781,40.227493
 9dfec154-bfdf-4489-9cfc-ed3a5611c15c,Tannery Run Brew Works,planning,,,,Ambler,Pennsylvania,19002-4407,United States,2156131113,http://www.tanneryrun.com,,
-1cc7fc9b-908c-4f47-83e7-9b1db04193d4,Tattered Flag Brewery,brewpub,1 S Union St,,,Middletown,Pennsylvania,17057-1446,United States,7176168799,http://www.tatteredflagbsw.com,-76.731309,40.194934
+1cc7fc9b-908c-4f47-83e7-9b1db04193d4,Tattered Flag Brewery,closed,1 S Union St,,,Middletown,Pennsylvania,17057-1446,United States,7176168799,http://www.tatteredflagbsw.com,-76.731309,40.194934
 ba4851b3-8034-4347-8f01-9a5183f9b555,Taylor House Brewing Co,micro,76 Lehigh St,,,Catasauqua,Pennsylvania,18032,United States,,http://www.taylorhousebrewing.com,-75.46805342,40.64817832
 f4fecb5f-3385-48ae-947c-d4296389bc96,The Barley House Brewing Company LLC,brewpub,8399 Sharon Mercer Rd,,,Mercer,Pennsylvania,16137,United States,7242697837,http://www.barleyhousebrewing.com,-80.265315,41.225933
-819a5d53-05f9-4356-9ff0-0dbe579b1910,The Brewery At Hershey,micro,598 Schoolhouse Rd,,,Middletown,Pennsylvania,17057-4029,United States,7179441569,http://www.vineyardathershey.com,-76.675432,40.195924
-82867821-92a6-473b-95b6-027fa9fd1a36,"The Brewery Böser Geist Brewing Co., LLC",micro,1250 Simon Blvd Unit K100,,,Easton,Pennsylvania,18042-1474,United States,4842938005,,-75.226816,40.697666
+819a5d53-05f9-4356-9ff0-0dbe579b1910,The Brewery At Hershey,micro,598 Schoolhouse Rd,,,Middletown,Pennsylvania,17057-4029,United States,7179441569,http://www.vineyardathershey.com,,
+82867821-92a6-473b-95b6-027fa9fd1a36,"The Brewery Böser Geist Brewing Co., LLC",micro,1250 Simon Blvd Unit K100,,,Easton,Pennsylvania,18042-1474,United States,4842938005,,,
+,The Dranktuary,nano,19 W Houston Ave,,,Montgomery,Pennsylvania,17752,United States,5702643382,https://www.facebook.com/profile.php?id=61573953607935,-76.877349,41.170095
 40446a01-7d11-416b-9551-43903a30249e,The Harmony Inn,brewpub,230 Mercer St,,,Harmony,Pennsylvania,16037-6812,United States,,,-80.12650213,40.8029435
 419f3a76-0970-4e3b-90f9-e242deb0a782,The Millworks Brewery,brewpub,340 Verbeke St,,,Harrisburg,Pennsylvania,17102-2052,United States,7176954888,http://www.millworksharrisburg.com,-76.8874206,40.270538
 2198a974-f3cd-4290-83b7-a3d0600ad12d,The North Slope Brewing Company,brewpub,2439 Sr 309 Hwy,,,Dallas,Pennsylvania,18612-9251,United States,5702554012,http://www.northslopebrewing.com,-75.955252,41.333864
@@ -316,9 +346,10 @@ b847ebf5-148f-4e38-b05a-cd3771965cd0,Tired Hands Brewing Co,brewpub,35 S Cricket
 e76fb79e-4dcc-4731-90d5-3d87f1d94cb7,Triumph Brewing Co of New Hope,brewpub,400 Union Square Dr,,,New Hope,Pennsylvania,18938-1367,United States,2158628300,http://www.triumphbrew.com,-74.953847,40.365225
 bf19789e-0711-4e0e-80e7-98a0084c1388,Troegs Brewing Co,regional,200 E Hershey Park Dr,,,Hershey,Pennsylvania,17033-2719,United States,7175341297,http://www.troegs.com,-76.691893,40.302638
 0c579f50-de3e-4b39-b404-cb2dec4227df,Trolley Barn Brewery,planning,,,,Quakertown,Pennsylvania,18951,United States,2154998959,http://www.trolleybarnpublicmarket.com,,
-498f8ea8-f909-4378-b437-7be8f5d01993,Tuned Up Brewing Company,micro,135 N Main St,,,Spring City,Pennsylvania,19475-1874,United States,6103063182,,-75.54752163,40.17990279
-af9086ee-bd51-4290-a609-8d3e35806c40,Turkey Hill Brewing Co Pub,brewpub,991 Central Rd,,,Bloomsburg,Pennsylvania,17815-8990,United States,5703878422,http://www.turkeyhillbrewing.com,-76.426633,41.02517
+498f8ea8-f909-4378-b437-7be8f5d01993,Tuned Up Brewery,micro,135 N Main St,,,Spring City,Pennsylvania,19475-1874,United States,6103063182,https://tunedupbrewery.com/,-75.54752163,40.17990279
+af9086ee-bd51-4290-a609-8d3e35806c40,Turkey Hill Brewing Co Pub,brewpub,991 Central Rd,,,Bloomsburg,Pennsylvania,17815-8990,United States,5703878422,http://www.turkeyhillbrewing.com,,
 29d82828-d18f-4ad7-9e7c-88bd7a652a7b,Twisted Bine Beer Co.,planning,,,,Mount Joy,Pennsylvania,17552-1424,United States,7179178577,,,
+,Twisted Elk Brewery - Outpost,taproom,36 N Park Row,,,Erie,Pennsylvania,16501,United States,,https://www.twistedelkbrewery.com/twisted-elk-outpost/,-80.086809,42.129622
 1d4b058c-f5ac-4884-9ab5-d0d0d5cbf11c,Two Rivers Brewing Co,brewpub,542 Northampton St,,,Easton,Pennsylvania,18042-3517,United States,6108291131,http://www.tworiversbrewing.com,-75.214292,40.69072655
 378ffe8e-5cb8-4749-b5d6-797064394436,Union Barrel Works,brewpub,6 N Reamstown Rd,,,Stevens,Pennsylvania,17578,United States,7173357837,,-76.123443,40.211955
 7eb42505-4dd3-452f-847b-2bf8f2155a79,Urban Village Brewing Company,brewpub,1001 N 2nd St,,,Philadelphia,Pennsylvania,19123-1612,United States,2676871961,http://www.urbanvillagebrewing.com,-75.1400237,39.9662701
@@ -344,5 +375,6 @@ a627508a-fbc7-4fa4-a0e2-d8b3c6404564,Whitehorse Brewing LLC,micro,824 Diamond St
 0480da50-7ce0-40c3-a95f-66411e083c65,Yellow Bridge Brewing Co.,micro,2266 Route 66,,,Delmont,Pennsylvania,15626-1461,United States,7243003922,http://www.yellowbridgebrewing.com,-79.572059,40.402194
 f0098c6f-401d-4be1-9bb9-5e1de4d84673,Yergey Brewing,micro,518B Bank St,,,Emmaus,Pennsylvania,18049-2008,United States,6104172804,http://yergeybrewing.com,-75.49366592,40.53379322
 cfbd4b1b-f848-4f39-9525-9c2c607e7562,Yorkholo Brewing Co,brewpub,19 N Main St,,,Mansfield,Pennsylvania,16933-1403,United States,5704045805,http://www.yorkholobrewing.com,-77.07838707,41.80758509
+,Yough River Brewery at The Blue Canoe,taproom,1101 Riveredge Rd,,,Connellsville,Pennsylvania,15425,United States,,https://roadville.com/blue-canoe/amenities/yough-river-brewery/,-79.627638,40.040045
 6b4ce9ea-b66c-455a-b284-8a629b7f8fc8,Young's Brewing,planning,,,,Wexford,Pennsylvania,15090,United States,,,,
 1e64c937-e250-448e-962a-f2a40d6ca9db,Zeroday Brewing Company,brewpub,250 Reily St Ste 103,,,Harrisburg,Pennsylvania,17102-2550,United States,7177456218,http://www.zerodaybrewing.com,-76.8915931,40.2717061
