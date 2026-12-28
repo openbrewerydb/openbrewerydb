@@ -379,7 +379,7 @@ This project follows the [all-contributors](https://github.com/all-contributors/
 
 ## 📊 Statistics
 
-> Last updated: 2026-12-25
+> Last updated: 2026-12-28
 
 ### Overview
 - Total Breweries: 12,869
@@ -402,15 +402,15 @@ This project follows the [all-contributors](https://github.com/all-contributors/
 ### 🍺 Brewery Types Distribution
 | Type | Count | Percentage |
 |------|--------|------------|
-| micro | 6,304 | 49.0% |
-| brewpub | 3,951 | 30.7% |
-| closed | 714 | 5.5% |
-| contract | 630 | 4.9% |
-| planning | 615 | 4.8% |
-| regional | 233 | 1.8% |
-| large | 143 | 1.1% |
+| micro | 6,255 | 48.6% |
+| brewpub | 3,915 | 30.4% |
+| closed | 807 | 6.3% |
+| contract | 628 | 4.9% |
+| planning | 613 | 4.8% |
+| regional | 232 | 1.8% |
+| large | 142 | 1.1% |
 | taproom | 104 | 0.8% |
-| proprietor | 67 | 0.5% |
+| proprietor | 65 | 0.5% |
 | bar | 46 | 0.4% |
 | nano | 40 | 0.3% |
 | beergarden | 11 | 0.1% |
