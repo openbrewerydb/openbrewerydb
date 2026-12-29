@@ -18,25 +18,6 @@ Provide an approval-based pipeline to update the dataset and API.
 - [JSON](breweries.json)
 - [PostgreSQL SQL](breweries.sql)
 
-## 📦 Releases
-
-Versioned snapshots are published as [GitHub Releases](https://github.com/openbrewerydb/openbrewerydb/releases). The version is a [CalVer](https://calver.org/) tag: `vYYYY.MM.DD` is the UTC date the release was tagged, and a same-day re-release appends a counter (`vYYYY.MM.DD.1`).
-
-Each release contains:
-
-- `breweries.csv` / `breweries.json` / `breweries.sql` — the full dataset, one file per format
-- `openbrewerydb-vX.zip` — all three formats plus the license
-- `openbrewerydb-data-vX.zip` — the `data/` directory: one CSV per country/region, plus the license
-- `SHA256SUMS` — checksums of all of the above
-
-The newest files are always available at stable URLs like `https://github.com/openbrewerydb/openbrewerydb/releases/latest/download/breweries.csv`.
-
-To verify a download, put `SHA256SUMS` in the same directory as the files and run:
-
-```sh
-sha256sum -c SHA256SUMS
-```
-
 ## 🚀 Getting Started
 
 1. `git clone git@github.com:openbrewerydb/openbrewerydb.git`
@@ -69,7 +50,7 @@ The following npm scripts help maintain and manage the dataset:
   - Filter with `-- --state "New York"` and optionally cap the batch with `--limit 200`
   - Apply a batch with `GEOCODIO_API_KEY` set (a root `.env` is loaded automatically) and `-- --state "New York" --apply`
   - Updates only street-level-or-better Geocodio matches with an accuracy score of at least 0.8; unmatched and lower-quality rows remain blank for manual review
-  - Writes regional CSVs only after the entire batch succeeds, then requires `npm run workflow:maintain`
+  - Writes regional CSVs only after the entire batch succeeds; a maintainer reviews the changes for the next maintenance run
   - Uses one Geocodio lookup per selected row and accepts at most 10,000 rows per batch
 
 ### Data Generation
@@ -119,14 +100,16 @@ The contributor scripts fetch a pinned `all-contributors-cli` version on demand 
 
 ### Workflow
 
-- `npm run workflow:maintain`
-  - Comprehensive maintenance workflow that:
+- `npm run workflow:maintain` (maintainers)
+  - Comprehensive local maintenance workflow that:
     1. Validates all CSV files
     2. Combines all CSV files into `breweries.csv`, assigning a UUID to any new brewery missing an `id`
     3. Splits back into individual state files
     4. Creates JSON and SQL files
     5. Updates README.md with latest statistics
-  - Run this after making any dataset updates
+  - Run after verifying dataset updates and manual edits. It writes local files only; it does not commit, tag, or push.
+
+Maintainers can find release commands and release-tooling regression checks in [RELEASE.md](RELEASE.md).
 
 ```mermaid
 flowchart TB
@@ -253,24 +236,6 @@ FROM breweries
 WHERE brewery_type = 'brewpub'
 ORDER BY state_province, city;
 ```
-
-## 🚢 Publishing a release (maintainers)
-
-Versioning is CalVer over UTC (see [Releases](#-releases)). Releases are triggered manually:
-
-1. Merge PRs. Community members submit new breweries or updates via pull requests; changes are validated, personally verified by the pull request author through the human-verification contract, and reviewed by a maintainer.
-2. On the default branch, run `npm run workflow:maintain`, then commit and push.
-3. Optional preview:
-   - `npm run release:tag -- --dry-run` runs all checks and prints the tag that would be created.
-   - `npm run release:build -- HEAD` builds `dist/` and `release-notes.md` locally for inspection.
-4. Run `npm run release:tag`. It refuses if the tree is dirty, you are not on the default branch, HEAD is behind origin, or generated files are stale.
-5. Watch the Actions run, then check the Release page for the assets and notes.
-6. (Manual for now) Update the API with the new data.
-
-Notes:
-
-- Never move or re-tag a published release. If a release is wrong, publish a new one with a `.1` suffix.
-- Tags must be annotated (`git tag -a`), so do not create release tags from the web UI.
 
 ## Contributors ✨
 
