@@ -15,7 +15,16 @@ const tableCreateTemplatePath = join(
 const csvPath = join(import.meta.dirname, "../breweries.csv");
 const sqlPath = join(import.meta.dirname, "../breweries.sql");
 
-const dateString = new Date().toISOString().slice(0, 10).replaceAll("-", "");
+const releaseDate = process.env.OBDB_RELEASE_DATE ?? new Date().toISOString().slice(0, 10);
+const parsedReleaseDate = new Date(`${releaseDate}T00:00:00Z`);
+if (
+  !/^\d{4}-\d{2}-\d{2}$/.test(releaseDate) ||
+  Number.isNaN(parsedReleaseDate.getTime()) ||
+  parsedReleaseDate.toISOString().slice(0, 10) !== releaseDate
+) {
+  throw new Error(`Invalid OBDB_RELEASE_DATE '${releaseDate}'; expected YYYY-MM-DD`);
+}
+const dateString = releaseDate.replaceAll("-", "");
 const cs = new pgp.helpers.ColumnSet(headers, {
   table: {
     table: `breweries_${dateString}`,

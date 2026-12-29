@@ -18,7 +18,7 @@ jobs:
       with:
         node-version-file: '.nvmrc'
     - run: npm ci
-    - run: npm run release:check
+    - run: npm run release:check -- "$GITHUB_REF_NAME"
     - run: npm run release:build -- "$GITHUB_REF_NAME"
     - run: gh release create "$GITHUB_REF_NAME" dist/* --title "$GITHUB_REF_NAME" --notes-file release-notes.md
       env:
