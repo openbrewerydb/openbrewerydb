@@ -50,7 +50,7 @@ The following npm scripts help maintain and manage the dataset:
   - Filter with `-- --state "New York"` and optionally cap the batch with `--limit 200`
   - Apply a batch with `GEOCODIO_API_KEY` set (a root `.env` is loaded automatically) and `-- --state "New York" --apply`
   - Updates only street-level-or-better Geocodio matches with an accuracy score of at least 0.8; unmatched and lower-quality rows remain blank for manual review
-  - Writes regional CSVs only after the entire batch succeeds, then requires `npm run workflow:maintain`
+  - Writes regional CSVs only after the entire batch succeeds; a maintainer reviews the changes for the next maintenance run
   - Uses one Geocodio lookup per selected row and accepts at most 10,000 rows per batch
 
 ### Data Generation
@@ -100,14 +100,16 @@ The contributor scripts fetch a pinned `all-contributors-cli` version on demand 
 
 ### Workflow
 
-- `npm run workflow:maintain`
-  - Comprehensive maintenance workflow that:
+- `npm run workflow:maintain` (maintainers)
+  - Comprehensive local maintenance workflow that:
     1. Validates all CSV files
     2. Combines all CSV files into `breweries.csv`, assigning a UUID to any new brewery missing an `id`
     3. Splits back into individual state files
     4. Creates JSON and SQL files
     5. Updates README.md with latest statistics
-  - Run this after making any dataset updates
+  - Run after verifying dataset updates and manual edits. It writes local files only; it does not commit, tag, or push.
+
+Maintainers can find release commands and release-tooling regression checks in [RELEASE.md](RELEASE.md).
 
 ```mermaid
 flowchart TB
@@ -172,7 +174,6 @@ Any feedback, please [email me](mailto:chris@openbrewerydb.org).
 
 Cheers! 🍻
 
-
 ## 🔧 Requirements
 
 - Node.js v26 or higher
@@ -188,7 +189,9 @@ Each brewery entry contains the following fields:
 | id             | String | Unique identifier                                | Yes      |
 | name           | String | Name of the brewery                              | Yes      |
 | brewery_type   | String | Type of brewery (micro, regional, brewpub, etc.) | Yes      |
-| street         | String | Street address                                   | No       |
+| address_1      | String | Street address                                   | No       |
+| address_2      | String | Additional address information                   | No       |
+| address_3      | String | Additional address information                   | No       |
 | city           | String | City                                             | Yes      |
 | state_province | String | State/Province                                   | Yes      |
 | postal_code    | String | Postal code                                      | No       |
@@ -233,15 +236,6 @@ FROM breweries
 WHERE brewery_type = 'brewpub'
 ORDER BY state_province, city;
 ```
-
-## 🔄 Versioning
-
-The dataset is updated regularly through community contributions. Each update goes through the following process:
-
-1. Community members submit new breweries or updates via pull requests
-2. Changes are validated, personally verified by the pull request author through the human-verification contract, and reviewed by a maintainer
-3. Upon approval, changes are merged and new dataset files are generated
-4. The API is updated (currently manual for reasons) with the new data
 
 ## Contributors ✨
 
